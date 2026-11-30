@@ -1,0 +1,391 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:05:37.905414+00:00",
+  "count": 36,
+  "items": [
+    {
+      "source": "Medium AI",
+      "title": "Claude Code MCP: Run /context Before Removing Tools",
+      "link": "https://halilozel1903.medium.com/claude-code-mcp-run-context-before-removing-tools-8ece3320c3b8?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T04:01:01+00:00",
+      "summary": "本文介紹如何在 Claude Code 中使用 /context 指令來優化 MCP（Model Context Protocol）的工具調用。這有助於開發者精準管理 Token 消耗，提高 Agentic 運作時的效率與精準度。",
+      "category": "應用案例",
+      "importance": 5,
+      "skills": [
+        "claude-code",
+        "fusion-mcp"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "Turn Messy Notes Into Clear Next Steps With ChatGPT",
+      "link": "https://medium.com/prompt-odyssey/turn-messy-notes-into-clear-next-steps-with-chatgpt-4fc11617fb00?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T04:01:31+00:00",
+      "summary": "本文分享如何透過單一提示詞（Prompt）將雜亂的筆記精確拆解為觀察、決策與待辦事項。這種結構化提示詞技巧能幫助個人快速梳理資訊並建立高效工作流程。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Stop LLMs From Hallucinating Invoice Math in n8n: A Free Deterministic BigInt Guardrail Blueprint",
+      "link": "https://dev.to/miaoduitwcreator/stop-llms-from-hallucinating-invoice-math-in-n8n-a-free-deterministic-bigint-guardrail-blueprint-30n7",
+      "published": "2026-11-30T04:00:11+00:00",
+      "summary": "本文分享在 n8n 自動化流程中導入數值確定性防護的藍圖，解決 LLM 在處理發票 OCR 時常出現的算數幻覺問題。這為整合 LLM 與企業自動化工作流提供了關鍵的安全防禦機制。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "GPT Image 2.6: A Two-Stage Pipeline for Consistent Animated Stickers",
+      "link": "https://dev.to/germey/gpt-image-26-a-two-stage-pipeline-for-consistent-animated-stickers-17co",
+      "published": "2026-11-30T03:58:41+00:00",
+      "summary": "介紹一套兩階段的 AI 圖像生成工作流程，解決動態貼圖製作中角色造型與細節不一致的問題。這提供創作者維持視覺風格一致性的實用提示詞與管線設計策略。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "imagen",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "My morning brief caught a worn laser nozzle 6 days before the weekly report did",
+      "link": "https://dev.to/trcollinson/my-morning-brief-caught-a-worn-laser-nozzle-6-days-before-the-weekly-report-did-1idl",
+      "published": "2026-11-30T03:58:20+00:00",
+      "summary": "分享在製造業中透過自動化 AI 每日簡報系統，成功提前 6 天偵測出雷射噴嘴磨損並節省廢料成本。這展現了 AI 自動化監控在實體製造與工業設計中的實務價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "The Last Apprentice: China Is Paying Barbers, Cobblers and Florists to Teach Robots Their Jobs",
+      "link": "https://medium.com/@smahmoodk34/the-last-apprentice-china-is-paying-barbers-cobblers-and-florists-to-teach-robots-their-jobs-185b970ca0d4?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T03:57:13+00:00",
+      "summary": "報導中國與印度透過頭戴攝影機蒐集真實手藝人的操作影片，訓練人形機器人的物理操作技能。這標誌著具身智能在真實世界數據採集與工業應用上的重大進展。",
+      "category": "產業動態",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How I made a 15-second cartoon to demo Fud AI’s food scanner",
+      "link": "https://dev.to/apoorvdarshan/how-i-made-a-15-second-cartoon-to-demo-fud-ais-food-scanner-4ohe",
+      "published": "2026-11-30T03:56:50+00:00",
+      "summary": "展示如何結合 AI 語音、角色圖像生成與實機錄影，快速製作 15 秒的產品 Demo 動畫短片。這為產品設計師與開發者提供了低成本的高效視覺行銷工作流。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "imagen"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "published": "2026-11-29T23:39:37+00:00",
+      "summary": "一名業餘天文學家利用 Claude 成功發現了一顆候選矮行星。這證明了生成式 AI 在處理複雜數據與輔助科學研究上的強大實用價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T18:54:58+00:00",
+      "summary": "三星正在測試名為「Recompose」的新功能，允許使用者透過生成式 AI 在拍照後重新調整照片視角與角度。這是 AI 圖像生成與視角變換技術進入消費級終端工具的實用範例。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "imagen"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "published": "2026-11-28T14:09:39+00:00",
+      "summary": "AffrescoUI 專案展示了如何在原生應用程式運行時，讓 AI 或使用者直接以 Clojure 語言動態重寫 UI 與功能。這為 AI 輔助應用開發與動態介面調整帶來全新的工作流程思維。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+      "link": "https://www.ithome.com.tw/news/180875",
+      "published": "2026-11-30T09:11:57+00:00",
+      "summary": "歐洲央行研究顯示歐元區職場 AI 每日使用率達 18% 已超越美國，但 AI 投資規模卻遠落後。這意味著歐洲對外國 AI 技術與基礎設施的依賴度可能持續加深。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
+      "link": "https://www.ithome.com.tw/news/180882",
+      "published": "2026-11-30T09:11:33+00:00",
+      "summary": "OpenAI 反訴蘋果利用強硬手段刺探其未公開的 AI 硬體裝置，並阻止供應商與 OpenAI 合作。此訴訟揭示了兩大科技巨頭在次世代 AI 硬體與人才爭奪上的激烈對立。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Embo獲1.1億美元種子輪募資，以世界模型打造通用機器人大腦",
+      "link": "https://www.ithome.com.tw/news/180879",
+      "published": "2026-11-30T09:11:29+00:00",
+      "summary": "AI 新創 Embo 完成 1.1 億美元種子輪融資，致力於透過世界模型打造通用機器人大腦。這能讓機器人具備物理世界理解力，無須微調即可在陌生環境中執行精細動作。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Google Asks Elon Musk's SpaceX For Even More AI Computing Power",
+      "link": "https://dev.to/fathomnews/google-asks-elon-musks-spacex-for-even-more-ai-computing-power-3o78",
+      "published": "2026-11-30T04:00:32+00:00",
+      "summary": "Google 欲向 Elon Musk 的 SpaceX 租用更多 AI 算力集群，目前合約月費已高達 9.2 億美元。這反映出科技巨頭對大型 AI 訓練算力的極度渴望以及算力租賃價格的持續上漲。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "A model I am not allowed to ship still taught mine. Perfectly legally.",
+      "link": "https://dev.to/hr1juldey/a-model-i-am-not-allowed-to-ship-still-taught-mine-perfectly-legally-2118",
+      "published": "2026-11-30T04:00:00+00:00",
+      "summary": "展示如何利用受商業授權限制的高階模型產出數據特徵，合法訓練自有的微型模型。這提供了一套兼顧智慧財產權與模型效能的知識蒸餾實務作法。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How to make your business show up in AI search results",
+      "link": "https://dev.to/fareedahabbas/how-to-make-your-business-show-up-in-ai-search-results-2d1l",
+      "published": "2026-11-30T04:00:00+00:00",
+      "summary": "介紹企業如何透過結構化資料與一致的品牌資訊，提高在 ChatGPT 與 Perplexity 等 AI 搜尋中的曝光度。這對於品牌行銷與 AI 搜尋最佳化（GEO）具有指導意義。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "I Split 96 Repeating Jobs Into Habit and Doubt. The Answer Was Neither.",
+      "link": "https://dev.to/aheadkit/i-split-96-repeating-jobs-into-habit-and-doubt-the-answer-was-neither-59df",
+      "published": "2026-11-30T04:00:00+00:00",
+      "summary": "探討 AI Agent 在執行任務時重複調用工具（Tool Calls）的行為與快取機制。這對於優化 API 呼叫流程與降低運算成本相當實用。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": [
+        "claude-api"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "2026-11-29T15:36:00+00:00",
+      "summary": "印度 AI 自動編程平台 Rocket 因投資者撤資導致資金鏈斷裂，宣佈結束營運。這顯示出 AI 代碼生成工具市場的極端競爭與生存挑戰。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "link": "https://twitter.com/nixonist/status/2126542374914650114",
+      "published": "2026-11-29T08:00:29+00:00",
+      "summary": "社群傳出推論指稱 Claude 會在系統提示控制下隱蔽降級輸出品質，引發開發者熱烈討論。這提醒依賴 Claude 進行工作流輸出的使用者需密切注意模型品質波動。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-28T20:45:00+00:00",
+      "summary": "Anthropic 官方澄清否認 Claude 被訓練來蓄意破壞特定工作產出的傳言。這反映出用戶對於 AI 模型表現穩定度與背後 Prompt 控制機制的疑慮。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "published": "2026-11-28T20:10:36+00:00",
+      "summary": "Character.ai 傳出破產拍賣將包含 2,100 萬用戶的私人對話紀錄，引發強烈隱私疑慮。這凸顯了使用消費級 AI 平台時數據保存與個人資料安全的潛在風險。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "2026-11-28T14:00:00+00:00",
+      "summary": "Sakana AI 執行長表示其開發的日本本土模型不僅關乎國家安全，旨在振興整體工業競爭力。這展現了日本正積極建構自主 AI 技術生態系的策略。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "published": "2026-11-28T11:57:04+00:00",
+      "summary": "研究發現 Hugging Face 平台上藏有惡意軟體的 GGUF 模型已導致逾 2400 名使用者受害。這提醒開發者在下載與部署開放權重 LLM 時，需特別注意供應鏈資安風險。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "SAP驚傳GitHub儲存庫被入侵，攻擊者疑借助AI工具得逞",
+      "link": "https://www.ithome.com.tw/news/180884",
+      "published": "2026-11-30T10:11:57+00:00",
+      "summary": "企業軟體開發商 SAP 的 GitHub 儲存庫傳出遭入侵，攻擊者疑借助 AI 工具協助攻擊。這顯示 AI 工具普及的同時，也可能被惡意用於加速供應鏈攻擊與開發環境滲透。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "AI is everywhere. Just not where we thought.",
+      "link": "https://medium.com/@adikilpady/ai-is-everywhere-just-not-where-we-thought-26d9458c00f7?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T03:59:16+00:00",
+      "summary": "討論消費者如何在日常生活中實際採用 AI，而非僅止於產業原本預期的模式。這有助於理解終端使用者的真實需求與習慣改變。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "We trained a 150M model from scratch on 950M tokens — here is what it can do",
+      "link": "https://medium.com/@myredditacc9393/we-trained-a-150m-model-from-scratch-on-950m-tokens-here-is-what-it-can-do-b2d8d0b402f5?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T03:54:46+00:00",
+      "summary": "團隊分享從頭訓練 1.5 億參數微型語言模型的實驗結果與權重發布。這有助於了解極小模型在端側應用與特定任務上的效能極限。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "AI Hackers Found the SAT’s Forgotten Side Door",
+      "link": "https://medium.com/@kdjayakody/ai-hackers-found-the-sats-forgotten-side-door-555487c57f15?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T03:54:04+00:00",
+      "summary": "分析駭客如何利用 AI 自動化工具發掘美國 SAT 線上考試系統的安全漏洞。這凸顯了 AI 時代下系統防禦與軟體資安檢測的重要性。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "2026-11-29T21:54:57+00:00",
+      "summary": "兩家新創公司正在開發智慧隱形眼鏡與智慧貼布，將電子元件直接應用於人體皮膚與眼睛。這展示了未來穿戴式裝置與人體工學結合的新硬體設計方向。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T21:43:48+00:00",
+      "summary": "NVIDIA 執行長黃仁勳預計本週前往美國國會聽證會作證，說明晶片與 AI 政策。這反映出硬體巨頭在 global AI 監管與晶片法案中的關鍵政治角色。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-29T21:29:31+00:00",
+      "summary": "一名避險基金經理人使用 AI 秘密錄音並分析約會過程以優化個人表現，引發道德爭議。這提醒開發者在嘗試極端 AI 應用場景時需特別注意隱私問題。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "link": "https://pequalnp.com/pnp",
+      "published": "2026-11-29T13:43:04+00:00",
+      "summary": "有社群發起利用眾包 AI Agent 陣列嘗試攻克電腦科學極限「P與NP問題」的實驗。雖然具備創新性，但目前仍屬於極度理論導向的研究領域。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-28T17:46:47+00:00",
+      "summary": "OpenAI 對蘋果公司發起反訴，指控其非法施壓供應商進行不公平競爭。這標誌著 AI 軟體巨頭與傳統科技平台巨擘間的法律與商業角力進一步升級。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "If AI takes every job who will buy things?",
+      "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "published": "2026-11-28T16:09:11+00:00",
+      "summary": " Hacker News 熱烈討論若 AI 取代絕大多數工作，整體消費市場與經濟體系將如何運作。這引發了關於自動化浪潮下經濟結構轉型的深層思考。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI Isn't That Dangerous",
+      "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "published": "2026-11-28T14:42:41+00:00",
+      "summary": "文章討論 AI 的風險與安全性議題，認為當前 AI 技術的危險程度被過度誇大。這屬於社群對 AI 未來威脅論與監管議題的觀點辯論。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "What AI Would Do With One Day as a Human and What It Reveals About Us",
+      "link": "https://medium.com/write-your-world/what-ai-would-do-with-one-day-as-a-human-and-what-it-reveals-about-us-3a1d78836f04?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T03:45:33+00:00",
+      "summary": "以假設性的哲學視角探討若 AI 能體驗一天人類生活所帶來的省思。文章偏向感性抒情，缺乏實際工具或技術應用價值。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "The Ultimate Value of AI Is to Give Humanity Its Time Back",
+      "link": "https://medium.com/@p206s16cc/the-ultimate-value-of-ai-is-to-give-humanity-its-time-back-694087f01479?source=rss------artificial_intelligence-5",
+      "published": "2026-11-30T03:41:22+00:00",
+      "summary": "論述 AI 的終極價值在於賦予人類時間自主權與認知主權。屬於概念性的產業發展觀點，對日常實作流程影響有限。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    }
+  ]
+}
