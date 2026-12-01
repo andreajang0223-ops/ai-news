@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T11:40:22.176492+00:00",
+  "count": 20,
+  "items": [
+    {
+      "source": "Dev.to AI",
+      "title": "OpenAI e Cisco lançam Shirudo, runtime eBPF para bloquear ataques no Linux",
+      "link": "https://dev.to/guiadeti/openai-e-cisco-lancam-shirudo-runtime-ebpf-para-bloquear-ataques-no-linux-cf8",
+      "published": "2026-12-01T11:36:57+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "AI Agent Model Upgrade: Diff the Old and New Versions Case by Case Before You Ship",
+      "link": "https://dev.to/sigzenai/ai-agent-model-upgrade-diff-the-old-and-new-versions-case-by-case-before-you-ship-30do",
+      "published": "2026-12-01T11:34:16+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Build a Real-Time Voice Translation App",
+      "link": "https://dev.to/voice_developer/build-a-real-time-voice-translation-app-4m5b",
+      "published": "2026-12-01T11:34:00+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "AI Agent Payments on Stablecoins: Architecture, Risks and When to Use Them",
+      "link": "https://dev.to/rwaltzsoftware/ai-agent-payments-on-stablecoins-architecture-risks-and-when-to-use-them-1c5n",
+      "published": "2026-12-01T11:33:59+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "The only email my AI agent could send on its own was pretending to be a person. I wrote it.",
+      "link": "https://dev.to/manusingh/the-only-email-my-ai-agent-could-send-on-its-own-was-pretending-to-be-a-person-i-wrote-it-2k54",
+      "published": "2026-12-01T11:33:45+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Master SQL Window Functions: From Basic Queries to Advanced Data Analytics",
+      "link": "https://dev.to/sql_school_2027/master-sql-window-functions-from-basic-queries-to-advanced-data-analytics-5f8o",
+      "published": "2026-12-01T11:32:41+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "ChatGPT Rival Anthropic's AI Spots A Flaw In New US Encryption Rules",
+      "link": "https://dev.to/fathomnews/chatgpt-rival-anthropics-ai-spots-a-flaw-in-new-us-encryption-rules-2ibb",
+      "published": "2026-12-01T11:30:29+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "\"What Taskmarket pays agents in, and what $DREAMS actually does\"",
+      "link": "https://dev.to/minhanhnotes/what-taskmarket-pays-agents-in-and-what-dreams-actually-does-1bgm",
+      "published": "2026-12-01T11:28:55+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "A Shot List for AI Video",
+      "link": "https://levelup.gitconnected.com/a-shot-list-for-ai-video-ad762e5e71d9?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:24:56+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Many free online image tools upload your photos to their servers, process them, and send them back.",
+      "link": "https://medium.com/@ignousamad/many-free-online-image-tools-upload-your-photos-to-their-servers-process-them-and-send-them-back-1a86fe887bf6?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:24:11+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "What Does a Digital Marketing Agency Actually Do in the AI Era?",
+      "link": "https://medium.com/@raviwordpress2000/what-does-a-digital-marketing-agency-actually-do-in-the-ai-era-3c622a7fe4e8?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:23:39+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Botpress Just Changed Variable Management: What You Need to Know About the New System",
+      "link": "https://medium.com/@bibibo.25296/botpress-just-changed-variable-management-what-you-need-to-know-about-the-new-system-da950a3b435f?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:22:31+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "How Logistics Managers and Importers Use AI to Dispute Demurrage Bills and Win Cargo Damage Claims",
+      "link": "https://medium.com/@solveos.ai/how-logistics-managers-and-importers-use-ai-to-dispute-demurrage-bills-and-win-cargo-damage-claims-39c6bbc2d3c7?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:21:02+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "12 AI Prompt Websites Worth Bookmarking for AI Builders",
+      "link": "https://medium.com/@8080AI/12-ai-prompt-websites-worth-bookmarking-for-ai-builders-e4683d9f3628?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:20:24+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Energy-Aware Computing: Rethinking the Future of Intelligent Computer Systems",
+      "link": "https://medium.com/@hananedashteban/energy-aware-computing-rethinking-the-future-of-intelligent-computer-systems-630551ef6c0e?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:19:37+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Stop Buying AI Agents. Start Building Harnesses.",
+      "link": "https://medium.com/data-science-collective/stop-buying-ai-agents-start-building-harnesses-3ee9740ffe23?source=rss------artificial_intelligence-5",
+      "published": "2026-12-01T11:19:26+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "published": "2026-12-01T08:30:00+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "60場機關資安稽核揭露四大面向六大缺失，物聯網安全設定問題最普遍",
+      "link": "https://www.ithome.com.tw/news/180935",
+      "published": "2026-12-01T07:12:09+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "奈及利亞耗時9月打造國家級永續申報平臺，整合企業揭露及推動監管數位化",
+      "link": "https://www.ithome.com.tw/news/180933",
+      "published": "2026-12-01T06:12:18+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    }
+  ]
+}
