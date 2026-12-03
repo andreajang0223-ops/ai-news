@@ -1,469 +1,323 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-02T18:09:46.357451+00:00",
-  "count": 43,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T22:08:48.029364+00:00",
+  "count": 31,
   "items": [
     {
       "source": "Dev.to AI",
-      "title": "Claude Code forgets everything. Here is memory that checks itself",
-      "link": "https://dev.to/threadctx_dev/claude-code-forgets-everything-here-is-memory-that-checks-itself-4mo9",
-      "published": "2026-12-02T17:55:00+00:00",
-      "summary": "探討 Claude Code 的記憶限制與 context 管理問題，並提供自動檢查與優化記憶的實務做法。這能避免 CLAUDE.md 過於龐大導致 API 成本激增與資訊過期。",
+      "title": "How I Test an LLM Feature So It Doesn't Break in Production - By Gopi Gugan",
+      "link": "https://dev.to/gopigugan/how-i-test-an-llm-feature-so-it-doesnt-break-in-production-by-gopi-gugan-4ghc",
+      "published": "2026-12-03T21:58:54+00:00",
+      "summary": "作者分享在開發 LLM 功能時進行測試的實務經驗，強調傳統單元測試無法應對模型輸出不確定性的問題。這對於想將 AI 整合進軟體產品的工作流程具有極高實用價值。",
       "category": "應用案例",
       "importance": 4,
-      "skills": [
-        "claude-code"
-      ]
+      "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "Why Your AI Agent Passed the Demo and Failed in Production: A Field Guide for Engineers",
-      "link": "https://medium.com/@kankit570/why-your-ai-agent-passed-the-demo-and-failed-in-production-a-field-guide-for-engineers-2cf36eab5355?source=rss------artificial_intelligence-5",
-      "published": "2026-12-02T17:54:59+00:00",
-      "summary": "分析 AI Agent 從概念展示到實際落地生產環境時常面臨的失敗模式。為開發者提供改進系統穩定度與 Context 管理的實戰指南。",
+      "title": "The Bookend Rule: what hand-sculpted Arabic cinema lettering taught me about directing AI video",
+      "link": "https://medium.com/design-bootcamp/the-bookend-rule-what-hand-sculpted-arabic-cinema-lettering-taught-me-about-directing-ai-video-8c8f44250a30?source=rss------artificial_intelligence-5",
+      "published": "2026-12-03T21:49:56+00:00",
+      "summary": "作者將傳統手繪電影字體的設計經驗結合至 AI 生成影片工作流，提出需在首尾加上人類實體控制點的「首尾規則」。對從事視覺與生成式圖像/影片設計者極具啟發性。",
       "category": "應用案例",
       "importance": 4,
       "skills": [
+        "imagen",
         "prompt-engineering"
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "published": "2026-12-02T14:35:00+00:00",
-      "summary": "OpenAI 將 Dots AI Agent 功能下放給每月 20 美元的 ChatGPT Plus 訂閱用戶，並更新了行動版介面。這大幅降低了普及型 AI 代理工具的使用門檻。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "published": "2026-12-02T14:30:00+00:00",
-      "summary": "OpenAI 宣佈將 Dots AI 代理功能從原本每個月 100 美元的高階方案調降至 20 美元的 Plus 方案即可使用。這讓一般使用者與個人創作者能以更低成本體驗進階 AI 工作流程。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": []
-    },
-    {
       "source": "iThome",
-      "title": "Astral推出Python型別檢查器ty 1.0，OpenAI轉用後檢查速度達原本24倍",
-      "link": "https://www.ithome.com.tw/news/180948",
-      "published": "2026-12-02T03:12:45+00:00",
-      "summary": "Astral 發布以 Rust 開發的 Python 型別檢查器 ty 1.0，已被 OpenAI 採納並帶來高達 24 倍的速度提升。這大幅增強了 Python 自動化開發與程式碼維護的效率。",
+      "title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
+      "link": "https://www.ithome.com.tw/news/180999",
+      "published": "2026-12-03T03:12:05+00:00",
+      "summary": "Perplexity 遭到駭客使用開源 AI Agent 框架 Cairn 發動自動化網路攻擊，試圖竊取雲端與 Bedrock 憑證。這是首批被揭露的真實 AI 自主攻擊案例，標誌著 AI 代理安全防護重要性的大幅提升。",
+      "category": "產業動態",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "Leave a Nest 資訊長分享如何使用個人 AI 助手（dot）自動檢查簡報過時資訊並處理 Slack 內的 IT 需求。這展示了 AI 工具在職場日常任務與自動化流程中的實際應用。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "published": "2026-12-02T19:21:36+00:00",
+      "summary": "Google 發布 Gemini 4 Live 與即時翻譯功能，帶來顯著的語音互動速度提升。這讓語音 AI 在即時對話與多語言溝通工作流程上的應用更加實用流暢。",
+      "category": "模型發布",
+      "importance": 4,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "2026-12-02T01:05:00+00:00",
+      "summary": "OpenAI 與 Salesforce 擴大合作，將銷售與營運工作流程直接整合進 ChatGPT 與 dots。這讓使用者能直接在 AI 界面中檢索 CRM 數據並執行業務自動化流程。",
       "category": "工具更新",
       "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Build a Voicemail Generator with ElevenLabs API",
+      "link": "https://dev.to/voice_developer/build-a-voicemail-generator-with-elevenlabs-api-2pk7",
+      "published": "2026-12-03T21:58:15+00:00",
+      "summary": "介紹如何利用 ElevenLabs API 結合文字轉語音技術，打造個人化的語音留言生成器。展示了如何將現代語音合成 API 快速整合進小型應用中。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Muse vs ChatGPT Dots vs Claude Duet: the free-start test",
+      "link": "https://dev.to/ethan_parker_e7bb94333a79/muse-vs-chatgpt-dots-vs-claude-duet-the-free-start-test-186i",
+      "published": "2026-12-03T21:54:22+00:00",
+      "summary": "實測比較 Muse、ChatGPT Dots 與 Claude Duet 三款 AI Agent 工具的新手上手門檻與使用限制。為想要開始使用 AI 代理工具的使用者提供選用參考。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "This 27-Billion-Parameter AI Model Learns to Use the Internet by Actually Using It",
+      "link": "https://medium.com/@Pop123/this-27-billion-parameter-ai-model-learns-to-use-the-internet-by-actually-using-it-c60fa2580cde?source=rss------artificial_intelligence-5",
+      "published": "2026-12-03T21:46:45+00:00",
+      "summary": "Ai2 發布擁有 270 億參數的視覺網路瀏覽 Agent 模型 MolmoWeb 2，能透過真實網頁互動學習操作。展現了 AI Agent 在自動化操作複雜網頁介面上的最新突破。",
+      "category": "模型發布",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Journal Figure Reproduction | Python Implementation of a Full-Process Framework for Multi-Class…",
+      "link": "https://medium.com/codetodeploy/journal-figure-reproduction-python-implementation-of-a-full-process-framework-for-multi-class-4a1e39a75104?source=rss------artificial_intelligence-5",
+      "published": "2026-12-03T21:45:00+00:00",
+      "summary": "展示如何使用 Python 實作多分類模型的評估與可解釋性分析流程，並自動生成期刊等級的圖表。對於需要以 Python 進行資料分析與視覺化自動化的開發者相當實用。",
+      "category": "應用案例",
+      "importance": 3,
       "skills": [
         "python-automation"
       ]
     },
     {
-      "source": "Hacker News",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "published": "2026-12-02T01:56:11+00:00",
-      "summary": "文章指出使用程式碼生成視覺圖像比起純影像擴散模型更具結構性與控制力。這為結合程式寫作與 AI 視覺創作的工作流程提供了極具實用價值的替代方案。",
-      "category": "社群討論",
-      "importance": 4,
-      "skills": [
-        "imagen",
-        "python-automation",
-        "prompt-engineering"
-      ]
+      "source": "Hugging Face",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published": "2026-12-03T05:01:31+00:00",
+      "summary": "Hugging Face 發表 1B 參數以下的新型端側視覺語言模型 VisionPsy2，突破小模型在影像理解上的性能瓶頸。這對於需要在移動端或嵌入式設備上部署輕量級 AI 視覺應用的開發者非常重要。",
+      "category": "模型發布",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "HPE利用CXL技術讓DDR4記憶體可延用於新伺服器，從硬體架構推動IT設備循環利用",
+      "link": "https://www.ithome.com.tw/news/181001",
+      "published": "2026-12-03T04:12:54+00:00",
+      "summary": "HPE 推出基於 CXL 技術的記憶體擴充方案，允許企業將既有的 DDR4 記憶體接續使用於新世代伺服器。這能有效降低 AI 算力建置帶動的記憶體採購成本並促進硬體循環利用。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
     },
     {
       "source": "OpenAI",
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI 發布經濟研究報告，分析企業對前沿推理模型需求的快速成長與不同職位的使用差異。這展現了推理型 AI 在企業端工作流程中逐步普及的趨勢。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI adoption is an org design problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "published": "2026-12-02T18:22:32+00:00",
+      "summary": "Hacker News 熱議文章主張 AI 能否成功落地本質上是「組織設計」問題而非僅是技術問題。文章強調企業需要重新設計團隊架構與流程才能真正發揮 AI 工具的效益。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "SubQSavant: 4M Context Window LLM",
+      "link": "https://subq.ai/",
+      "published": "2026-12-02T16:21:27+00:00",
+      "summary": "SubQSavant 推出的 LLM 支援高達 400 萬 token 的超大上下文視窗。這對於需要一次處理大型程式庫、龐大資料庫或長篇文件分析的應用場景相當具優勢。",
+      "category": "模型發布",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "OpenAI",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
       "published": "2026-12-02T00:00:00+00:00",
-      "summary": "OpenAI 將主動式助理功能 Dots 推廣至全球 ChatGPT Plus 用戶，可跨應用程式執行日常任務。這代表個人 AI 代理朝向實際生活與工作工作流的進一步整合。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "published": "2026-12-01T16:27:59+00:00",
-      "summary": "社群深入比較 Claude 的 5 分鐘快取與 GPT 的 30 分鐘 Prompt 快取的成本差異。這對於頻繁呼叫 API 的開發者而言，提供了顯著優化 Prompt 成本的實用考量。",
-      "category": "社群討論",
-      "importance": 4,
-      "skills": [
-        "claude-api",
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "published": "2026-11-30T20:13:36+00:00",
-      "summary": "亞馬遜再度進軍生產力軟體市場，導入可自動編輯與評論文件、表格及簡報的 AI Agent。這將進一步改變團隊日常辦公與文件協作的工作流程。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "InvisiScan- An AI tool to assist us code!",
-      "link": "https://dev.to/tavishshukla/invisiscan-an-ai-tool-to-assist-us-code-4nfo",
-      "published": "2026-12-02T17:54:31+00:00",
-      "summary": "一名國中生開發了開源 AI 輔助工具 InvisiScan，旨在防止開發者將程式碼或 Log 貼給 AI 時洩露敏感資訊。提供個人開發者更安全的 AI 協作經驗。",
-      "category": "工具更新",
+      "summary": "GoDaddy 將 OpenAI 的 Daybreak 導入日常資安工作，用於加速程式碼審查與漏洞排查。該案例展示了 AI 在企業實際產品開發與安全流程中的整合應用。",
+      "category": "應用案例",
       "importance": 3,
       "skills": []
     },
     {
       "source": "Dev.to AI",
-      "title": "InvisiScan! An AI tool to assist us!",
-      "link": "https://dev.to/tavishshukla/invisiscan-an-ai-tool-to-assist-us-11b",
-      "published": "2026-12-02T17:54:06+00:00",
-      "summary": "介紹開源工具 InvisiScan 如何在寫程式過程中幫忙過濾敏感數據與系統日誌。解決開發者常將機密資訊誤傳給 AI 助理的隱私痛點。",
+      "title": "AI Risk for Aviation in the UAE",
+      "link": "https://dev.to/observeri_technologies_4b/ai-risk-for-aviation-in-the-uae-1460",
+      "published": "2026-12-03T21:58:10+00:00",
+      "summary": "探討阿聯酋航空業在導入 AI 於航班規劃與營運維護後，所面臨的營運風險與管理挑戰。這有助於理解 AI 在大型產業落地時需考量的安全規範。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "What Jensen Huang Told Congress in the Nvidia Chip Diversion Hearing",
+      "link": "https://dev.to/kami_butt_69b922ade8de012/what-jensen-huang-told-congress-in-the-nvidia-chip-diversion-hearing-5fhl",
+      "published": "2026-12-03T21:56:55+00:00",
+      "summary": "報導輝達執行長黃仁勳針對晶片流向與出口管制爭議接受美國國會聽證調查的過程。反映了全球 AI 晶片供應鏈面臨的地緣政治與合規壓力。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Open-weights Apache-2.0: qué son",
+      "link": "https://dev.to/beanstechbr/open-weights-apache-20-que-son-152c",
+      "published": "2026-12-03T21:55:00+00:00",
+      "summary": "解析 Apache-2.0 開源許可證在開放權重 AI 模型上的應用條件，說明其對商業採用的寬鬆規定。幫助開發者評估開源模型整合至商業產品時的法規風險。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "ManyChat Pricing in 2026: Every Plan, What Active Contacts Cost, and a Free Alternative",
+      "link": "https://dev.to/hermoso/manychat-pricing-in-2026-every-plan-what-active-contacts-cost-and-a-free-alternative-4n5l",
+      "published": "2026-12-03T21:51:27+00:00",
+      "summary": "分析自動化行銷工具 ManyChat 的 2026 年最新定價與聯絡人計費機制，並比較免費替代方案。適合需要評估社群訊息自動化成本的使用者。",
       "category": "工具更新",
-      "importance": 3,
+      "importance": 2,
       "skills": []
     },
     {
-      "source": "TechCrunch AI",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "published": "2026-12-02T17:02:00+00:00",
-      "summary": "Sonar 執行長指出 AI 軟體工廠與 Coding Agent 仍高度需要人類提供正確的 Context 與邊界條件。強調了人在 AI 輔助開發流程中的不可替代性。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "claude-code",
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "published": "2026-12-02T16:00:00+00:00",
-      "summary": "Instagram 要求所有逼真的 AI 生成圖像必須明確標註，防止用戶誤認真實照片。這對於使用圖像生成工具發布視覺作品的創作者是一項重要政策更新。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "imagen"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "published": "2026-12-02T16:00:00+00:00",
-      "summary": "Meta 擴大 AI 內容標籤規範，未標示標籤的逼真 AI 生成圖像將無法獲得平台推薦流的流量。設計師與創作者在使用 AI 圖像工具推廣作品時需格外留意。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "imagen"
-      ]
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "published": "2026-12-02T15:59:23+00:00",
-      "summary": "Hugging Face 發表基於強化學習的開源視覺網頁 Agent 模型 MolmoWeb 2。大幅提升了 AI 在網頁介面上進行自動化操作與圖像理解的能力。",
-      "category": "模型發布",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "published": "2026-12-02T14:00:00+00:00",
-      "summary": "AWS 宣佈將 Anthropic Claude 引進其託管基礎設施，首次實現 Claude 模型的本地端（On-premises）部署。這讓高隱私需求的企業能更安全地運用 Claude API 進行整合。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "claude-api"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "published": "2026-12-02T13:01:50+00:00",
-      "summary": "印度巨頭 Jio 與埃森哲合作投資 4.8 億美元攻打美國企業級 AI 市場，結合兩者資源開發並銷售 AI 產品。這顯示國際企業正加速將 AI 解決方案商業化落地。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Motional goes driverless in Las Vegas",
-      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "published": "2026-12-02T13:00:00+00:00",
-      "summary": "Motional 與 Uber 合作在拉斯維加斯正式推出了無人駕駛的 Robotaxi 載客服務。這是自動駕駛 AI 技術與實體交通運輸結合的落地應用案例。",
+      "source": "Medium AI",
+      "title": "Building AI Data Pipelines with Snowflake and SQL",
+      "link": "https://medium.com/@muneebtariq.1214/building-ai-data-pipelines-with-snowflake-and-sql-f6fd4b2082f2?source=rss------artificial_intelligence-5",
+      "published": "2026-12-03T21:47:59+00:00",
+      "summary": "介紹如何整合 Snowflake 與 SQL 來建立穩健的 AI 資料管道。主要針對後端數據工程與企業級數據流處理。",
       "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "published": "2026-12-02T13:00:00+00:00",
-      "summary": "新創公司 Ora 獲得 7500 萬美元融資，並與 Anthropic、OpenAI 及 Google 合作研發 AI 代理技術。其目標是建構讓 AI 代理能更順暢操作網頁與任務的基礎設施。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "published": "2026-12-02T12:27:57+00:00",
-      "summary": "Google 升級搜尋與 AI Mode 功能，讓使用者更容易整合並瀏覽自己偏好的網站內容。這有助於優化 AI 搜尋體驗並提升出處網站的曝光率。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "iThome",
-      "title": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
-      "link": "https://www.ithome.com.tw/news/180969",
-      "published": "2026-12-02T06:12:09+00:00",
-      "summary": "資安研究人員展示利用重新註冊失效網域的手法成功劫持 Hugging Face 上的 Kokoro 模型帳號。這揭露了開源 AI 模型供應鏈在維護與權重安全上的重大隱憂。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "英國將派遣AI專家進駐5個地方政府，利用AI與跨機關資料共享改造公共服務",
-      "link": "https://www.ithome.com.tw/news/180961",
-      "published": "2026-12-02T04:12:55+00:00",
-      "summary": "英國政府派駐資料科學家至 5 個地方政府部署 AI 工具與資料共享，優化公共服務與需求偵測。這是政府單位運用 AI 改造實際工作流程與決策的應用案例。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "Nvidia攜手SpaceX打造太空AI超級電腦，預計2027年升空",
-      "link": "https://www.ithome.com.tw/news/180958",
-      "published": "2026-12-02T03:12:46+00:00",
-      "summary": "輝達攜手 SpaceX 推出太空運算平台與 Kyber Galaxy 太空 AI 超級電腦，預計 2027 年升空。這展示了 AI 算力硬體向極端邊緣環境部署的重大產業進展。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "Nvidia預告Nemotron 4系列模型，Super版吞吐量最高達5倍",
-      "link": "https://www.ithome.com.tw/news/180957",
-      "published": "2026-12-02T03:12:13+00:00",
-      "summary": "Nvidia 預告推出次世代開放模型 Nemotron 4 系列，其中 Super 版的生成速度提升最高達 5 倍。這能為未來機器人與決策型 AI 提供更高的運算吞吐量。",
-      "category": "模型發布",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "published": "2026-12-01T20:45:10+00:00",
-      "summary": "Google 內部藍圖顯示計畫將搜尋引擎轉型為能主動了解個人喜好並執行任務的個人知識代理。這預示著搜尋介面將發生根本性的 AI 轉型。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "published": "2026-12-01T17:34:13+00:00",
-      "summary": "Meta 發表售價 299 美元的 Muse Charm 實體 AI 硬體裝置，配備螢幕且可透過 AI 助理訂購。這展示了 AI 軟硬體整合在消費性電子產品上的最新設計樣態。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "link": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI 與 AWS 宣佈擴大合作，協助企業將 AI 模型安全部署至實際生產環境並強化資安防禦。這將簡化企業端導入 LLM 的技術架構。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "published": "2026-12-01T15:50:26+00:00",
-      "summary": "文章探討如何透過設定檔來實現工程自動化，並分享 VAKRA 專案轉化至 CUGA 的經驗。這提供了一套利用配置檔管理複雜工程流程的實務思維。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "link": "https://gomodel.enterpilot.io/",
-      "published": "2026-12-01T14:24:52+00:00",
-      "summary": "GoModel 是一款開源 AI 網關工具，可統一管理各家 AI API 的流量、成本監控與用量限制。這能協助開發者在整合多種 LLM 時進行有效率的 API 調度與預算控制。",
-      "category": "社群討論",
-      "importance": 3,
-      "skills": [
-        "claude-api",
-        "gemini"
-      ]
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "published": "2026-11-30T22:19:21+00:00",
-      "summary": "Valve 因審查機制無法承受近期爆發的大量低品質 AI 生成遊戲（AI Slop），決定取消二月的 Steam Next Fest 展覽。這顯示生成式 AI 濫用對數位發行平台與獨立開發生態系帶來嚴重干擾。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "published": "2026-11-30T22:07:30+00:00",
-      "summary": "中國新發布的管制規定可能限制美國企業取得關鍵機器人硬體，對特斯拉等過度依賴中國供應鏈的公司造成衝擊。這反映出地緣政治對硬體製造與機器人產業發展的直接影響。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "published": "2026-12-02T16:55:23+00:00",
-      "summary": "輝達執行長黃仁勳在閉門聽證會中就晶片轉運與政治壓力問題發表證詞。反映出當前全球 AI 硬體供應鏈與地緣政治緊張局勢。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI 'Prepping' for the Medium Term",
-      "link": "https://anil.recoil.org/notes/ai-prepping",
-      "published": "2026-12-02T16:04:33+00:00",
-      "summary": "Hacker News 社群熱烈討論面對中短期 AI 迅速演進時的個人準備與防禦策略。引發關於職業技能轉型與工作流程調適的深思。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hugging Face",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "published": "2026-12-02T15:06:47+00:00",
-      "summary": "研究者推出多語言基準測試 EVA-Bench，指出英文評測分數無法完整代表模型在非英文環境的實際能力。強調多語言應用情境下的客觀評估標準。",
-      "category": "研究論文",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "published": "2026-12-02T14:48:05+00:00",
-      "summary": "知名遊戲引擎 GameMaker 採用了類似 Godot 的 AI 使用政策，為社群貢獻設定清晰基準。此舉有助於確立遊戲開發工具中 AI 內容的統一倫理與規範。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Objections to \"AI\"",
-      "link": "https://eugenrochko.com/robots",
-      "published": "2026-12-02T14:34:39+00:00",
-      "summary": "Hacker News 上針對大眾對 AI 發展質疑與反對意見的熱烈討論。反映了當前開發者社群對 AI 技術擴張及其潛在負面影響的多方思辨。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Will Congress hunt Jensen Huang for sport?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-      "published": "2026-12-02T12:00:00+00:00",
-      "summary": "討論矽谷過度將 NVIDIA 公司價值綁定於執行長黃仁勳個人個人聲望的風險，以及可能面臨的國會審查。反映出當前 AI 晶片硬體龍頭所面臨的政治與產業戰略局勢。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "published": "2026-12-02T11:52:13+00:00",
-      "summary": "討論 Rich Sutton 著名的「苦澀的教訓」（The Bitter Lesson）如何持續塑造當前 AI 工廠與計算資源的架構。探討演算法與通用算力對 AI 發展的根本影響。",
-      "category": "社群討論",
       "importance": 2,
       "skills": []
     },
     {
       "source": "arXiv cs.AI",
-      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
-      "link": "https://arxiv.org/abs/2612.00018",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "研究探討具身 AI 代理人在僅看技能名稱與簡述時選擇技能的錯誤成因與決策機制。這有助於優化代理人工具呼叫（Tool Use）機制與提示詞架構設計。",
+      "title": "Language models as blind estimators of real-world health data",
+      "link": "https://arxiv.org/abs/2612.02538",
+      "published": "2026-12-03T05:00:00+00:00",
+      "summary": "研究測試 LLM 能否盲測估算未公開的真實醫療數據，並評估其對自身估算結果不確定性的感知。結果揭示了 LLM 作為數據分析輔助工具時的隱患與精準度極限。",
       "category": "研究論文",
       "importance": 2,
-      "skills": [
-        "prompt-engineering"
-      ]
+      "skills": []
     },
     {
-      "source": "The Verge AI",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "published": "2026-12-01T22:15:33+00:00",
-      "summary": "Google 推出新設定允許使用者在保留搜尋歷史的同時退出 AI 模型訓練。這給予使用者在運用 Google AI 服務時更彈性的隱私控制權。",
-      "category": "產業動態",
+      "source": "arXiv cs.AI",
+      "title": "Multimodal AI Detection In Two Words",
+      "link": "https://arxiv.org/abs/2612.02621",
+      "published": "2026-12-03T05:00:00+00:00",
+      "summary": "研究提出一種擴充新詞學習的新方法，能以極簡方式實現文字、圖片、音訊與影片的多模態 AI 生成檢測。這大幅提升了內容驗證工具的可解釋性與跨模態偵測效率。",
+      "category": "研究論文",
       "importance": 2,
-      "skills": [
-        "gemini"
-      ]
+      "skills": []
     },
     {
-      "source": "The Verge AI",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "published": "2026-12-01T21:07:43+00:00",
-      "summary": "針對 Anthropic 研發模型破譯 RSA 加密的傳聞，官方論文證明該演算法在實務上根本無法施行。這打破了近期關於 AI 摧毀網路加密防禦的過度恐慌。",
+      "source": "iThome",
+      "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊",
+      "link": "https://www.ithome.com.tw/news/180998",
+      "published": "2026-12-03T02:12:47+00:00",
+      "summary": "加拿大與瑞士政府揭露遭 AI 輔助與 AI Agent 執行的網路攻擊事件，影響大量政府文件與關鍵基礎設施。這顯示 AI Agent 攻擊已從理論隱患轉變為現實的安全威脅。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
     },
     {
       "source": "Hacker News",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "published": "2026-12-01T12:13:00+00:00",
-      "summary": "Linux 核心的 Squashfs 專案提交了修補程式，專門清理並修正由 AI 工具生成的程式碼品質與風格問題。這突顯出開源社群在面對 AI 生成程式碼大量導入時所面臨的維護挑戰。",
+      "title": "Sanders Declares a National Emergency on AI",
+      "link": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "published": "2026-12-03T01:34:12+00:00",
+      "summary": "美國參議員桑德斯發言宣示 AI 帶來的威脅已達國家緊急狀態，引發社群熱議。這反映出政治層面對 AI 自動化所導致的失業與社會轉型風險高度關注。",
       "category": "社群討論",
       "importance": 2,
       "skills": []
     },
     {
-      "source": "Hugging Face",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "published": "2026-11-30T22:15:02+00:00",
-      "summary": "Hugging Face 發布 2026 年秋季開源 AI 報告，綜覽當前開源模型生態與社群發展動向。這有助於掌握開源 AI 模型的最新資源與整體發展趨勢。",
+      "source": "Hacker News",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "published": "2026-12-02T21:26:00+00:00",
+      "summary": "WireGuard 社群討論後量子密碼學升級規劃，並關注 AI 技術對密碼學發現帶來的持續影響。這強調了底層網路安全協定如何面對 AI 與量子計算帶來的挑戰。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "OpenAI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "OpenAI、Google、Anthropic 等巨頭聯合聲明支持加速推動 NIST 的後量子密碼學標準。這標誌著主流 AI 與科技企業開始正視並著手轉型應對量子計算的安全威脅。",
       "category": "產業動態",
       "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Voice Code Bench 正式加入 Open ASR 排行榜，專門用於評估語音辨識模型處理程式碼的能力。這項更新有助於推動語音編程與相關工具的基準測試發展。",
+      "category": "工具更新",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "OpenTimestamps en Bitcoin",
+      "link": "https://dev.to/beanstechbr/opentimestamps-en-bitcoin-2i2k",
+      "published": "2026-12-03T21:55:00+00:00",
+      "summary": "介紹利用比特幣區塊鏈不可篡改特性進行數位文件時間戳認證的 OpenTimestamps 協定。主要探討加密技術與資料認證，與 AI 應用關聯較低。",
+      "category": "應用案例",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "全錄更換英國印表機的QR Code服務標籤，起因是舊網域失效，用戶掃描會導向成人網站",
+      "link": "https://www.ithome.com.tw/news/181003",
+      "published": "2026-12-03T04:12:19+00:00",
+      "summary": "全錄因為舊服務網域失效未續約，導致印表機上的實體 QR Code 標籤掃描後被導向成人網站而緊急更換。此事件揭示了實體產品與數位網域生命週期管理不當產生的資安威脅。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "published": "2026-12-03T00:23:12+00:00",
+      "summary": "伊朗威脅將對美國 AI 資料中心發動攻擊，引發部分不滿設施運作的當地居民主動寄送地址。該事件凸顯了 AI 基礎設施興建引發的在地民怨與地緣政治風險。",
+      "category": "社群討論",
+      "importance": 1,
       "skills": []
     }
   ]
