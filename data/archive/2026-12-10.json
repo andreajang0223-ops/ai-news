@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:13:15.963561+00:00",
+  "count": 42,
+  "items": [
+    {
+      "source": "Ars Technica AI",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "published": "2026-12-08T17:14:00+00:00",
+      "summary": "Google 發布全新 Nano Banana 3 圖像模型，支援去背透明背景與圖層控制，並整合至 Gemini 生態系。這大幅提升了視覺生成與圖像後製的實用度，極具設計應用價值。",
+      "category": "模型發布",
+      "importance": 5,
+      "skills": [
+        "gemini",
+        "imagen"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Why Sanitized ERP Exports Break Factory AI: A 4-Step Engineering Playbook for Legacy Manufacturers",
+      "link": "https://dev.to/zhizaofde/why-sanitized-erp-exports-break-factory-ai-a-4-step-engineering-playbook-for-legacy-manufacturers-26fk",
+      "published": "2026-12-10T11:10:38+00:00",
+      "summary": "分析傳統製造業在建立 AI 知識庫與自動報價系統時常見的資料缺陷陷阱，並提供實務整合指南。這對於想將 AI 導入傳統工業生產與報價流程的設計與工程團隊極具參考價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "How I made a song and its music video with AI",
+      "link": "https://medium.com/design-bootcamp/how-i-made-a-song-and-its-music-video-with-ai-6b726fa3d389?source=rss------artificial_intelligence-5",
+      "published": "2026-12-10T10:51:57+00:00",
+      "summary": "完整記錄如何串聯 Suno、Midjourney 與 Claude，從歌詞構想製作出包含 53 個分鏡的音樂影片。這是極具參考價值的跨 AI 工具視覺與音訊整合工作流案例。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "imagen",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "3 AI Tools for Debugging API Integrations",
+      "link": "https://medium.com/@myln5vty/3-ai-tools-for-debugging-api-integrations-fab380109f8c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-10T10:51:50+00:00",
+      "summary": "介紹三種用於除錯 API 整合的 AI Agent 工具，包含桌面型、終端機 CLI 型與 IDE 外掛。這能提升開發者利用 Agentic AI 進行程式碼維護與除錯的效率。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "claude-code"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "15 Days to 2027: The AI Skills Every DevOps Engineer Needs Before January",
+      "link": "https://shiv-jani.medium.com/15-days-to-2027-the-ai-skills-every-devops-engineer-needs-before-january-48fb5a86e813?source=rss------artificial_intelligence-5",
+      "published": "2026-12-10T10:51:11+00:00",
+      "summary": "這篇文章提供了一份為期 15 天的實用學習計畫，幫助工程師掌握 LLM、MCP 與 AI Agent 等關鍵技術。透過具體的應用範例，引導如何將 AI 工具整合至實際開發與營運流程中。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "fusion-mcp"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published": "2026-12-09T22:30:00+00:00",
+      "summary": "Google 宣布 Google AI Ultra 訂閱用戶可在 Amp Code、Vercel 等第三方 AI 編程工具中直接調用 Gemini 模型。這讓開發者與設計師能更彈性地將 Gemini 整合至自動化與開發工作流程中。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Hugging Face",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published": "2026-12-09T19:14:53+00:00",
+      "summary": "Hugging Face 展示如何在 24 小時內利用小型語言模型（SLM）與高效能工作站快速開發出實用 AI 應用。這提供給開發者與設計師在邊緣端或本地端部署輕量化 AI 應用的極佳範例。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "OpenAI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "OpenAI 展示如何運用 Codex 進行漏洞自動化回應、評估軟體風險並在補丁發布前測試防禦。這展現了 AI 程式碼生成在系統安全與自動化維運上的具體實務應用。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Google 將 Nano Banana 3 圖像模型引入搜尋功能，提供透明背景與精準的逐步圖像編輯。使用者可以直接在搜尋介面完成高品質圖像創作與修飾。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "gemini",
+        "imagen"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "A 200 OK is not an AI citation: a reproducible GEO readiness check",
+      "link": "https://dev.to/studio-pronta/a-200-ok-is-not-an-ai-citation-a-reproducible-geo-readiness-check-1m9l",
+      "published": "2026-12-10T11:07:35+00:00",
+      "summary": "提出一套可重複執行的檢測流程，協助工程師驗證網站是否能被 AI 搜尋引擎成功檢索與引用。這對於優化產品網頁在 AI 時代的曝光率相當實用。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Using ElevenLabs for Corporate Training Videos",
+      "link": "https://dev.to/voice_developer/using-elevenlabs-for-corporate-training-videos-1fhi",
+      "published": "2026-12-10T11:07:19+00:00",
+      "summary": "分享如何利用 ElevenLabs 的 AI 語音複製與文字轉語音技術，降低企業培訓影片製作與更新的成本。此案例展示了 AI 語音工具在跨媒體內容創作中的落地方法。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "From a written story to a finished song with SongStory",
+      "link": "https://dev.to/nora_songstory/from-a-written-story-to-a-finished-song-with-songstory-5e2p",
+      "published": "2026-12-10T11:05:53+00:00",
+      "summary": "開發者介紹了 SongStory 工具，能將純文字故事先生成可編輯的歌詞再轉為歌曲。這展示了生成式 AI 在文字到音樂創作中的分段工作流程設計。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "AI video generator pricing, explained: model costs, markups and how to compare tools",
+      "link": "https://dev.to/hermoso/ai-video-generator-pricing-explained-model-costs-markups-and-how-to-compare-tools-41k5",
+      "published": "2026-12-10T11:05:05+00:00",
+      "summary": "拆解 AI 影片生成工具的算力成本與訂價機制，幫助使用者理解各家工具的計價邏輯。這能協助評估影像生成工具的訂閱與使用成本。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "How to Keep a Consistent Brand Voice Across Every Social Channel With AI",
+      "link": "https://medium.com/@vigneshverlynk/how-to-keep-a-consistent-brand-voice-across-every-social-channel-with-ai-bad9dd187645?source=rss------artificial_intelligence-5",
+      "published": "2026-12-10T10:50:21+00:00",
+      "summary": "介紹如何利用 AI 與系統提示詞維護跨社群平台的品牌口吻一致性，避免內容風格混亂。提供行銷與設計人員自動化輸出品牌內容的實用設定技巧。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "You Gave AI Agents Access to Your Company Data — Who Is Watching What They Do?",
+      "link": "https://medium.com/@byteinfomedia/you-gave-ai-agents-access-to-your-company-data-who-is-watching-what-they-do-2956ce1b0376?source=rss------artificial_intelligence-5",
+      "published": "2026-12-10T10:49:54+00:00",
+      "summary": "探討企業在給予 AI Agent 資料存取權限後，面臨的安全監控與權限管理風險。提醒在導入自動化 Agent 流程時，應建立相應的安全稽核機制。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hugging Face",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published": "2026-12-10T09:18:08+00:00",
+      "summary": "Hugging Face 發布 QVAC TranscribePsy2 多語言語音識別模型，大幅提升跨裝置的轉譯精準度。能優化從行動端到雲端 GPU 的語音自動化處理效率。",
+      "category": "模型發布",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "技鋼啟用旗下首座AI算力中心GAIFA，跨足GPU算力租賃市場，下一步鎖定桃園以南布局",
+      "link": "https://www.ithome.com.tw/news/181210",
+      "published": "2026-12-10T06:12:33+00:00",
+      "summary": "技鋼科技啟用首座 AI 算力中心 GAIFA，正式跨足 GPU 算力租賃與大語言模型服務市場。這將為台灣本地企業與開發者提供更方便的算力支援。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制",
+      "link": "https://www.ithome.com.tw/news/181209",
+      "published": "2026-12-10T06:12:04+00:00",
+      "summary": "英國政府發布國家資安行動計畫，預計運用 AI 代理人執行自動化網路防禦工作。同時成立專責單位處理失控 AI 系統可能引發的安全威脅。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "2026-12-10T02:00:00+00:00",
+      "summary": "Nothing 創辦人裴宇表示公司正加速轉型為 AI 導向企業，並計劃推出新型態 AI 穿戴式裝置。這反映了消費電子品牌正積極將 AI 整合至硬體產品設計與工作流程中。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "2026-12-10T00:38:14+00:00",
+      "summary": "NVIDIA 在官方財報中警示多項營運風險，包含對華出口限制與新興雲端業者挑戰。這呈現了硬體龍頭在 AI 產業鏈中面臨的市場與地緣政治挑戰。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published": "2026-12-09T23:19:04+00:00",
+      "summary": "OpenAI 為 ChatGPT 導入針對暴力風險對話的新預防干預機制，包含自動警告與暫停帳號權限。這展示了大型語言模型在產品安全治理與使用者行為防護上的實務機制。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "published": "2026-12-09T21:17:22+00:00",
+      "summary": "新創團隊 World Mechanics 籌集 3000 萬美元，旨在深入解析生成式 AI 如何理解物理世界與驅動機器人。這對於未來 AI 結合實體產品設計與機器人互動具有潛在參考價值。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "published": "2026-12-08T19:22:29+00:00",
+      "summary": "紐約時報起訴 SpaceX，要求停止 Grok 在未經授權下抓取新聞進行訓練並銷毀相關模型。這反映出內容創作者與 AI 開發商之間關於版權與數據使用的法律爭議持續升溫。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Google Analytics 推出 Ask Advisor 功能，利用 Gemini 對話式 AI 協助使用者分析營運數據與成效。這展示了生成式 AI 整合至現有分析工具的工作流程案例。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Best AI Tools for Resume Writing in 2026: Get Hired Faster",
+      "link": "https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-resume-writing-in-2026-get-hired-faster-322o",
+      "published": "2026-12-10T11:10:21+00:00",
+      "summary": "介紹如何運用 AI 工具撰寫符合履歷篩選系統（ATS）規範的履歷，協助求職者通過第一階段審查。主要為履歷工具推薦與行銷導購內容，實用性較一般。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "英國央行找來各大金融機構CEO推動四大韌性工作，AI資安威脅和密碼敏捷性都是重點",
+      "link": "https://www.ithome.com.tw/news/181211",
+      "published": "2026-12-10T07:12:59+00:00",
+      "summary": "英國央行號召 20 家核心金融機構成立委員會，將 AI 資安威脅列為金融韌性的重點工作。旨在應對大規模服務當機與新型態網路攻擊風險。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "link": "https://arxiv.org/abs/2612.13797",
+      "published": "2026-12-10T05:00:00+00:00",
+      "summary": "論文針對 NeuralSound 與 Moises 兩款商業音樂分離服務進行基準測試，比較人聲與樂器分離的效能。研究結果能作為音訊創作者選擇 AI 工具的量化依據。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "link": "https://arxiv.org/abs/2612.13798",
+      "published": "2026-12-10T05:00:00+00:00",
+      "summary": "研究提出一種決策模型，用以評估研究人員在面對海量 AI 生成文獻時的理解速度與限制。旨在改善 AI 輔助論文閱讀與資訊摘要的系統設計。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published": "2026-12-09T22:26:39+00:00",
+      "summary": "前 X 產品負責人成立新創公司 Foil，致力於打造辨識善意與惡意 AI Agent 的信任基礎設施。隨著 AI 代理人深入數位工作流程，該技術有助於企業建立更安全的 Agent 管理環境。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published": "2026-12-09T22:19:32+00:00",
+      "summary": "AI 生物製藥新創 Valkai 完成 B 輪融資，公司估值達到 15 億美元。這顯示資本市場對 AI 在生醫跨領域應用的持續看好，但對一般設計實務無直接影響。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published": "2026-12-09T20:04:30+00:00",
+      "summary": "最新研調指出企業對 AI 基礎設施的支出成長開始放緩，「傑文斯悖論」驅動的爆發性投資面臨修正。這代表產業正從盲目擴建硬體轉向關注 AI 的實際 ROI 與應用效益。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09T18:00:00+00:00",
+      "summary": "OpenAI 與安全機構 Moonshot 合作，在 ChatGPT 中引進針對暴力與危害行為的對話內警告與安全介入機制。這展現了大型語言模型在產品化過程中的防護機制設計趨勢。",
+      "category": "工具更新",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "published": "2026-12-09T17:34:17+00:00",
+      "summary": "報導探討了網路安全向後量子加密轉型的複雜性，並提及 AI 研究正揭示某些數學演算法的弱點。雖然涉及 AI 安全研究，但距離日常 AI 工具的整合使用較遠。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "published": "2026-12-08T18:21:20+00:00",
+      "summary": "微軟總裁 Brad Smith 警告人類已對 AI 失去控制，呼籲政府應盡快實施立法監管。此舉凸顯科技巨頭對 AI 發展安全與政策推動的重視。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "published": "2026-12-08T17:53:05+00:00",
+      "summary": "AI 資料中心大量搶購記憶體晶片導致供應短缺，汽車製造商成本上升並可能推升車價。這顯示 AI 基礎設施需求已對傳統工業供應鏈造成連帶衝擊。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "# SEO folks, can you help me put my new backlink tool to the test? 🔍",
+      "link": "https://dev.to/suriya_varatharajan_92/-seo-folks-can-you-help-me-put-my-new-backlink-tool-to-the-test-57p2",
+      "published": "2026-12-10T11:05:49+00:00",
+      "summary": "作者開發了一款名為 Classify 的競爭對手反向連結分析工具，並在社群尋求測試回饋。主要為個人新工具的宣傳貼文。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "澳洲社群媒體年齡限制首度開罰，TikTok疑未依要求提供調查文件",
+      "link": "https://www.ithome.com.tw/news/181208",
+      "published": "2026-12-10T06:12:36+00:00",
+      "summary": "澳洲網路安全監管機構因 TikTok 未提交年齡限制調查文件開罰 36.4 萬澳元。此為澳洲擴大監管權限後針對社群平台的首例裁罰。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published": "2026-12-09T21:48:56+00:00",
+      "summary": "NVIDIA 宣布執行長黃仁勳在該財政年度結束前的底薪降至 1 美元。此訊息屬於企業高層薪酬政策調整，與 AI 實用工具及技術開發無關。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "published": "2026-12-09T21:15:28+00:00",
+      "summary": "美國執法部門解封的法庭文件揭露了涉嫌非法走私 NVIDIA 晶片至中國的具體過程。此事件反映了高階 AI 晶片的地緣政治管控現況，無直接工具應用價值。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "published": "2026-12-09T20:53:13+00:00",
+      "summary": "美國參議員提出暫緩建設資料中心法案，反映出當地選民對 AI 基礎設施龐大耗電與資源佔用的不滿。這展現了 AI 技術擴展時所面臨的社會與環保阻力。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "published": "2026-12-09T18:20:18+00:00",
+      "summary": "Cloudflare 執行長在 X 上發表關於加密貨幣受量子計算威脅的言論，引發與加密貨幣社群的激烈辯論。該事件聚焦於資安與密碼學，與 AI 設計應用無關。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "published": "2026-12-08T14:30:39+00:00",
+      "summary": "Ars Technica 將舉辦線上講座，邀請參與起草 AI 權利法案的專家探討如何確保 AI 發展符合社會福祉。此活動主要關注 AI 倫理與公共政策議題。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    }
+  ]
+}
