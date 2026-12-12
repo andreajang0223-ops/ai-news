@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:18:42.893089+00:00",
+  "count": 38,
+  "items": [
+    {
+      "source": "Dev.to AI",
+      "title": "Frontier Models Race Ahead on Price and Speed While On-Device Multimodal AI Quietly Catches Up",
+      "link": "https://dev.to/felipe0liveira/frontier-models-race-ahead-on-price-and-speed-while-on-device-multimodal-ai-quietly-catches-up-13if",
+      "published": "2026-12-12T12:06:36+00:00",
+      "summary": "彙整最新 AI 模型發布，包含精準多輪圖像編輯模型 Nano Banana 3 與 Gemini 4 Live 等動態。這些強大的多模態與裝置端 AI 技術將為視覺設計與應用整合帶來革新。",
+      "category": "模型發布",
+      "importance": 5,
+      "skills": [
+        "gemini",
+        "imagen"
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11T19:00:00+00:00",
+      "summary": "OpenAI 正式推出全新旗艦模型 GPT-6.3 Astra，主打處理高難度複雜任務與更強大的推理能力。這代表基礎模型能力的顯著突破，將影響未來的 AI 產品應用開發。",
+      "category": "模型發布",
+      "importance": 5,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "published": "2026-12-11T19:00:00+00:00",
+      "summary": "OpenAI 發表 GPT-6.3 Astra，強調實現原生視訊與音訊理解，無需拆解為靜態圖像與文字逐字稿即可直接處理。這大幅提升多模態互動與即時處理效率，有利於多媒體工作流程整合。",
+      "category": "模型發布",
+      "importance": 5,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "A Trello-style board to keep control of your Claude Code chats",
+      "link": "https://medium.com/@sebastianbarria/a-trello-style-board-to-keep-control-of-your-claude-code-chats-89be110bb83c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:12:42+00:00",
+      "summary": "本文介紹如何利用類 Trello 的看板工具來管理與視覺化 Claude Code 的對話紀錄。這能幫助開發者掌握多個 AI 程式設計任務的進度，有效提升工作流程效率。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-code"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Integrating AI Voice with Notion and Productivity Tools",
+      "link": "https://dev.to/voice_developer/integrating-ai-voice-with-notion-and-productivity-tools-lad",
+      "published": "2026-12-12T12:07:01+00:00",
+      "summary": "探討將語音 AI 與 Notion 等生產力工具整合的工作流程，實現在通勤或工作時進行語音筆記與摘要生成。這能協助設計與開發者簡化資料收集與專案管理步驟。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Implementing the Saga Pattern for State Rollbacks in AI Agents",
+      "link": "https://dev.to/rahuldubey391/implementing-the-saga-pattern-for-state-rollbacks-in-ai-agents-4ghf",
+      "published": "2026-12-12T12:06:26+00:00",
+      "summary": "本文介紹如何將 Saga 模式應用於 AI Agent，解決多步驟工具調用途中失敗時的狀態回滾問題。這對於構建具備高容錯與可靠性的自動化 AI 工作流程相當重要。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-api"
+      ]
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "published": "2026-12-10T17:25:57+00:00",
+      "summary": "Google 升級 Gemini Notebook 模型，宣稱能減少高達 93% 的 AI 幻覺並顯著提升回應速度。這將大幅提高使用者在整理資料與筆記研究時的可靠度與效率。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Playground 擴展至 30 多國與 40 種語言，讓使用者無需編程即可在瀏覽器中建構並分享遊戲。這大幅降低了無程式背景者打造互動視覺原型的門檻。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Un tablero tipo Trello para no perder el control de tus chats de Claude Code",
+      "link": "https://medium.com/@sebastianbarria/un-tablero-tipo-trello-para-no-perder-el-control-de-tus-chats-de-claude-code-6c6d8b91a68f?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:11:07+00:00",
+      "summary": "介紹透過類 Trello 看板管理 Claude Code 對話的工具與實務思維（西班牙文版）。針對使用 Claude Code 處理複雜專案的使用者提供了實用的管理建議。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "claude-code"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "Your Dashboard Is Green. That Proves Almost Nothing.",
+      "link": "https://thush97.medium.com/your-dashboard-is-green-that-proves-almost-nothing-2abd2182fc7d?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:08:56+00:00",
+      "summary": "分析 AI SaaS 服務中四種傳統監控工具無法偵測到的隱性故障。這有助於理解 AI 應用在實際上線後面臨的穩定度與服務監控挑戰。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How much latency does a coding-agent harness add?",
+      "link": "https://dev.to/ox_runtime/how-much-latency-does-a-coding-agent-harness-add-47dl",
+      "published": "2026-12-12T12:06:52+00:00",
+      "summary": "實測比較程式碼 Agent 框架在產出首字與完成整趟任務時的延遲差異。這有助於了解使用 Agentic Coding 工具時的真實效能瓶頸與使用者體驗。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": [
+        "claude-code"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12T00:11:21+00:00",
+      "summary": "Zoox 共同創辦人推出可變形配送機器人，旨在打造完全免收配送費的新新型商業模式。此案例展示了工業設計與自動化機器人技術結合的產品創新。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published": "2026-12-11T23:13:05+00:00",
+      "summary": "Google 的 SynthID 檢測工具新增支援 C2PA 標準，可進一步辨識更多 AI 生成或修改的媒體內容與背景資訊。這有助於設計師追蹤並管理圖像資產的 AI 來源與版權。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "imagen"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T21:59:56+00:00",
+      "summary": "Apple HomeView 發布重大更新，允許使用者在智慧裝置上直接與 ChatGPT、Gemini 及 Claude 等第三方 AI 助理對話。這代表語音與智慧家居硬體進一步整合主流 AI 助理，擴展了終端互動情境。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "published": "2026-12-10T19:48:22+00:00",
+      "summary": "Amazon 規劃於 2027 年推出智慧眼鏡等多款行動 AI 硬體裝置，響應消費者對隨身 AI 的需求。對於工業設計師而言，這揭示了穿戴式 AI 產品未來形態與產品設計的新趨勢。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Google 更新 SynthID 偵測器，支援 C2PA 內容憑證驗證並推出 Verify AI API。這提供了更完善的工具來辨識 AI 生成圖像與內容的來源 authenticity。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "summary": "Google Search Live 為語音對話新增即時視覺化回應功能，讓對話式搜尋能同時展現圖像與視覺資訊。這強化了多模態 AI 的互動體驗與搜尋實用性。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "I Thought MLX Had Made My RTX 5060 Ti 34% Faster. Then I Checked the Math.",
+      "link": "https://dev.to/trustcoreaisystems/i-thought-mlx-had-made-my-rtx-5060-ti-34-faster-then-i-checked-the-math-3g0p",
+      "published": "2026-12-12T12:08:10+00:00",
+      "summary": "作者測試在 NVIDIA GPU 上執行 Apple MLX 框架的效能，發現基準測試差異來自數值精度的改變而非硬體加速。提醒開發者在進行 AI 模型測試時須注意精度對結果的影響。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "This “Black Box” System Scaled my Custom GPT Online Business to $17,000 in 60 Days",
+      "link": "https://medium.com/@j.freeman5t0/this-black-box-system-scaled-my-custom-gpt-online-business-to-17-000-in-60-days-419d089f33fe?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:08:02+00:00",
+      "summary": "作者宣稱透過自訂 GPT 建立線上業務並獲利的行銷案例。內容偏向商業宣傳，缺乏具體的 Prompt 或技術細節分享。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "Excel has never been more powerful. Why AI finally closes the gap",
+      "link": "https://medium.com/@MihailoZoin/excel-ai-spreadsheet-chaos-book-in-public-2e437d7c50f3?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:05:18+00:00",
+      "summary": "作者分享正在公開撰寫 AI 與試算表結合的新書計畫，探討 AI 如何填補 Excel 功能與用戶操作間的缺口。這反映了 AI 融入日常辦公軟體的工作流趨勢。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "\"Python Dictionaries Explained: Methods, Loops and the Mistakes Beginners Make (With Output)\"",
+      "link": "https://dev.to/tutorialshubai/python-dictionaries-explained-methods-loops-and-the-mistakes-beginners-make-with-output-94h",
+      "published": "2026-12-12T12:05:04+00:00",
+      "summary": "詳細講解 Python 字典（Dictionary）的核心操作方法與新手常見錯誤。這對於撰寫自動化腳本時的資料結構處理相當實用。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "FlashAttention Wasn't a Math Trick: GPU Memory Traffic Was the Bottleneck",
+      "link": "https://dev.to/aiexplore369zoho/flashattention-wasnt-a-math-trick-gpu-memory-traffic-was-the-bottleneck-kip",
+      "published": "2026-12-12T12:05:01+00:00",
+      "summary": "解析 FlashAttention 論文背後的工程思維，說明其加速關鍵在於優化 GPU 記憶體層級傳輸而非數學簡化。這有助於理解模型底層推論與 GPU 效能調優的原理。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T12:00:00+00:00",
+      "summary": "文章批判當前 AI 生成電影多半只是缺乏溫度的仿製大片，失去傳統低預算獨立電影的創意與人情味。這提醒創作者使用視覺生成工具時，故事與創意核心仍是關鍵。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": [
+        "imagen"
+      ]
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "提出了 Qwen-SVG 架構，透過純程式碼（如 SVG）作為中間表徵來統一文字、視覺與音訊生成。這展示了將多模態生成任務轉化為程式碼生成的創新研究。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "link": "https://arxiv.org/abs/2612.15697",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "論文提出透過可程式化的潛在上下文讓 Agent 框架與 LLM 進行高維度通訊，避免文字 Token 的截斷與壓縮問題。這為改善 AI Agent 溝通效率提供了新穎的架構思維。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": [
+        "claude-api"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published": "2026-12-11T16:10:27+00:00",
+      "summary": "散熱新創 Karman 籌集 3.2 億美元，運用航太級技術開發用於 AI 資料中心的高效能熱泵。這屬於 AI 資料中心硬體與節能技術發展，與應用層開發無直接關係。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published": "2026-12-11T16:05:06+00:00",
+      "summary": "美國政府研議對 AI 產業進行軟性國有化，但嚴格的安全審查恐阻礙矽谷招募頂尖外籍 AI 研究員。這反映了美方 AI 戰略與科技人才引進之間的政策摩擦。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published": "2026-12-11T15:59:27+00:00",
+      "summary": "NVIDIA 執行長黃仁勳再次出席美國國會聽證會，接受關於晶片出口管制與合規問題的質詢。這突顯了算力硬體供應鏈所面臨的地緣政治與監管壓力。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "published": "2026-12-11T15:00:00+00:00",
+      "summary": "Light Phone 團隊持續推出新版極簡手機，嘗試在減少數位干擾與滿足使用者日常需求之間取得平衡。這屬於消費性電子產品與 UX 設計討論，與 AI 整合無直接關聯。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "published": "2026-12-11T13:00:00+00:00",
+      "summary": "Meta 推出隨身硬體配件 Muse Charm，外觀討喜但實際定位與使用情境模糊。這反映了 AI 穿戴式硬體在產品體驗與目標市場定位上面臨的挑戰。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "published": "2026-12-11T13:00:00+00:00",
+      "summary": "美國參議員 Elizabeth Warren 擬推動法案加強對 AI 企業的監管，並主張追究企業高層的法律責任。這標誌著全球對 AI 模型潛在風險與法律合規的要求正在提高。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "Hugging Face 推出 PB 級資料的 S3 高效串流複製工具，簡化大規模資料搬遷流程。這大幅降低了處理超大型 AI 資料集時的架構複雜度與時間成本。",
+      "category": "工具更新",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "Google 與美國農場局合作，將 AI 技術引進農業數據分析與日常作業支援。這展示了 AI 如何實地解決傳統產業問題的真實應用範例。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Agentic AI Institute in Noida: How to Choose the Right Hands-On Training Center",
+      "link": "https://medium.com/@intechnovate.organicgrowth/agentic-ai-institute-in-noida-how-to-choose-the-right-hands-on-training-center-d8db67cb7f02?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:09:04+00:00",
+      "summary": "介紹如何選擇位於印度諾伊達的 Agentic AI 實作培訓機構。內容屬於區域性課程推廣，對個人技術實踐價值較低。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Between Notes, Code and Deadlines: My Python Exam Preparation Journey…",
+      "link": "https://tanyasanskriti08.medium.com/between-notes-code-and-deadlines-my-python-exam-preparation-journey-89be0d4461d8?source=rss------artificial_intelligence-5",
+      "published": "2026-12-12T12:08:56+00:00",
+      "summary": "作者分享準備 Python 考試的心路歷程與讀書心得。內容偏向個人學習筆記，未涉及 AI 整合或自動化開發範例。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "What If AI Becomes Powerful Before We Know Whether It Is Conscious?",
+      "link": "https://dev.to/trustcoreaisystems/what-if-ai-becomes-powerful-before-we-know-whether-it-is-conscious-1eb7",
+      "published": "2026-12-12T12:06:39+00:00",
+      "summary": "探討當高階 AI 系統具備超越人類的決策能力時，關於意識與倫理的思辨問題。內容偏向理論與哲學探討，無直接實務應用價值。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published": "2026-12-11T20:57:05+00:00",
+      "summary": "SpaceX 為了解決 Colossus 資料中心運作噪音引起的民事訴訟，正在周圍建造 64 呎高的隔音牆。此事件屬於基礎設施環境爭議，與 AI 實用工具開發無關。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published": "2026-12-10T21:20:03+00:00",
+      "summary": "NVIDIA 執行長黃仁勳再次前往美國國會說明防止 AI 晶片非授權轉流的管控計畫。這反映出全球晶片供應鏈管制與政策合規對 AI 硬體的深遠影響。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    }
+  ]
+}
