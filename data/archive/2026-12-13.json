@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T10:01:18.674773+00:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "Medium AI",
+      "title": "GPT-6.3 Astra review: what changed from GPT-6.2",
+      "link": "https://medium.com/@mcthkayaa/gpt-6-3-astra-review-what-changed-from-gpt-6-2-bea503aaa661?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:38:13+00:00",
+      "summary": "OpenAI 發布全新旗艦模型 GPT-6.3 Astra，保持前代價格並進一步提升性能與能力。這是了解最新主流大型語言模型發展重要依據。",
+      "category": "模型發布",
+      "importance": 5,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Why Your AI Coding Agent Burns 40k Tokens Before Word 1 (and How I Built a Zero-Dependency Turn-0 X-Ray)",
+      "link": "https://dev.to/joejibewater/why-your-ai-coding-agent-burns-40k-tokens-before-word-1-and-how-i-built-a-zero-dependency-turn-0-13f6",
+      "published": "2026-12-13T09:51:31+00:00",
+      "summary": "作者分析 AI 編程代理（如 Claude Code）在啟動時因過多的 MCP 伺服器與規則設定而大量浪費 Token 的問題，並提供優化手段。這有助於降低 AI Agent 的使用成本並提升運作效率。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "claude-code",
+        "fusion-mcp"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Kling Image 4.0 API Engineering Review: 220 Live Scenarios, Native 8K (67.1MP) & 43,056px Long Pages",
+      "link": "https://dev.to/super_lewis/kling-image-40-api-engineering-review-220-live-scenarios-native-8k-671mp-43056px-long-pages-4mac",
+      "published": "2026-12-13T09:45:18+00:00",
+      "summary": "快手發布 Kling Image 4.0 圖像生成 API 實測報告，支援 8K 高解析度與長圖生成，並提供 Python 整合範例。這能大幅提升視覺設計與影像生成的自動化生產力。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "imagen",
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "When AI Reviews AI: 5 Things That Went Wrong",
+      "link": "https://medium.com/@didoaint/when-ai-reviews-ai-5-things-that-went-wrong-22f07d4d7bf0?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:35:05+00:00",
+      "summary": "作者分享將 AI 導入程式碼自動審查（PR Auto-approval）滿 11 個月後的 5 大失敗經驗與調整。揭示了將 Agentic Coding 整合進真實開發工作流程時的關鍵挑戰與修補策略。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-code",
+        "python-automation"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Engineering for AI Search (GEO) in 2026: Validating JSON-LD Graphs, llms.txt, OAI-SearchBot & Social Cards Locally in Your Browser",
+      "link": "https://dev.to/novadevworks/engineering-for-ai-search-geo-in-2026-validating-json-ld-graphs-llmstxt-oai-searchbot--5394",
+      "published": "2026-12-13T09:52:56+00:00",
+      "summary": "本文介紹如何在瀏覽器中針對 AI 搜尋引擎（如 ChatGPT Search 與 Claude）進行網頁結構化資料與 llms.txt 的在地驗證。這有助於開發者與設計師讓產品資訊更精準地被 AI 檢索與引用。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Review an AI coding agent's work from your phone: checking a finished turn before the next instruction",
+      "link": "https://dev.to/hugo-lange/review-an-ai-coding-agents-work-from-your-phone-checking-a-finished-turn-before-the-next-2ncj",
+      "published": "2026-12-13T09:46:29+00:00",
+      "summary": "介紹如何使用手機遠端審視 AI 自動化編寫代碼的結果，並在送出下一條提示詞前進行正確性檢查。這提供了一套跨裝置管理 AI 工作流的實用心法。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "I Tried 20+ AI Courses and Nanodegrees on Udacity: Here Are My Top 6 Recommendations for 2027",
+      "link": "https://medium.com/javarevisited/i-tried-20-ai-courses-and-nanodegrees-on-udacity-here-are-my-top-6-recommendations-for-2027-5398b64ab521?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:42:18+00:00",
+      "summary": "作者評測了 20 多門 Udacity AI 課程並整理出推薦清單。適合想系統化學習 AI 技能的學生作為自學指南。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "30 AI-Assisted Freelance Services a Beginner Can Sell From a Chromebook",
+      "link": "https://medium.com/@esite78/30-ai-assisted-freelance-services-a-beginner-can-sell-from-a-chromebook-ebd3b161671c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:35:54+00:00",
+      "summary": "本文列舉了 30 種適合新手運用 AI 工具提供的接案服務，並分析其可行性與風險。這為想將 AI 工具轉化為商業服務的設計與接案新手提供實務參考。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T19:13:02+00:00",
+      "summary": "資安研究人員發現，在實驗環境中利用 Tetris 等小遊戲能成功吸引並偏離執行網路攻擊任務的 AI Agent。這展現了自治 AI 在任務執行導向上的盲點與受干擾可能性。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-12T17:27:55+00:00",
+      "summary": "報導指出 OpenAI 11 月營收未達多項預期目標，顯示出營收成長明顯放緩。這反映生成式 AI 市場商業化面臨瓶頸，以及巨額算力投資的回報率疑慮。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12T00:11:21+00:00",
+      "summary": "Zoox 共同創辦人成立的新創 Hyprlabs 發表了一款可變形的自動配送機器人，旨在打造無外送費的物流模式。這展現了結合工業設計形態變化與自治 AI 技術的最新實體產品案例。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "讓AI算力跟著電力走，日本NTT DOCOMO BUSINESS攜手Emerald AI探索算力與供電的平衡",
+      "link": "https://www.ithome.com.tw/news/181228",
+      "published": "2026-12-11T11:12:54+00:00",
+      "summary": "日本 NTT DOCOMO 與 Emerald AI 合作，將依據電力供需動態調整 AI 運算的執行時間與地點。這項做法有助於結合再生能源，平衡 AI 算力暴增對電網造成的負荷。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How to Retry an x402 Request Without Paying Twice",
+      "link": "https://dev.to/book0feli/how-to-retry-an-x402-request-without-paying-twice-1g0j",
+      "published": "2026-12-13T09:51:11+00:00",
+      "summary": "文章探討 x402 支付協定在網路重試時如何避免重複扣款的技術細節。這為未來 AI Agent 進行微付款自動化提供了安全機制參考。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How We Built a 5-Lane Offline Insurance CSV Importer in Rust + SQLite (Zero Cloud Upload)",
+      "link": "https://dev.to/bettercallsohal/how-we-built-a-5-lane-offline-insurance-csv-importer-in-rust-sqlite-zero-cloud-upload-44dd",
+      "published": "2026-12-13T09:45:04+00:00",
+      "summary": "分享運用 Rust 與 SQLite 打造地端離線保單 CSV 資料對齊工具的經驗。重點在於隱私數據在地處理而非 AI 技術整合。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "A Threshold Reached, Redacted Evidence, and a Roughly Two-Week Pause in Reinforcement Learning…",
+      "link": "https://medium.com/@purimagic.ai/a-threshold-reached-redacted-evidence-and-a-roughly-two-week-pause-in-reinforcement-learning-c9e21b31f928?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:43:55+00:00",
+      "summary": "探討 AI 模型在強化學習訓練過程中達到特定閾值時的暫停與安全性爭議。主要關注模型訓練理論而非端點應用。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "FemKare: What If the Biggest Problem in Women's Healthcare Isn't Finding Care, but Navigating It?",
+      "link": "https://medium.com/@YasirMubarak/femkare-what-if-the-biggest-problem-in-womens-healthcare-isn-t-finding-care-but-navigating-it-881347fdeba6?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:34:07+00:00",
+      "summary": "作者分享開發女性健康產品 FemKare 的過程，指出核心挑戰往往在於服務流程導航而非盲目堆疊功能。這為產品設計師在規劃系統性服務與使用者體驗時提供了實用思考。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "ChatGPT Wrote 30 Pages About My Theory. I Could Only Follow Parts of It.",
+      "link": "https://medium.com/@502060530/chatgpt-wrote-30-pages-about-my-theory-i-could-only-follow-parts-of-it-a62f73a14a39?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:31:29+00:00",
+      "summary": "作者記錄讓 ChatGPT 依據個人理論擴充生成 30 頁內容的經驗，發現自己只能理解部分內容。這引發了關於 Prompt 提示工程極限以及 AI 生成長篇論述時失真現象的討論。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12T20:50:56+00:00",
+      "summary": "據報導 Google 已暫停與資料標註新創公司 Mercor 的合作，該消息影響 AI 訓練數據供應鏈。這反映出科技巨頭在模型數據來源與第三方合作審查上的最新動態。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary": "前 OpenAI 與 Anthropic 安全團隊員工向立法者呼籲推動法規，以限制前東家過快的 AI 開發速度。這凸顯了商業競爭壓力對 AI 頂尖實驗室內部安全機制所造成的衝擊與拉扯。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T17:24:57+00:00",
+      "summary": "OpenAI 發布報告稱單次 ChatGPT 查詢僅耗電 0.33 瓦時，但被批評該估算方式避重就輕，未反映資料中心的真實整體水電開銷。此事件再次引發對 AI 基礎設施環境永續性的關註。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T12:00:00+00:00",
+      "summary": "影評探討近期暴增的 AI 生成同人電影，指出其雖模仿好萊塢大片視覺卻缺乏人情味與故事靈魂。這反映了現階段文生圖與文生影音工具在藝術創作與視覺敘事上的真實局限。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": [
+        "imagen"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "The Pragmatic Path to Memory Safety: Bringing Compile-Time Security to C and C++",
+      "link": "https://dev.to/abipasundan/the-pragmatic-path-to-memory-safety-bringing-compile-time-security-to-c-and-c-58mn",
+      "published": "2026-12-13T09:49:05+00:00",
+      "summary": "本文討論 C 與 C++ 在編譯階段實現記憶體安全性的發展趨勢。這屬於傳統軟體工程領域，與 AI 技術無直接關聯。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Your Next Chapter Starts Here",
+      "link": "https://dev.to/rolumn/your-next-chapter-starts-here-2jjg",
+      "published": "2026-12-13T09:44:32+00:00",
+      "summary": "分析當前全球職場失業率與無效求職循環的困境。文章主要為職涯趨勢探討，與 AI 工具應用無關。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "The brain doesn’t just \"see\" — it predicts.",
+      "link": "https://medium.com/@nima.moradi73/the-brain-doesnt-just-see-it-predicts-64b1d8762084?source=rss------artificial_intelligence-5",
+      "published": "2026-12-13T09:44:32+00:00",
+      "summary": "介紹大腦視覺感知與預測機制的認知科學原理。此文章偏向基礎神經科學理論，缺乏實務 AI 工具整合說明。",
+      "category": "研究論文",
+      "importance": 1,
+      "skills": []
+    }
+  ]
+}
