@@ -1,440 +1,206 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T03:13:24.337190+00:00",
-  "count": 40,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:11:37.403796+00:00",
+  "count": 20,
   "items": [
     {
-      "source": "Dev.to AI",
-      "title": "Diffusers.js: Hugging Face เปิดให้รันโมเดลสร้างภาพ วิดีโอ และเพลงในเบราว์เซอร์ผ่าน WebGPU",
-      "link": "https://dev.to/sarantoon/diffusersjs-hugging-face-epidaihranomedlsraangphaaph-widiio-aelaephlngainebraawechrphaan-webgpu-269c",
-      "published": "2026-12-17T03:00:02+00:00",
-      "summary": "Hugging Face 推出了 Diffusers.js，支援在瀏覽器中透過 WebGPU 直接執行擴散生成模型。這讓前端開發者無需 API key 或伺服器即可在網頁端整合圖像與影片 AI 生成功能。",
-      "category": "工具更新",
-      "importance": 5,
-      "skills": [
-        "imagen",
-        "webgl"
-      ]
-    },
-    {
       "source": "iThome",
-      "title": "Google Vids限時開放免費用戶生成最多25支影片至明年1月底",
-      "link": "https://www.ithome.com.tw/news/181414",
-      "published": "2026-12-17T10:12:25+00:00",
-      "summary": "Google宣布AI影片創作工具Google Vids即日起開放免費及Workspace用戶限時體驗，最多可生成25支影片。這降低了跨領域創作影音簡報與概念展示的門檻。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Building a Memory-Enabled Customer Support Agent with Groq and Hindsight",
-      "link": "https://dev.to/laxmi_narayana_e2a22268e9/building-a-memory-enabled-customer-support-agent-with-groq-and-hindsight-ocl",
-      "published": "2026-12-17T03:03:32+00:00",
-      "summary": "開發者分享結合Groq與Hindsight記憶層打造客服AI Agent的實作經驗，成功解決對話上下文遺失的問題。此案例示範了如何構建具備持續記憶能力的對話式應用。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "How I Built a 75x Real-Time Local Podcast Studio (macOS MLX, Zero-Key iOS Speech & Docker) with Zero HF_TOKEN",
-      "link": "https://dev.to/jinghaozhao/how-i-built-a-75x-real-time-local-podcast-studio-macos-mlx-zero-key-ios-speech-docker-with-43d1",
-      "published": "2026-12-17T03:03:02+00:00",
-      "summary": "作者展示利用macOS MLX與本地模型開發 PodLocal 工具，將長音訊實時轉為結構化筆記與雙語字幕。這提供了一套完全本地化且無需訂閱SaaS服務的音訊自動化處理工作流程。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "python-automation"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "I’d build the inspector before the AI marketing team",
-      "link": "https://medium.com/@kelvin.kwan3188/id-build-the-inspector-before-the-ai-marketing-team-d6c283fd27cf?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T03:01:04+00:00",
-      "summary": "分享建立 AI 監控檢查機制來審核多 Agent 行銷團隊的實務經驗，防範 AI 產生虛構主張。這對於建構可靠的 AI 代理人工作流程防護極具參考價值。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "One Scene, Many Photos: A Practical Guide to Multi-Reference Image to Video AI",
-      "link": "https://medium.com/@VidditAI/one-scene-many-photos-a-practical-guide-to-multi-reference-image-to-video-ai-a1aab51e1c58?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T03:00:43+00:00",
-      "summary": "介紹如何使用多圖參考（Multi-Reference）進行圖轉影片 AI 生成，解決單圖生成難以控制動作的痛點。這能協助設計師在動態視覺設計中保持場景與角色的一致性。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "imagen"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "pyVideoTrans on Windows: First-Run Gotchas and a Free Subtitle-Only Setup",
-      "link": "https://dev.to/_gary_f8a5c9d66a48f501/pyvideotrans-on-windows-first-run-gotchas-and-a-free-subtitle-only-setup-3il8",
-      "published": "2026-12-17T03:00:00+00:00",
-      "summary": "分享免費開源影片翻譯工具 pyVideoTrans 在 Windows 環境下的實測與設定技巧。這提供了一套透過 Python 工具鏈鏈接語音辨識與字幕自動化生成的實用經驗。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "python-automation"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "Google Just Unveiled Gemini Titanium: Its New Cybersecurity AI Found 100+ Critical Vulnerabilities…",
-      "link": "https://medium.com/codetodeploy/google-just-unveiled-gemini-titanium-its-new-cybersecurity-ai-found-100-critical-vulnerabilities-1ab6e5824928?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T02:57:25+00:00",
-      "summary": "Google 發布專為資訊安全設計的 Gemini Titanium 模型，已成功自動檢測出上百個關鍵系統漏洞。這展現了 Gemini 在專業資安漏洞自動診斷上的突破。",
-      "category": "模型發布",
-      "importance": 4,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "Selling AI Images on Adobe Stock: The Honest Income Math Nobody Shows You",
-      "link": "https://medium.com/@luudinhloc/selling-ai-images-on-adobe-stock-the-honest-income-math-nobody-shows-you-363ad6f3ac80?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T02:54:01+00:00",
-      "summary": "實測並拆解在 Adobe Stock 販售 AI 生成圖像的真實拆帳比例與獲利算式。這給予欲將生成式 AI 視覺作品商業化的設計師非常客觀的市場與收益指引。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "imagen"
-      ]
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "link": "https://wisdomtable.ai/",
-      "published": "2026-12-16T23:02:25+00:00",
-      "summary": "一位 80 歲無程式背景的長者透過與 Claude 對話，成功在 iPad 上開發出一款融合歷史智者觀點的問答平台。這是一個極具啟發性的對話式開發案例，展示了非技術人員利用 AI 將創意落地的強大潛力。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "published": "2026-12-16T13:00:00+00:00",
-      "summary": "OpenAI 在 ChatGPT 桌面版推出了全新的 Skydive 語音控制模式，提供極佳且靜默的電腦互動體驗。這展示了未來 AI 語音操作電腦的新範式，大幅改變使用者與桌面軟體的互動方式。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": []
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "link": "https://arxiv.org/abs/2612.22966",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "研究提出了基於大語言模型的多 Agent 框架，實現具備閉環驗證的自動化機械設計流程。此成果解決了工程狀態難以透過對話歷史追蹤的難題，對 CAD 自動化與工業設計工作流自動化極具價值。",
-      "category": "研究論文",
-      "importance": 4,
-      "skills": [
-        "fusion-mcp",
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "電商平台 Meesho 利用 AI 打造自動程式碼審查系統，能自動通過低風險 PR 並標記高風險變更。此案例展示了如何將 AI Agent 整合進團隊開發流程以提升效率。",
-      "category": "應用案例",
-      "importance": 4,
+      "title": "歐盟認定TikTok成癮性設計違反《數位服務法》，開罰19.1億歐元",
+      "link": "https://www.ithome.com.tw/news/181459",
+      "published": "2026-12-18T09:12:23+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
       "skills": []
     },
     {
       "source": "iThome",
-      "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
-      "link": "https://www.ithome.com.tw/news/181407",
-      "published": "2026-12-17T10:12:51+00:00",
-      "summary": "Anthropic與Arm宣布合作擴展模型硬體標準（MHS），使AI代理人能直接操作機器人與醫療器材等實體設備。這為連結AI軟體與實體產品的硬體控制奠定了重要基礎。",
+      "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+      "link": "https://www.ithome.com.tw/news/181458",
+      "published": "2026-12-18T09:12:06+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "What a Forward Deployed Engineer Actually Does (and How to Become One in 2027)",
-      "link": "https://medium.com/@yajatraders/what-a-forward-deployed-engineer-actually-does-and-how-to-become-one-in-2027-8ec823b66a90?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T03:01:34+00:00",
-      "summary": "介紹前置部署工程師（FDE）在連結 AI 產品與實際企業業務之間的溝通與技術橋樑角色。這有助於了解 AI 落地企業實務時的職涯走向與需求。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Chittagong Port Runs on Paper. AI Could Clear a Container in Minutes",
-      "link": "https://dev.to/faraz_farhan_83ed23a154a2/chittagong-port-runs-on-paper-ai-could-clear-a-container-in-minutes-mp6",
-      "published": "2026-12-17T03:00:00+00:00",
-      "summary": "探討如何利用 AI 自動化處理傳統海運港口的繁雜紙本通關手續。這展示了 AI 在自動化文件處理與傳統產業數位轉型中的應用潛力。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Was Sam Altman right about tokens?",
-      "link": "https://medium.com/@rorule99/was-sam-altman-right-about-tokens-bdf137559b67?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T02:59:57+00:00",
-      "summary": "討論 Sam Altman 過去關於 Token 發展與運算成本預測的言論。這有助於評估未來大模型 API 使用成本與商業模式的演變趨勢。",
-      "category": "社群討論",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "十年大运走完之后：捷径帝国遇上AI",
-      "link": "https://dev.to/doogee_doogeetoptop_1e/shi-nian-da-yun-zou-wan-zhi-hou-jie-jing-di-guo-yu-shang-ai-27dn",
-      "published": "2026-12-17T02:59:56+00:00",
-      "summary": "分析依靠流量搬運與套殼工具的傳統軟體業者在 AI 搜尋與 AI 編程時代面臨的威脅。這提醒產品設計者單純的套殼無效，需注重 AI 帶來的核心產品價值。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Forward Deployed Engineer Interview Prep, Part 3: Scoping the Pilot — The Two-Week Wedge",
-      "link": "https://medium.com/@zaydislam25/forward-deployed-engineer-interview-prep-part-3-scoping-the-pilot-the-two-week-wedge-09f9216b186b?source=rss------artificial_intelligence-5",
-      "published": "2026-12-17T02:52:23+00:00",
-      "summary": "分享 AI 專案落地企業時，如何在兩週內精準切割 PoC 測試範疇並驗證業務價值。這提供了將 AI 整合進企業工作流程時極具價值的專案規劃與溝通架構。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "published": "2026-12-17T01:09:22+00:00",
-      "summary": "Meta 為 Muse 代理新增圖像與影片生成功能，用戶可直接在旗下社交平台上創作與分享內容。這進一步推動多模態 AI 創作工具走向大眾化與日常社交應用。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": [
-        "imagen"
-      ]
-    },
-    {
-      "source": "Hacker News",
-      "title": "I don't want your goddamn Claude output",
-      "link": "https://news.ycombinator.com/item?id=50927814",
-      "published": "2026-12-16T23:28:40+00:00",
-      "summary": "Hacker News 社群熱烈討論過度直接複製 Claude 輸出的溝通亂象，引發對 AI 輔助寫作質量的反思。這提醒使用者在生成內容時，Prompt 設計與人工消化篩選才是確保內容價值的關鍵。",
-      "category": "社群討論",
-      "importance": 3,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "published": "2026-12-16T20:38:07+00:00",
-      "summary": "Meta 開始將 Muse AI 語音助理導入美國的智慧眼鏡產品，支援喚醒詞與跨裝置對話續接。這展現了生成式 AI 語音互動進一步結合硬體穿戴裝置的實際發展。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "published": "2026-12-16T18:30:00+00:00",
-      "summary": "Meta 開始在智慧眼鏡上測試 Muse 語音功能，用戶能透過實體拍攝與語音設定提醒或進行購物詢問。這提供了軟硬體整合中，AI 語音助理應用於實體日常場景的具體示範。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "published": "2026-12-16T12:15:53+00:00",
-      "summary": "美國一名男子使用 ChatGPT 協助對抗 Airbnb 法律訴訟，卻因 AI 產出的內容面臨法庭制裁。這突顯出將 AI 應用於法律及正式文書時，缺乏專業審查可能帶來的法律風險與後果。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "published": "2026-12-16T12:00:00+00:00",
-      "summary": "文章探討 AI 購物工具的現狀，雖然目前系統仍充滿錯誤與混亂，但已展現出重塑零售與商務流程的巨大潛力。這對於設計未來商業消費體驗與介面流程具有參考價值。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "link": "https://arxiv.org/abs/2612.22981",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "論文提出全新的 ScreenPlay 基準測試，將 Computer-Use Agent 的任務完成能力與介面操作能力進行解耦評估。這有助於開發者更精確地評估與優化 AI 操控視窗與軟體介面的能力。",
-      "category": "研究論文",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published": "2026-12-15T15:00:00+00:00",
-      "summary": "Google 發布數據揭示科學家在實際研究中如何應用 AI。這有助於了解專業領域整合 AI 助手的工作流程與現況。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "3 things we learned from 60 million AI interactions",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "published": "2026-12-15T14:00:00+00:00",
-      "summary": "Google 分析 6000 萬次 AI 互動數據，總結出用戶與 AI 協作的三大關鍵發現。這些數據揭示了真實用戶的使用習慣與互動模式。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "OpenAI",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "報告指出企業對 AI 的採用率倍增，且領先企業正加速佈署 AI Agent 自動化流程。這顯示掌握 Agent 工作流程將成為企業與個人的核心競爭力。",
-      "category": "產業動態",
-      "importance": 3,
+      "importance": 0,
       "skills": []
     },
     {
       "source": "iThome",
-      "title": "Google涉嫌未經家長同意為兒童啟用Gemini，將支付10億美元與FTC和解",
-      "link": "https://www.ithome.com.tw/news/181409",
-      "published": "2026-12-17T10:12:38+00:00",
-      "summary": "Google因涉嫌未經家長同意為13歲以下兒童啟用Gemini聊天機器人，同意支付10億美元與FTC達成和解。這凸顯了AI產品普及過程中面臨的用戶隱私與法規合規問題。",
+      "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
+      "link": "https://www.ithome.com.tw/news/181425",
+      "published": "2026-12-18T08:12:00+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 2,
-      "skills": [
-        "gemini"
-      ]
+      "importance": 0,
+      "skills": []
     },
     {
       "source": "iThome",
-      "title": "Meta傳自2027年1月依員工職能實施AI token使用額度控管",
-      "link": "https://www.ithome.com.tw/news/181410",
-      "published": "2026-12-17T10:12:06+00:00",
-      "summary": "Meta預計自2027年起依員工職能實施AI模型Token使用額度控管，以管理大幅成長的AI營運支出。這反映出企業全面導入AI工具後，面臨的資源分配與成本控制挑戰。",
+      "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
+      "link": "https://www.ithome.com.tw/news/181405",
+      "published": "2026-12-18T08:12:00+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 2,
+      "importance": 0,
       "skills": []
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "published": "2026-12-17T00:21:58+00:00",
-      "summary": "前 OpenAI 與 Anthropic 研究人員指控公司因商業競爭與財務誘因，在 AI 安全標準上做出妥協。這凸顯出頂尖 AI 企業在商業化擴張與安全監管之間的利益衝突與潛在風險。",
+      "source": "iThome",
+      "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
+      "link": "https://www.ithome.com.tw/news/181372",
+      "published": "2026-12-18T08:12:00+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "published": "2026-12-16T22:01:11+00:00",
-      "summary": "Google 發表專為資安打造的首款前沿模型 Titanium，已成功協助研究人員挖掘關鍵系統中的零日漏洞。這代表 Google 將 AI 模型深度應用於特定專業領域自動化檢測的最新突破。",
-      "category": "模型發布",
-      "importance": 2,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "published": "2026-12-16T19:13:34+00:00",
-      "summary": "資安新創 Cyera 籌集 10 億美元資金，旨在提供監控與審核 AI Agent 行為的安全平台。這反映出市場對於企業端部署自動化 AI Agent 時的安全控管需求持續高漲。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hugging Face",
-      "title": "Hugging Face Memo Series",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "published": "2026-12-16T12:20:44+00:00",
-      "summary": "Hugging Face 發布 Memo 系列文章，彙整與記錄開放原始碼 AI 領域的技術探索與團隊洞見。這有助於社群與開發者追蹤當前 AI 開發的前沿發展與實踐心得。",
-      "category": "社群討論",
-      "importance": 2,
+      "importance": 0,
       "skills": []
     },
     {
       "source": "Dev.to AI",
-      "title": "Medical Imaging Cybersecurity: When AI Driven Intrusions Reach the Imaging Center",
-      "link": "https://dev.to/umar_bilal_fd6e1f54398cec/medical-imaging-cybersecurity-when-ai-driven-intrusions-reach-the-imaging-center-1djl",
-      "published": "2026-12-17T03:02:58+00:00",
-      "summary": "美國醫療影像服務商RadNet通報遭遇AI自動化驅動的網路入侵攻擊，部分臨床服務受影響中斷。這顯示出AI被濫用為攻擊工具時對實體醫療機構產生的威脅。",
+      "title": "The 4-Tool Solo Creator & Indie Hacker Stack That Replaces a $3,000/mo Content Agency in 2026",
+      "link": "https://dev.to/dutran_ai/the-4-tool-solo-creator-indie-hacker-stack-that-replaces-a-3000mo-content-agency-in-2026-903",
+      "published": "2026-12-18T02:00:08+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 1,
+      "importance": 0,
       "skills": []
     },
     {
       "source": "Dev.to AI",
-      "title": "Filament Connectors: What Preview Really Means, and How to Build the One That Is Missing",
-      "link": "https://dev.to/sugukavi/filament-connectors-what-preview-really-means-and-how-to-build-the-one-that-is-missing-3ogl",
-      "published": "2026-12-17T03:01:42+00:00",
-      "summary": "文章探討Filament由Galaxy發布的資料連接器機制與預覽階段定義，並介紹如何自訂建置所缺少的連接器。這屬於後端資料整合與架構開發的實務技術探討。",
-      "category": "工具更新",
-      "importance": 1,
+      "title": "LLM API Cost Optimization: Stop Optimizing the Wrong Variable",
+      "link": "https://dev.to/metechtech/llm-api-cost-optimization-stop-optimizing-the-wrong-variable-331n",
+      "published": "2026-12-18T02:00:04+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
       "skills": []
     },
     {
-      "source": "TechCrunch AI",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "published": "2026-12-16T20:48:54+00:00",
-      "summary": "美國多州檢察總長主張運用現有法律規範前沿 AI 開發，而非等待新法案通過。這顯示監管機構正轉向以現有法律架構迅速應對 AI 潛在風險。",
+      "source": "Dev.to AI",
+      "title": "The Nurse Who Lets AI Do the Paperwork and Gets Her Shift Back",
+      "link": "https://dev.to/faraz_farhan_83ed23a154a2/the-nurse-who-lets-ai-do-the-paperwork-and-gets-her-shift-back-2l3b",
+      "published": "2026-12-18T02:00:00+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 1,
+      "importance": 0,
       "skills": []
     },
     {
-      "source": "TechCrunch AI",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "published": "2026-12-16T20:40:00+00:00",
-      "summary": "媒體整理了輝達執行長黃仁勳近期經歷辭職與復職爭議的時間軸全貌。這幫助讀者了解這家 AI 晶片巨頭內部高層變動與經營話題的發展脈絡。",
+      "source": "Dev.to AI",
+      "title": "Outreach That Gets Replies but No Sales Conversations: What to Fix Before Sending More",
+      "link": "https://dev.to/soluma_ai/outreach-that-gets-replies-but-no-sales-conversations-what-to-fix-before-sending-more-10fo",
+      "published": "2026-12-18T02:00:00+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 1,
+      "importance": 0,
       "skills": []
     },
     {
-      "source": "Ars Technica AI",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "published": "2026-12-16T18:47:34+00:00",
-      "summary": "報導指出俄羅斯招募人員利用矽谷的 AI 工具與社交平台，吸引外國人士參與烏克蘭戰事。這揭示了先進 AI 技術被非意圖轉用於軍事招募與宣傳活動的倫理與安全隱憂。",
+      "source": "Dev.to AI",
+      "title": "AI Image Generators Compared: Tools for Beginners in 2026",
+      "link": "https://dev.to/aitoolscout/ai-image-generators-compared-tools-for-beginners-in-2026-3gdh",
+      "published": "2026-12-18T01:59:42+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 1,
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Asking Muse to add a wholesale enquiry page to your small shop's site",
+      "link": "https://dev.to/mengyu2022sudo/asking-muse-to-add-a-wholesale-enquiry-page-to-your-small-shops-site-2h69",
+      "published": "2026-12-18T01:59:30+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Using Remote Rocketship MCP Inside Claude to Filter Remote Jobs",
+      "link": "https://dev.to/smartremotegigs/using-remote-rocketship-mcp-inside-claude-to-filter-remote-jobs-2eh1",
+      "published": "2026-12-18T01:59:09+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "India mein Muse Android app ka wait kar rahe ho? WhatsApp / web se shuru karo, invite code aise redeem karo (18 Dec 2026)",
+      "link": "https://dev.to/muse_share_li/india-mein-muse-android-app-ka-wait-kar-rahe-ho-whatsapp-web-se-shuru-karo-invite-code-aise-7mh",
+      "published": "2026-12-18T01:57:55+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "I Made an Org Chart for a Business With One Human",
+      "link": "https://medium.com/@everydaychickchat/i-made-an-org-chart-for-a-business-with-one-human-079ed548a0ee?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:47:36+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "The Echo Chamber: Reflections of a Writer in the Age of AI",
+      "link": "https://medium.com/@PruPru/the-echo-chamber-reflections-of-a-writer-in-the-age-of-ai-4dd43ae3bd0c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:46:40+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "C++ in AI: llama.cpp Ran My Model 9.7x Faster on the GPU, and It Has 13 Security Advisories",
+      "link": "https://medium.com/@thepscreator/c-in-ai-llama-cpp-ran-my-model-9-7x-faster-on-the-gpu-and-it-has-13-security-advisories-382971a10b83?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:46:39+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Best AI Automation Tools for Solopreneurs and Small Marketing Teams (2026–2027)",
+      "link": "https://medium.com/@njh200320/best-ai-automation-tools-for-solopreneurs-and-small-marketing-teams-2026-2027-e54c312a119d?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:46:21+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Forward Deployed Engineer Interview Prep, Part 6: Stakeholder Management",
+      "link": "https://medium.com/@zaydislam25/forward-deployed-engineer-interview-prep-part-6-stakeholder-management-fe3a406d3df0?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:44:11+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "AI Christmas Photo Generator: 6 Checks Before You Upload Your Family Photo",
+      "link": "https://commandanarmyfans.medium.com/ai-christmas-photo-generator-6-checks-before-you-upload-your-family-photo-47d596960b31?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:43:21+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Nvidia Added $350 Billion in a Day. The $17 Billion Behind the Rally Is the Real Story.",
+      "link": "https://medium.com/@haha01150115/nvidia-added-350-billion-in-a-day-the-17-billion-behind-the-rally-is-the-real-story-2773c2265e4a?source=rss------artificial_intelligence-5",
+      "published": "2026-12-18T01:41:54+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
       "skills": []
     }
   ]
