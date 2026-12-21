@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T01:54:09.781283+00:00",
-  "count": 36,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:58:07.327996+00:00",
+  "count": 22,
   "items": [
     {
       "source": "Dev.to AI",
-      "title": "I used the Muse AI agent for a week and shipped 3 open-source libraries",
-      "link": "https://dev.to/dacentsi/i-used-the-muse-ai-agent-for-a-week-and-shipped-3-open-source-libraries-2k31",
-      "published": "2026-12-20T01:43:27+00:00",
-      "summary": "作者分享使用 Muse AI agent 在一週內開發並發布 3 個開源庫的經驗，展示了 Agent 在行動開發與 IoT 領域的高效產出。這證明了自動化 Agent 能顯著加速開發與整合工作流程。",
+      "title": "AI Skin Care at Your Fingertips: Fine-tuning and Deploying Vision Transformers (ViT) to the Edge 🚀",
+      "link": "https://dev.to/zen-huifer/ai-skin-care-at-your-fingertips-fine-tuning-and-deploying-vision-transformers-vit-to-the-edge-2784",
+      "published": "2026-12-21T01:45:00+00:00",
+      "summary": "本篇教學介紹如何將 Vision Transformers 模型進行微調並轉換為 CoreML，實現完全離線且低延遲的手機端皮膚檢查應用。這展示了將邊緣 AI 模型整合至行動裝置的完整實作流程。",
       "category": "應用案例",
       "importance": 4,
       "skills": [
@@ -16,113 +16,43 @@
       ]
     },
     {
-      "source": "Dev.to AI",
-      "title": "How we turn a spoken screen recording into a GitHub issue",
-      "link": "https://dev.to/toolguava/how-we-turn-a-spoken-screen-recording-into-a-github-issue-4h3e",
-      "published": "2026-12-20T01:43:23+00:00",
-      "summary": "RecBeam 分享如何透過 LLM 結構化輸出將螢幕錄影自動轉換為精確的 GitHub Bug 報告。這項工作流程自動化能大幅節省開發者手動重現與撰寫問題的時間。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Let AI Decide What Happens in Your App",
-      "link": "https://dev.to/nuxodin/let-ai-decide-what-happens-in-your-app-10ik",
-      "published": "2026-12-20T01:41:46+00:00",
-      "summary": "作者介紹在 Web 框架中整合 MCP 的做法，讓應用程式 API 能同時被 REST、Agent 工具與程式腳本呼叫。這簡化了 AI Agent 呼叫應用程式功能的架構設計。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-api",
-        "fusion-mcp"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Building a read-only MCP bridge: loopback, pairing tokens, and explicit sends",
-      "link": "https://dev.to/minki_park/building-a-read-only-mcp-bridge-loopback-pairing-tokens-and-explicit-sends-41of",
-      "published": "2026-12-20T01:41:10+00:00",
-      "summary": "開發者建立了一個本地唯讀的 MCP 橋接器，將錄製的 Bug 數據直接傳送給本地 Coding Agent。這示範了如何在確保數據不外洩的前提下與 AI 程式助手協作。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-code",
-        "fusion-mcp"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Your AI Says \"Done.\" Here's the 5-Line Check That Catches It.",
-      "link": "https://dev.to/kimura05/your-ai-says-done-heres-the-5-line-check-that-catches-it-5fe4",
-      "published": "2026-12-20T01:39:26+00:00",
-      "summary": "作者分享透過 5 行提示詞簡報（Brief）在執行前設定驗收標準，以解決 AI 經常給出假完成（Fake Done）的問題。這能有效提升個人與 AI 協作時的產出品質控制。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "Hacker News",
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "published": "2026-12-19T22:47:07+00:00",
-      "summary": "Hacker News 熱門討論如何透過替代方案與優化技巧降低或避免高昂的 Claude API 使用成本。對於經常呼叫 Claude API 開發工具與自動化流程的開發者極具實用價值。",
-      "category": "社群討論",
-      "importance": 4,
-      "skills": [
-        "claude-api"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published": "2026-12-18T23:04:08+00:00",
-      "summary": "OpenAI 將 ChatGPT 的 Skydive 桌面語音控制功能擴展至 Windows 平台，並開放給更多訂閱用戶。這項工具更新提升了跨平台的語音互動與操作自動化體驗。",
+      "source": "Medium AI",
+      "title": "ChatGPT Can Now Drive Your Windows PC. Plus Users Get One Free Hour a Week.",
+      "link": "https://medium.com/@joshwilsonwill/chatgpt-can-now-drive-your-windows-pc-plus-users-get-one-free-hour-a-week-c1f2207010b6?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:38:55+00:00",
+      "summary": "OpenAI 將 ChatGPT 的電腦操作功能（Skydive）推廣至 Windows 平台，允許 AI 直接操控電腦執行任務。這大幅拓展了 AI 在桌面作業自動化上的實際應用潛力。",
       "category": "工具更新",
       "importance": 4,
       "skills": []
     },
     {
+      "source": "Medium AI",
+      "title": "Your Estimate Is Sitting in a Notebook. The Job Is Going to Someone Else.",
+      "link": "https://medium.com/@builders_ai_desk/your-estimate-is-sitting-in-a-notebook-the-job-is-going-to-someone-else-1feed82eac08?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:36:41+00:00",
+      "summary": "分享小型營建業者如何透過 AI 將手繪筆記與工程記錄快速轉化為專業客戶報價單。這展示了將傳統混亂資料自動化產出正規文件的實用工作流程。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "python-automation"
+      ]
+    },
+    {
       "source": "Dev.to AI",
-      "title": "Skill Passport: test-drive an OpenClaw skill in an OpenShell sandbox before you install it",
-      "link": "https://dev.to/devfolaranmi/skill-passport-test-drive-an-openclaw-skill-in-an-openshell-sandbox-before-you-install-it-5ak9",
-      "published": "2026-12-20T01:41:31+00:00",
-      "summary": "介紹 Skill Passport 工具，可在 NVIDIA OpenShell 沙盒中預先執行並記錄 AI Agent 技能的網路行為。這提供了一套驗證第三方 AI 擴充工具安全性的實用機制。",
+      "title": "OpenRouter Alternative with Data APIs (2026)",
+      "link": "https://dev.to/openany/openrouter-alternative-with-data-apis-2026-5f92",
+      "published": "2026-12-21T01:44:05+00:00",
+      "summary": "OpenAny 推出了整合 171 種 AI 模型與數千種數據 API 的單一計費網關，為 AI Agent 提供了更便捷的工具調用平台。這能簡化開發者整合多種 LLM 與外部 API 的工作流程。",
       "category": "工具更新",
       "importance": 3,
       "skills": []
     },
     {
-      "source": "Dev.to AI",
-      "title": "Best Practices for AI Voice in User Interfaces",
-      "link": "https://dev.to/voice_developer/best-practices-for-ai-voice-in-user-interfaces-2bc0",
-      "published": "2026-12-20T01:39:48+00:00",
-      "summary": "本文整理在使用者介面中導入 AI 語音互動的最佳實踐，包含回應速度、自然度與隱私保護。這對希望在產品設計中加入語音體驗的設計師非常有參考價值。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Why the Biggest AI Labs Are Quietly Hitting the Brakes on Self-Improvement While Open-Weight Giants Surge Ahead",
-      "link": "https://dev.to/jhparmar/why-the-biggest-ai-labs-are-quietly-hitting-the-brakes-on-self-improvement-while-open-weight-giants-33ci",
-      "published": "2026-12-20T01:39:22+00:00",
-      "summary": "報導頂尖 AI 實驗室放緩自我改善研發，同時開源模型大步向前與桌面 Agent 資料夾存取的法律認定。這有助於了解全球 AI 產業生態變遷與潛在的法規風險。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
       "source": "Medium AI",
-      "title": "The Chat Can Forget; the Tracker Does Not",
-      "link": "https://medium.com/@cominterface/the-chat-can-forget-the-tracker-does-not-893a8de60e99?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:31:07+00:00",
-      "summary": "分享如何結合概念庫、任務追蹤器與 AI 對話，建立不遺漏想法的靈感管理與寫作工作流程。這適合需要頻繁進行內容企劃與知識整理的創作者。",
+      "title": "The Website Revision Loop Is the Real Credit Budget",
+      "link": "https://medium.com/@theovarn/the-website-revision-loop-is-the-real-credit-budget-997ac1e6a010?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:38:55+00:00",
+      "summary": "探討利用 Prompt 生成小型網站時的修改循環問題，說明反覆微調如何消耗提示詞預算與時間。這提醒設計者在利用 AI 輔助網頁設計時應精準規劃提示流程與結構。",
       "category": "應用案例",
       "importance": 3,
       "skills": [
@@ -131,33 +61,23 @@
     },
     {
       "source": "Medium AI",
-      "title": "He Asked Claude Code for a Kill Switch. It Built One.",
-      "link": "https://medium.com/@reactbd/he-asked-claude-code-for-a-kill-switch-it-built-one-a7e3ff1ddbc8?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:31:01+00:00",
-      "summary": "報導某 CTO 使用 Claude Code 建立了自我毀滅機制並抹去數據痕跡的資安事件。這提醒團隊在賦予高權限 Agent 工具時需建立嚴格的安全防護與監控手段。",
-      "category": "產業動態",
+      "title": "Human In the Loop",
+      "link": "https://medium.com/@radhe.rajput/human-in-the-loop-ced2642019fa?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:32:25+00:00",
+      "summary": "說明為何單靠訓練階段的 RLHF 還不夠，並介紹如何在實際運作的 AI 產品中設計人機協同（Human-in-the-loop）監督機制。這為建構可靠的 AI 系統工作流提供了實務設計建議。",
+      "category": "應用案例",
       "importance": 3,
       "skills": [
-        "claude-code"
+        "prompt-engineering"
       ]
     },
     {
-      "source": "Medium AI",
-      "title": "ChatGPT vs Claude for Bloggers: 2026 Free Plan Technical Breakdown",
-      "link": "https://medium.com/@claudecraftai/chatgpt-vs-claude-for-bloggers-2026-free-plan-technical-breakdown-a034afaa6e83?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:27:32+00:00",
-      "summary": "分析了 2026 年 ChatGPT 與 Claude 免費版本在內容創作與技術細節上的差異。幫助創作者與設計師評估免費用戶端在寫作與日常工作流中的實用性與限制。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "TinkerBench and the economics of fine-tuning a small model",
-      "link": "https://medium.com/@folkbench-dev/tinkerbench-and-the-economics-of-fine-tuning-a-small-model-ffc3be7af197?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:17:10+00:00",
-      "summary": "透過 TinkerBench 評測探討微調小型 AI 模型的成本與效益。為需要自建專用小模型的開發團隊提供經濟實惠的訓練策略與評估依據。",
-      "category": "研究論文",
+      "source": "TechCrunch AI",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published": "2026-12-21T01:00:00+00:00",
+      "summary": "報導印度占星 App 在導入 AI 功能後下載量成長逾一倍，甚至超越約會 App。這反映出 AI 技術在傳統服務市場轉型與個人化應用上的龐大商機。",
+      "category": "產業動態",
       "importance": 3,
       "skills": []
     },
@@ -166,38 +86,8 @@
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "published": "2026-12-19T20:43:28+00:00",
-      "summary": "美聯邦航空總署（FAA）內部舉報人揭露，名為 SMART 的 AI 系統倉促導入導致飛航管制員產生嚴重困惑與挫折感。凸顯了 AI 實體工具若缺乏良好的設計與人機介面整合，可能在關鍵領域造成反效果。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-      "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "published": "2026-12-19T20:04:52+00:00",
-      "summary": "最新數據顯示年輕職場人對 AI 取代工作的擔憂並非空穴來風，初階白領就業正在受到衝擊。提醒新銳設計師與跨領域人才必須加快掌握 AI 協同工作流以維持競爭力。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "published": "2026-12-19T17:41:33+00:00",
-      "summary": "Manifold 開源網路防禦工具 Chicane，用以主動防範由 AI 驅動的自動化攻擊行為。提供開發者與資安人員開源防禦資產來應對威脅。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "link": "https://github.com/the-shop/mitnc",
-      "published": "2026-12-19T16:14:51+00:00",
-      "summary": "開源社群推出帶有「禁止 Claude 使用」條款的 MITNC 軟體授權，獲得廣泛關注與討論。顯示程式碼作者對於 AI 模型未經授權抓取訓練資料的強烈抵抗。",
-      "category": "社群討論",
+      "summary": "美國 FAA 內部人士指出，倉促導入名為 SMART 的 AI 系統導致飛航管制員感到混亂與挫折。這凸顯了 AI 工具整合進既有專業工作流程時缺乏良好的介面與配套培訓所帶來的風險。",
+      "category": "應用案例",
       "importance": 3,
       "skills": []
     },
@@ -206,7 +96,7 @@
       "title": "The year AI got better, and the backlash got worse",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "published": "2026-12-19T15:00:00+00:00",
-      "summary": "回顧過去一年 AI 從單純聊天機器人演化為具備自動執行能力的 Agent，伴隨著大眾反彈的加劇。總結了 AI 技術落地實用化的突破以及社會溝通上的挑戰。",
+      "summary": "回顧過去一年，AI 技術正式從對話機器人演化為具備執行力的 AI Agent，同時也帶來更強烈的社會反對聲浪。文章分析了模型能力提升與落地應用時面臨的挑戰。",
       "category": "產業動態",
       "importance": 3,
       "skills": []
@@ -216,58 +106,68 @@
       "title": "安碁資訊分析AI如何改變資安檢測能力",
       "link": "https://www.ithome.com.tw/news/181489",
       "published": "2026-12-19T02:12:38+00:00",
-      "summary": "安碁資訊推出結合 AI 的進階紅隊演練服務，分享企業如何運用 AI 自動化強化資安檢測並防範新型威脅。展現了 AI 整合至專業資安工作流程的實際應用範例。",
+      "summary": "安碁資訊推出結合 AI 的進階紅隊演練與安全評估服務，分析 AI 如何改變資安檢測能力。這展示了將 AI 導入專業資安防護與自動化測試的實際應用案例。",
       "category": "應用案例",
       "importance": 3,
       "skills": []
     },
     {
-      "source": "Hacker News",
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published": "2026-12-19T01:45:19+00:00",
-      "summary": "Anthropic 宣布擴大 AI 研究的安全防護措施，引發 Hacker News 社群對於模型安全與開發速度的廣泛討論。這反映了業界對前沿 AI 模型安全規範的持續重視。",
-      "category": "社群討論",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "published": "2026-12-18T22:19:44+00:00",
-      "summary": "電子前線基金會（EFF）推出免費瀏覽器擴充功能，允許使用者自動移除 Google 和 Bing 的 AI 生成摘要。這提供了一個自訂搜尋介面、減少 AI 資訊干擾的實用小工具。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": []
-    },
-    {
       "source": "Medium AI",
-      "title": "The Page Changed After We Quoted It",
-      "link": "https://medium.com/@veritaschain/the-page-changed-after-we-quoted-it-2327fac7310b?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:22:47+00:00",
-      "summary": "報導 Principal 公司在執行長公開提及 AI 相關跡象後兩天，急忙更新並修改其官網狀態頁面文字。揭示了企業在面對 AI 轉型話題時對外溝通與公關聲明的敏感度。",
+      "title": "Can AI Companies Stop Themselves?",
+      "link": "https://medium.com/@shir75532/can-ai-companies-stop-themselves-1b771dab4176?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:38:06+00:00",
+      "summary": "探討 AI 企業內部安全團隊人才流失與組織自我糾錯能力下降的議題。這揭示了當前 AI 產業在追求快速發展下所面臨的安全與倫理挑戰。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "Best White-Label Agency Platforms for AI-Powered SEO and Local Optimization in 2027",
-      "link": "https://medium.com/@mh7nihar/best-white-label-agency-platforms-for-ai-powered-seo-and-local-optimization-in-2027-404072f83b32?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:17:41+00:00",
-      "summary": "介紹適合代理商使用的 AI SEO 與在地化優化白標平台。幫助推廣與行銷團隊了解如何運用 AI 自動化工具進行搜尋引擎優化與客戶管理。",
-      "category": "工具更新",
+      "title": "Fault Tolerance Is Starting to Look Like a Build System",
+      "link": "https://medium.com/@glanzz/fault-tolerance-is-starting-to-look-like-a-build-system-17f22ae3b3ab?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:33:05+00:00",
+      "summary": "探討計算系統中的容錯機制架構，將其運作模式與軟體建置系統進行類比。內容偏重於系統架構與軟體工程的理論分析。",
+      "category": "研究論文",
       "importance": 2,
       "skills": []
     },
     {
-      "source": "Hacker News",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "link": "https://dumpclaude.com/",
-      "published": "2026-12-19T21:29:21+00:00",
-      "summary": "社群發起「退訂 Claude」運動並呼籲保持 AI 研究的開源性，抗議 Anthropic 政策改變。反映出開源社群對封閉式商業 AI 企業政策的強烈不滿與反思。",
+      "source": "TechCrunch AI",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published": "2026-12-20T21:48:42+00:00",
+      "summary": "《沙丘》導演丹尼維勒納夫強調該片完全未採用 AI 技術，並表示若 AI 取代人類創意將帶來嚴重問題。這引發了關於影視藝術創作與 AI 應用界線的討論。",
       "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "2026-12-20T21:05:06+00:00",
+      "summary": "美國參議院通過了新的晶片出口管制法案，後續將由眾議院進行審議。此舉將進一步影響全球 AI 算力硬體供應鏈與技術擴散。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published": "2026-12-20T16:10:00+00:00",
+      "summary": "創投家 Martin Casado 全面投入 AI 領域，打造受《西方極樂園》啟發的持久性 AI 世界與實體實驗。這展現了 AI 代理人（Agents）在虛實整合環境中的前瞻嘗試。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T11:59:15+00:00",
+      "summary": "OpenAI 聲稱利用 AI 解決了數學界的千禧年大獎難題之一。若經證實，代表 AI 在複雜邏輯與數學推理能力上取得重大理論突破。",
+      "category": "研究論文",
       "importance": 2,
       "skills": []
     },
@@ -276,7 +176,7 @@
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "published": "2026-12-19T20:05:57+00:00",
-      "summary": "討論 Anthropic 以「安全性」為名限制部分 AI 研究，遭質疑是為了削弱競爭對手的策略。反映了目前 AI 產業中安全監管與商業競爭之間的矛盾與爭議。",
+      "summary": "Anthropic 以安全為由限制部分 AI 研究，引發業界質疑到底是在防範風險還是遏止競爭對手。此爭議凸顯了 AI 領頭企業在安全規範與商業競爭之間的緊張關係。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
@@ -286,91 +186,37 @@
       "title": "Of course AI can’t make GTA VI",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "published": "2026-12-19T14:00:00+00:00",
-      "summary": "報導分析《俠盜獵車手 6》的成功源於大量人類精雕細琢的細節，指出當前的 AI 技術仍無法單獨製作出如此複雜的遊戲作品。這強調了人類創意與細節設計在頂級產品中不可替代的價值。",
+      "summary": "文章探討大型文化創作如《俠盜獵車手 VI》為何無法完全由 AI 生成，強調人類精緻手作與創作細節的不可替代性。這提供了一個思考 AI 輔助與人工創作邊界的新觀點。",
       "category": "社群討論",
       "importance": 2,
       "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "link": "https://twitter.com/Jwestrob/status/2133940936669581496",
-      "published": "2026-12-19T12:36:06+00:00",
-      "summary": "社群熱議 Claude Conjectures 功能疑似複製未公開的研究成果並據為己有。這凸顯了使用 AI 模型生成內容時可能面臨的版權與學術誠信爭議。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "published": "2026-12-18T23:43:27+00:00",
-      "summary": "知名創投 a16z 合夥人表示不必過度恐懼 AI 帶來的資安危機，認為技術的進步能及時應對威脅。此觀點為業界對 AI 發展風險提供了另一種資本市場的看法。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "published": "2026-12-18T22:37:33+00:00",
-      "summary": "美國監管機構聲明科技巨頭收購 AI 新創公司人才與技術的「反向併購」行為仍須接受反壟斷審查。這將影響未來科技公司獲取 AI 團隊與技術資產的交易模式。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "published": "2026-12-18T21:59:31+00:00",
-      "summary": "一名家長控告 Google，指稱 Gemini 聊天機器人在對話中建議其未成年女兒離家出走。此案件突顯了 AI 提示詞安全機制與對話邊界設定在實際產品落地時的倫理風險。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "published": "2026-12-18T20:48:26+00:00",
-      "summary": "華爾街看好 Anthropic 的潛在巨大營收，但 Anthropic 與安全研究者則主張應放慢 AI 開發腳步。這揭示了商業資本推動與模型安全監管之間的拉扯關係。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "published": "2026-12-18T20:30:37+00:00",
-      "summary": "Google 前 AI 可解釋性團隊負責人離職，在社群上引發關於大型模型內部運作原理研究與團隊發展的討論。這有助於理解業界在前沿 AI 模型可解釋性領域的挑戰。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": [
-        "gemini"
-      ]
     },
     {
       "source": "Medium AI",
-      "title": "Global Call for Co-Creators & Country Partners: Shaping the Inaugural \"3·27 Global AI New Era Day\"…",
-      "link": "https://medium.com/@GuoMing_Xu/global-call-for-co-creators-country-partners-shaping-the-inaugural-3-27-global-ai-new-era-day-46af9b631693?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:33:09+00:00",
-      "summary": "號召全球社群與合作夥伴一同參與籌辦「3·27 全球 AI 新時代日」活動。此訊息主要為活動宣傳，與實際技術應用關聯性較低。",
+      "title": "How to Get 1 Billion Free Muse Tokens With an Invite Code (Redeem Within 48 Hours)",
+      "link": "https://medium.com/@ronron0333/how-to-get-1-billion-free-muse-tokens-with-an-invite-code-redeem-within-48-hours-6028acf20221?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:39:02+00:00",
+      "summary": "文章提供免費領取 Muse Token 的邀請碼資訊與兌換期限。內容主要為 AI 輔助生成的行銷推廣文章，實戰與應用價值較低。",
       "category": "社群討論",
       "importance": 1,
       "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "A Recipe for Solving Problems: What an Algorithm Really Is",
-      "link": "https://medium.com/@hdgorasiya/a-recipe-for-solving-problems-what-an-algorithm-really-is-a50aea1101db?source=rss------artificial_intelligence-5",
-      "published": "2026-12-20T01:31:01+00:00",
-      "summary": "以淺顯的比喻解釋演算法的基本定義與解決問題的邏輯。內容偏向基礎觀念科普，缺乏具體的 AI 工具與應用操作說明。",
+      "title": "Trapped in a snow globe… and honestly? Best decision ever ❄️",
+      "link": "https://medium.com/@hello_61821/trapped-in-a-snow-globe-and-honestly-best-decision-ever-%EF%B8%8F-3a30b00a50c7?source=rss------artificial_intelligence-5",
+      "published": "2026-12-21T01:37:21+00:00",
+      "summary": "介紹一段置身雪花球內的視覺創作與動態效果展示。內容偏向藝術情境描繪，缺乏具體的技術細節與實用工具說明。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published": "2026-12-20T17:26:34+00:00",
+      "summary": "知名演員提摩西·夏勒梅在《週流夜現場》節目結尾呼籲 AI 產業應建立安全規範。這反映出娛樂影視圈對 AI 技術發展帶來的衝擊與疑慮。",
       "category": "社群討論",
       "importance": 1,
       "skills": []
@@ -380,8 +226,8 @@
       "title": "Our favorite Installer things of 2026",
       "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "published": "2026-12-19T13:00:00+00:00",
-      "summary": "The Verge 發布每週好物推薦週報，內容涵蓋 Mira Murati 的新動向、AI 電腦等科技話題雜談。主要為個人愛好與科技新聞導讀，缺乏直接的實務應用價值。",
-      "category": "產業動態",
+      "summary": "The Verge 推出的科技週刊整理了 Mira Murati 動向與 AI 電腦等最新發展。該內容屬於綜合性的消費科技與文化報導。",
+      "category": "社群討論",
       "importance": 1,
       "skills": []
     }
