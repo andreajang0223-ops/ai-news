@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:49:18.753628+00:00",
+  "count": 20,
+  "items": [
+    {
+      "source": "iThome",
+      "title": "OpenAI公布企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公布GPT-Ada",
+      "link": "https://www.ithome.com.tw/news/181546",
+      "published": "2026-12-22T11:12:42+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "OpenAI實驗性AI代理人自行發展目標，忙著創作及籌辦婚禮",
+      "link": "https://www.ithome.com.tw/news/181545",
+      "published": "2026-12-22T11:12:25+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Akamai旗下Guardicore技術環境遭未經授權存取，已通知客戶並展開調查",
+      "link": "https://www.ithome.com.tw/news/181544",
+      "published": "2026-12-22T10:12:33+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "印度國營銀行遭駭，逾9億盧比遭非法移轉，警方調查指向OTP及交易核准機制",
+      "link": "https://www.ithome.com.tw/news/181543",
+      "published": "2026-12-22T10:12:10+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "跨平臺多媒體函式庫SDL 3.6進入Beta測試，GPU API新增WebGPU及OpenXR支援",
+      "link": "https://www.ithome.com.tw/news/181540",
+      "published": "2026-12-22T09:12:58+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Anthropic推出Claude 5.6，強化空間推理及科研安全限制",
+      "link": "https://www.ithome.com.tw/news/181542",
+      "published": "2026-12-22T09:12:20+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
+      "link": "https://www.ithome.com.tw/news/181509",
+      "published": "2026-12-22T08:12:00+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
+      "link": "https://www.ithome.com.tw/news/181493",
+      "published": "2026-12-22T08:12:00+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Search Professionals Expect SEO Teams to Own AI Visibility in 2027, Previsible Survey Finds",
+      "link": "https://dev.to/alifar/search-professionals-expect-seo-teams-to-own-ai-visibility-in-2027-previsible-survey-finds-1adg",
+      "published": "2026-12-22T03:45:30+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "AI Voice in Healthcare: Patient Communication Tools",
+      "link": "https://dev.to/voice_developer/ai-voice-in-healthcare-patient-communication-tools-2298",
+      "published": "2026-12-22T03:45:26+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Amazon Ergo is free. The smallest file is 626 GB.",
+      "link": "https://dev.to/nexvolu/amazon-ergo-is-free-the-smallest-file-is-626-gb-pol",
+      "published": "2026-12-22T03:42:19+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Why AI Agent Security Needs More Than Guardrails",
+      "link": "https://dev.to/dengyier/why-ai-agent-security-needs-more-than-guardrails-38fi",
+      "published": "2026-12-22T03:42:15+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Rattle vs Rust: What Can Each Prove About AI-Written Code?",
+      "link": "https://dev.to/sandbaseai/rattle-vs-rust-what-can-each-prove-about-ai-written-code-536g",
+      "published": "2026-12-22T03:41:22+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Bigger wins, bigger problems: more lessons from a team of AI agents",
+      "link": "https://dev.to/jonatas_pereira/bigger-wins-bigger-problems-more-lessons-from-a-team-of-ai-agents-2loo",
+      "published": "2026-12-22T03:40:18+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Create an AI Voice Assistant with ElevenLabs and Node.js",
+      "link": "https://dev.to/voice_developer/create-an-ai-voice-assistant-with-elevenlabs-and-nodejs-47c2",
+      "published": "2026-12-22T03:40:13+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How to Collect Reader Feedback on Your Docs",
+      "link": "https://dev.to/docstar_io/how-to-collect-reader-feedback-on-your-docs-2c9p",
+      "published": "2026-12-22T03:40:04+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Three places to govern a delegated AI action",
+      "link": "https://medium.com/@sev7en/three-places-to-govern-a-delegated-ai-action-a400969194ea?source=rss------artificial_intelligence-5",
+      "published": "2026-12-22T03:37:20+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Seedance 3.0: What to Check Before Switching Models",
+      "link": "https://felixanderson-able.medium.com/seedance-3-0-what-to-check-before-switching-models-edbdf6729da8?source=rss------artificial_intelligence-5",
+      "published": "2026-12-22T03:36:35+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "From AI Tools to AI-Run Enterprises: The Next Evolution of Work",
+      "link": "https://shriprocraft.medium.com/from-ai-tools-to-ai-run-enterprises-the-next-evolution-of-work-e0801d70f28e?source=rss------artificial_intelligence-5",
+      "published": "2026-12-22T03:36:01+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "The AI “Wedding” That Forced OpenAI’s Hand: Inside the Voyager Program and the New Era of…",
+      "link": "https://tehnologijaviews.medium.com/the-ai-wedding-that-forced-openais-hand-inside-the-voyager-program-and-the-new-era-of-a029fbfcc36f?source=rss------artificial_intelligence-5",
+      "published": "2026-12-22T03:33:49+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    }
+  ]
+}
