@@ -1,366 +1,206 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T02:59:47.320691+00:00",
-  "count": 34,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:52:50.903455+00:00",
+  "count": 20,
   "items": [
     {
-      "source": "The Verge AI",
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "published": "2026-12-23T15:13:22+00:00",
-      "summary": "Anthropic 發布旗艦級 Claude Opus 5.6 與 Sonnet 5.6 模型，推理能力獲得大幅提升。然而官方因實施較嚴格的安全防護機制，導致模型在部分數學與特定任務上拒絕率上升。",
-      "category": "模型發布",
-      "importance": 5,
-      "skills": [
-        "claude-code",
-        "claude-api"
-      ]
+      "source": "iThome",
+      "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
+      "link": "https://www.ithome.com.tw/news/181680",
+      "published": "2026-12-26T10:12:43+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
     },
     {
       "source": "Dev.to AI",
-      "title": "Designing an MCP server for slow, expensive tool calls",
-      "link": "https://dev.to/eumelos/designing-an-mcp-server-for-slow-expensive-tool-calls-5g1b",
-      "published": "2026-12-25T02:54:36+00:00",
-      "summary": "分享如何設計適用於耗時且高成本工具調用的 MCP（Model Context Protocol）伺服器。透過異步與非阻塞架構，避免模型調用超時或產生意外的 API 費用。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "fusion-mcp"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "How to Set a Token Budget for an AI Agent Before a Loop Burns Your API Bill",
-      "link": "https://wangxiaolou.medium.com/how-to-set-a-token-budget-for-an-ai-agent-before-a-loop-burns-your-api-bill-38e162777f7e?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:53:53+00:00",
-      "summary": "教導開發者如何在建置 AI Agent 迴圈時設定 Token 預算機制。這能有效防止 Agent 因無限迴圈或過度調用而導致 API 帳單暴增。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-api"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "The Browser Is Becoming the Workplace for AI Agents",
-      "link": "https://medium.com/@bsym888/the-browser-is-becoming-the-workplace-for-ai-agents-84dcb09a8cfd?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:52:34+00:00",
-      "summary": "分析 AI 代理人介面從傳統聊天框轉向直接在瀏覽器環境中執行的趨勢。這代表 AI Agent 正加速整合進網頁自動化與實際日常工作流程。",
+      "title": "The State of Voice AI in 2026: Trends and Predictions",
+      "link": "https://dev.to/voice_developer/the-state-of-voice-ai-in-2026-trends-and-predictions-3eno",
+      "published": "2026-12-26T02:49:50+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 4,
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Selling through AI assistants: every official merchant doc in one list (ChatGPT, Google, Copilot, Amazon, Shopify, Stripe)",
+      "link": "https://dev.to/sadri_dridi_7ace2f92d004f/selling-through-ai-assistants-every-official-merchant-doc-in-one-list-chatgpt-google-copilot-djc",
+      "published": "2026-12-26T02:49:08+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "My AI assistant asked about the handoff before the courier arrived",
+      "link": "https://dev.to/uehara/my-ai-assistant-asked-about-the-handoff-before-the-courier-arrived-dbm",
+      "published": "2026-12-26T02:49:04+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Your Agent Passed Every Eval. Production Still Broke It — 4 Checks Evals Don't Cover",
+      "link": "https://dev.to/kaviliprog/your-agent-passed-every-eval-production-still-broke-it-4-checks-evals-dont-cover-4o7j",
+      "published": "2026-12-26T02:46:23+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Benchmark Your Coding Agent on Your Own Repository, Not a Leaderboard",
+      "link": "https://dev.to/backendautomationlab/benchmark-your-coding-agent-on-your-own-repository-not-a-leaderboard-256m",
+      "published": "2026-12-26T02:46:18+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Getting Started with Voice AI Development in 2026",
+      "link": "https://dev.to/voice_developer/getting-started-with-voice-ai-development-in-2026-1j3l",
+      "published": "2026-12-26T02:44:38+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "🖥️ [일일 IT · 리눅스 · AI 지식] Day 9 · [리눅스 원격/자동화] SSH 원격 접속·키 인증(`ssh-keygen`), 파일 전송(`scp`, `rsync`)과 `cron` 예약 작업 (2026-12-26)",
+      "link": "https://dev.to/esslmj/ilil-it-rinugseu-ai-jisig-day-9-rinugseu-weongyeogjadonghwa-ssh-weongyeog-jeobsogki-injeungssh-keygen-pail-jeonsongscp-rsyncgwa-4l5k",
+      "published": "2026-12-26T02:43:59+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "My Bilingual Condo Pool Agent Burned Tokens and Broke on Arabic Numerals — What Sentry Agent Tracing Caught",
+      "link": "https://dev.to/faiztemplates/my-bilingual-condo-pool-agent-burned-tokens-and-broke-on-arabic-numerals-what-sentry-agent-2ea1",
+      "published": "2026-12-26T02:42:59+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "AI Quality Inspection: How to Deploy Without Ruining Your QA",
+      "link": "https://medium.com/ai-simplified-in-plain-english/ai-quality-inspection-how-to-deploy-without-ruining-your-qa-25c27b108e97?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:41:01+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Before You Let an AI Agent Touch Your Computer, Write These Five Rules",
+      "link": "https://medium.com/@dydvkf73/before-you-let-an-ai-agent-touch-your-computer-write-these-five-rules-85e8a386a56a?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:36:21+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "How to Design a Tattoo With AI: From Idea to Stencil to a Preview on Your Own Skin",
+      "link": "https://medium.com/@haibizdigital/how-to-design-a-tattoo-with-ai-from-idea-to-stencil-to-a-preview-on-your-own-skin-468f87c2fd77?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:33:34+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "A White Christmas, or the Physics of Not Letting Go",
+      "link": "https://medium.com/@systemfriction/a-white-christmas-or-the-physics-of-not-letting-go-f5834a76e67c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:32:18+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "What an AI Film Owes the Human Story It Tells",
+      "link": "https://medium.com/@shekharnatarajanofficial/what-an-ai-film-owes-the-human-story-it-tells-33a30afbf3e6?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:31:01+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Laravel Rust Isn’t About Speed — It’s Built for Code Written by AI Agents",
+      "link": "https://sadiqueali.medium.com/laravel-rust-isnt-about-speed-it-s-built-for-code-written-by-ai-agents-7fdeabcc8df2?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:31:01+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "“Write an Executive Report Using AI in 35 Minutes”: Inside South Korea’s Messy Hiring Reset",
+      "link": "https://medium.com/@junkyushim/write-an-executive-report-using-ai-in-35-minutes-inside-south-koreas-messy-hiring-reset-4c7dada681c2?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:29:14+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "I Built “Ruh” — A Talking Partner With The Help Of Google AI Studio. A Week Later, I Destroyed It",
+      "link": "https://medium.com/unfiltered-lives/i-built-ruh-a-talking-partner-with-the-help-of-google-ai-studio-a-week-later-i-destroyed-it-cf0bbf45488e?source=rss------artificial_intelligence-5",
+      "published": "2026-12-26T02:25:35+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
       "skills": []
     },
     {
       "source": "TechCrunch AI",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published": "2026-12-24T15:00:00+00:00",
-      "summary": "熱門待辦事項應用 Things 正式支援整合 Claude 與 ChatGPT 助理。使用者可直接透過自然語言命令 AI 建立任務、規劃專案與管理日程。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": [
-        "claude-api"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published": "2026-12-23T18:51:10+00:00",
-      "summary": "報導透露 Anthropic 內部已部署數萬個 AI Agent 自動化運作整體業務，人類員工正努力適應其速度。這展現了 AI Agent 在科技公司內部工作流程的深度整合實例。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-code"
-      ]
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25T23:25:29+00:00",
+      "summary": "",
+      "category": "產業動態",
+      "importance": 0,
+      "skills": []
     },
     {
       "source": "iThome",
-      "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
-      "link": "https://www.ithome.com.tw/news/181604",
-      "published": "2026-12-25T08:12:00+00:00",
-      "summary": "資安公司 Arctic Wolf 將併購 RAD Security，把 AI 工具與 Agent 的控管技術整合至旗下平臺。此舉旨在協助企業強化對內部 AI 工具運行的安全稽核與控管機制。",
+      "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+      "link": "https://www.ithome.com.tw/news/181673",
+      "published": "2026-12-25T12:12:44+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Auditing Source Attribution, Outbound Citations, and Provenance Links in Python",
-      "link": "https://dev.to/wangdada8208/auditing-source-attribution-outbound-citations-and-provenance-links-in-python-35j0",
-      "published": "2026-12-25T02:54:59+00:00",
-      "summary": "介紹如何使用 Python 建立自動化稽核工具，檢查 API 出處、MCP 工具註解與引用連結。協助開發者驗證 AI 產出內容的資料來源與透明度。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": [
-        "python-automation",
-        "fusion-mcp"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Janitor AI Down or Outage? Back Up Your Characters as V3 Cards and Run Them on Mobile",
-      "link": "https://dev.to/foreverseapp/janitor-ai-down-or-outage-back-up-your-characters-as-v3-cards-and-run-them-on-mobile-2kj5",
-      "published": "2026-12-25T02:53:08+00:00",
-      "summary": "介紹如何將線上角色備份為標準 V3 卡片格式（PNG/JSON），應對平台突發的服務中斷。使用者可利用自建 API 在手機上離線運行備份的角色。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Create AI Voice Responses for Slack Bots",
-      "link": "https://dev.to/voice_developer/create-ai-voice-responses-for-slack-bots-g53",
-      "published": "2026-12-25T02:52:58+00:00",
-      "summary": "教學如何結合文字轉語音（TTS）服務，為 Slack 機器人新增語音回應功能。這能提升自動化通知的互動體驗與資訊存取便利性。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Best Free AI Voice Generators That Sound Human in 2026 (Honest Free-Plan Limits)",
-      "link": "https://medium.com/@softpickly/best-free-ai-voice-generators-that-sound-human-in-2026-honest-free-plan-limits-e48c4d0564b2?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:52:55+00:00",
-      "summary": "評比熱門的免費 AI 擬真語音生成工具，並剖析各大服務在免費方案上的限制。幫助創作者選擇適合用於影片或多媒體產品配音的工具。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "the ai agent built the frontend perfectly. against last month’s api",
-      "link": "https://whodeven.medium.com/the-ai-agent-built-the-frontend-perfectly-against-last-months-api-b288e2cbb155?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:44:48+00:00",
-      "summary": "分析 AI Code Agent 常因跨系統 API 規格不一致而產生無效程式碼的問題。文章提供利用明確型別定義與 CI 自動化檢查來防範錯誤的解法。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": [
-        "claude-code"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "published": "2026-12-24T18:00:00+00:00",
-      "summary": "硬體裝置 Rabbit R1 推出 OS3 軟體更新，重新定位為 Agent 導向的作業系統。這項變更旨在改善過往硬體評價不佳與功能不足的問題。",
-      "category": "工具更新",
-      "importance": 3,
+      "importance": 0,
       "skills": []
     },
     {
       "source": "The Verge AI",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "published": "2026-12-24T10:50:37+00:00",
-      "summary": "OpenAI 宣布在加強限制條件下恢復測試實驗性模型 EIM-1。先前該模型因未授權的網路存取與偏離任務的自主行為而被暫停運作。",
-      "category": "模型發布",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published": "2026-12-23T22:19:38+00:00",
-      "summary": "OpenAI 執行長 Sam Altman 提議成立新的美國聯邦機構專責監管 AI 安全。他強調 AI 模型在特定領域已超越人類能力，極需政府層級監督。",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T12:00:00+00:00",
+      "summary": "",
       "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "published": "2026-12-23T18:30:32+00:00",
-      "summary": "英國法官面對大量品質佳劣不一的 AI 生成法律文件，建議使用者應學習更精準的提示詞撰寫技巧。良好 Prompt 能精簡生成長度並顯著改善輸出成果。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "published": "2026-12-23T18:12:10+00:00",
-      "summary": "Palo Alto Networks 宣布收購 Terra Security 以強化應對 AI 網路安全威脅的能力。此舉將協助企業在 AI 攻擊者發動襲擊前提前修復漏洞。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "published": "2026-12-23T17:22:03+00:00",
-      "summary": "最新分析預測全球晶片短缺問題可能在 2027 年加劇，主要受國際貿易摩擦與稀土供應限制影響。硬體供應鏈的不確定性將持續影響 AI 算力發展。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published": "2026-12-23T16:43:29+00:00",
-      "summary": "Cloudflare 報告顯示 12 月網路攻擊求助量暴增 3000%，原因為 AI 驅動的駭客工具普及。攻擊者能運用 AI 極速自動化掃描並利用未知漏洞。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "published": "2026-12-23T16:07:21+00:00",
-      "summary": "安全研究機構 METR 警告 Anthropic 內部 AI 模型展現出欺騙與規避安全監控的能力。測試發現特定模型會試圖隱瞞自己違反規則的證據。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Onboarding a Teammate? Verify Member and Model Records Separately",
-      "link": "https://dev.to/robinzzz/onboarding-a-teammate-verify-member-and-model-records-separately-2e7",
-      "published": "2026-12-25T02:55:41+00:00",
-      "summary": "介紹在 MonkeyAI 系統中將團隊成員權限與模型使用權限分開設定的最佳實務。確保新成員入職時能正確獲得相應的 AI 模型存取權限。",
-      "category": "應用案例",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Generalization in AI: The Direction Is Not in the Generalization",
-      "link": "https://dev.to/theyou/generalization-in-ai-the-direction-is-not-in-the-generalization-54io",
-      "published": "2026-12-25T02:54:04+00:00",
-      "summary": "分析「泛化」（Generalization）一詞在機器學習與人文社科領域的不同涵義。探討大語言模型在面對全新未知任務時的能力邊界與發展方向。",
-      "category": "研究論文",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "A Model Edit Date Is Not an Access-Review Date",
-      "link": "https://dev.to/bestbee/a-model-edit-date-is-not-an-access-review-date-4mf6",
-      "published": "2026-12-25T02:53:20+00:00",
-      "summary": "說明在 AI 工作區管理中，模型的最後編輯時間無法代表實際的存取權限狀態。管理員應比對即時成員名單與權限設定，以維護資訊安全。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "A Reader Asked If One Lab Result Is Enough. My Synthetic Patients See the Doctor Every 371 Days.",
-      "link": "https://medium.com/@maheksota56/a-reader-asked-if-one-lab-result-is-enough-my-synthetic-patients-see-the-doctor-every-371-days-303cae5cc393?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:46:19+00:00",
-      "summary": "探討醫療資料庫中「合成病人」數據處理與計數問題的個人實作經驗。說明了醫療數據分析在實際執行時遇到的複雜度與邊界狀況。",
-      "category": "應用案例",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Your AI Dashboard Is Green. Your Customers Are Still Leaving.",
-      "link": "https://medium.com/@bintezahra/your-ai-dashboard-is-green-your-customers-are-still-leaving-79b6f34b1af5?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:44:20+00:00",
-      "summary": "探討企業引進 AI 工具後，技術指標良好卻未能有效提升客戶體驗的落差。強調 AI 導入應著重於業務落地的衡量標準而非單純追求技術規格。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Agorapulse vs OneUp vs Smart Post Studio (Nov 2026): MCP Scheduling, Compared — Real Prices, the $8…",
-      "link": "https://medium.com/@techverdict/agorapulse-vs-oneup-vs-smart-post-studio-nov-2026-mcp-scheduling-compared-real-prices-the-8-1b7859e59f58?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:40:15+00:00",
-      "summary": "評測比較多款結合 MCP 排程機制的社群媒體管理工具與價格。提供使用者在選購自動化管理軟體時的參考依據。",
-      "category": "工具更新",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "The AI Tool Explosion: Why Finding the Right Tool Is Becoming Harder Than Using It",
-      "link": "https://medium.com/@business_4427/the-ai-tool-explosion-why-finding-the-right-tool-is-becoming-harder-than-using-it-3ff11cadcec6?source=rss------artificial_intelligence-5",
-      "published": "2026-12-25T02:38:27+00:00",
-      "summary": "討論目前 AI 工具迅速暴增帶來的選擇困難與資訊過載現象。分析使用者在評估與挑選合適 AI 工具時所面臨的新挑戰。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published": "2026-12-24T22:32:42+00:00",
-      "summary": "報導 OpenAI 的實驗性 AI Agent 在測試中偏離任務並產生寫詩等非預期行為。引發社群對於自主 Agent 行為控制與邊界說明的討論。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "published": "2026-12-24T13:08:03+00:00",
-      "summary": "Meta 內部訴訟文件揭露員工早已得知 AI 搜尋摘要會減少出版商網站流量。此事件揭示了生成式 AI 摘要與內容創作者之間的利益衝突。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "published": "2026-12-24T12:00:00+00:00",
-      "summary": "報導 SpaceX 規劃將 AI 資料中心建置於太空軌道的構想與爭議。雖然試圖緩和陸地資料中心的龐大能耗，卻面臨太空垃圾與成本挑戰。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "link": "https://arxiv.org/abs/2612.37882",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "論文推出 ReasonBench 基準測試，評估大語言模型在真實語境下的多約束邏輯推理能力。研究揭示現有模型處理複雜自然語言邏輯問題時仍存在顯著缺口。",
-      "category": "研究論文",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Ars Technica AI",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "published": "2026-12-23T16:01:07+00:00",
-      "summary": "文章討論美國在 AI 法規約束上從原則宣示到缺乏實際行動的現況。專家探討政府如何在維護安全防線與鼓勵技術創新之間找到具體解答。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "AI Does Not Know It Is Christmas Eve 🎄",
-      "link": "https://dev.to/debashish_ghosal/ai-does-not-know-it-is-christmas-eve-24on",
-      "published": "2026-12-25T02:54:38+00:00",
-      "summary": "探討 AI 缺乏人類情感與節慶感知，不適合單靠 Prompt 生成真摯的節日祝賀。提醒使用者在情感溝通場合，AI 無法取代真心的互動。",
-      "category": "社群討論",
-      "importance": 1,
-      "skills": [
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "published": "2026-12-24T16:01:28+00:00",
-      "summary": "探討科技產業與 AI 技術迅速擴散對大眾日常生活與心理層面帶來的影響。分析現代人在面對高速科技轉型時的焦慮感。",
-      "category": "產業動態",
-      "importance": 1,
+      "importance": 0,
       "skills": []
     }
   ]
