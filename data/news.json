@@ -1,186 +1,139 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T02:52:50.903455+00:00",
-  "count": 20,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T02:26:18.607745+00:00",
+  "count": 22,
   "items": [
     {
+      "source": "Hacker News",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-26T01:55:21+00:00",
+      "summary": "Anthropic 推出的 Claude Opus 5.6 在 Artificial Analysis 綜合評測榜登上第一名。這代表頂級 LLM 推理與程式能力再次突破，大幅提升 API 與 Agent 工具的實用價值。",
+      "category": "模型發布",
+      "importance": 5,
+      "skills": [
+        "claude-api",
+        "claude-code"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-26T16:19:19+00:00",
+      "summary": "研究顯示頂尖 AI 模型與可在筆電運行的開源模型差距已縮短至 11 個月。這意味著個人創作者很快能在本機端順暢執行極高水準的端側模型。",
+      "category": "社群討論",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "published": "2026-12-25T17:35:19+00:00",
+      "summary": "Google 介紹如何結合 ADK 與 MCP 通訊協定打造資料中心供應鏈 AI 平台。這展示了 MCP 架構在企業級自動化與多系統整合的實際落地應用。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "gemini",
+        "fusion-mcp"
+      ]
+    },
+    {
       "source": "iThome",
-      "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
-      "link": "https://www.ithome.com.tw/news/181680",
-      "published": "2026-12-26T10:12:43+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
+      "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+      "link": "https://www.ithome.com.tw/news/181668",
+      "published": "2026-12-25T12:12:43+00:00",
+      "summary": "Anthropic 使用其開源漏洞掃描工具 OSS Scanner，在兩個月內協助修補了超過 4,300 個軟體漏洞。這證明了 AI 自動化工具在程式碼資安維護上的實用價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-api"
+      ]
     },
     {
-      "source": "Dev.to AI",
-      "title": "The State of Voice AI in 2026: Trends and Predictions",
-      "link": "https://dev.to/voice_developer/the-state-of-voice-ai-in-2026-trends-and-predictions-3eno",
-      "published": "2026-12-26T02:49:50+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Selling through AI assistants: every official merchant doc in one list (ChatGPT, Google, Copilot, Amazon, Shopify, Stripe)",
-      "link": "https://dev.to/sadri_dridi_7ace2f92d004f/selling-through-ai-assistants-every-official-merchant-doc-in-one-list-chatgpt-google-copilot-djc",
-      "published": "2026-12-26T02:49:08+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "My AI assistant asked about the handoff before the courier arrived",
-      "link": "https://dev.to/uehara/my-ai-assistant-asked-about-the-handoff-before-the-courier-arrived-dbm",
-      "published": "2026-12-26T02:49:04+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Your Agent Passed Every Eval. Production Still Broke It — 4 Checks Evals Don't Cover",
-      "link": "https://dev.to/kaviliprog/your-agent-passed-every-eval-production-still-broke-it-4-checks-evals-dont-cover-4o7j",
-      "published": "2026-12-26T02:46:23+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Benchmark Your Coding Agent on Your Own Repository, Not a Leaderboard",
-      "link": "https://dev.to/backendautomationlab/benchmark-your-coding-agent-on-your-own-repository-not-a-leaderboard-256m",
-      "published": "2026-12-26T02:46:18+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Getting Started with Voice AI Development in 2026",
-      "link": "https://dev.to/voice_developer/getting-started-with-voice-ai-development-in-2026-1j3l",
-      "published": "2026-12-26T02:44:38+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "🖥️ [일일 IT · 리눅스 · AI 지식] Day 9 · [리눅스 원격/자동화] SSH 원격 접속·키 인증(`ssh-keygen`), 파일 전송(`scp`, `rsync`)과 `cron` 예약 작업 (2026-12-26)",
-      "link": "https://dev.to/esslmj/ilil-it-rinugseu-ai-jisig-day-9-rinugseu-weongyeogjadonghwa-ssh-weongyeog-jeobsogki-injeungssh-keygen-pail-jeonsongscp-rsyncgwa-4l5k",
-      "published": "2026-12-26T02:43:59+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "My Bilingual Condo Pool Agent Burned Tokens and Broke on Arabic Numerals — What Sentry Agent Tracing Caught",
-      "link": "https://dev.to/faiztemplates/my-bilingual-condo-pool-agent-burned-tokens-and-broke-on-arabic-numerals-what-sentry-agent-2ea1",
-      "published": "2026-12-26T02:42:59+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
+      "source": "iThome",
+      "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
+      "link": "https://www.ithome.com.tw/news/181679",
+      "published": "2026-12-25T06:12:10+00:00",
+      "summary": "GitHub Copilot 在 JetBrains IDE 中支援 Cron 排程執行 AI 任務，並新增 AI 自動核准低風險操作功能。這大幅提升了開發者自動化處理日常程式碼任務的效率。",
+      "category": "工具更新",
+      "importance": 4,
       "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "AI Quality Inspection: How to Deploy Without Ruining Your QA",
-      "link": "https://medium.com/ai-simplified-in-plain-english/ai-quality-inspection-how-to-deploy-without-ruining-your-qa-25c27b108e97?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:41:01+00:00",
-      "summary": "",
+      "title": "Codex CLI: Disable the Unity MCP per run so codex exec stops spawning mcp-for-unity",
+      "link": "https://medium.com/@bonnyjames0830/codex-cli-disable-the-unity-mcp-per-run-so-codex-exec-stops-spawning-mcp-for-unity-cead84a9ab8c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-27T02:05:15+00:00",
+      "summary": "介紹如何在執行 Codex CLI 時禁用 Unity MCP 工具，以避免後台重複觸發無用的 MCP 背景程序。這有助於開發者優化 Agentic CLI 工具執行時的效能與系統資源佔用。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "fusion-mcp",
+        "claude-code"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "The Silent AI Split: Why Two People With the Same Job Will Earn Completely Different Incomes in…",
+      "link": "https://medium.com/@manoradha/the-silent-ai-split-why-two-people-with-the-same-job-will-earn-completely-different-incomes-in-79a840c35ce0?source=rss------artificial_intelligence-5",
+      "published": "2026-12-27T02:01:17+00:00",
+      "summary": "探討 AI 普及下同職位專業人士之間的收入差距擴大現象，關鍵在於是否能將 AI 當作實質提升產出的槓桿。這提醒工作者應轉向整合 AI 的高價值工作流程，而非僅停留於基礎使用。",
       "category": "產業動態",
-      "importance": 0,
+      "importance": 3,
       "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "Before You Let an AI Agent Touch Your Computer, Write These Five Rules",
-      "link": "https://medium.com/@dydvkf73/before-you-let-an-ai-agent-touch-your-computer-write-these-five-rules-85e8a386a56a?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:36:21+00:00",
-      "summary": "",
+      "title": "Entry-Level Work Isn’t Disappearing—Rote Execution Is",
+      "link": "https://medium.com/@d.p.ratheesh007/entry-level-work-isnt-disappearing-rote-execution-is-c141a72ace5b?source=rss------artificial_intelligence-5",
+      "published": "2026-12-27T01:59:57+00:00",
+      "summary": "分析 AI 時代下初階工作並未消失，而是重複性的機械執行被自動化工具取代。這意謂著初階人才需加速培養決策與整合 AI 工具的能力。",
       "category": "產業動態",
-      "importance": 0,
+      "importance": 3,
       "skills": []
     },
     {
-      "source": "Medium AI",
-      "title": "How to Design a Tattoo With AI: From Idea to Stencil to a Preview on Your Own Skin",
-      "link": "https://medium.com/@haibizdigital/how-to-design-a-tattoo-with-ai-from-idea-to-stencil-to-a-preview-on-your-own-skin-468f87c2fd77?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:33:34+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
+      "source": "Hacker News",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "link": "https://news.ycombinator.com/item?id=51063812",
+      "published": "2026-12-26T17:23:59+00:00",
+      "summary": "Hacker News 社群熱烈討論獨立開發者如何在 AI 工具普及、產品極易被複製的時代建立個人事業。許多創業者分享了結合實體需求與特定工作流程的防禦壁壘策略。",
+      "category": "社群討論",
+      "importance": 3,
       "skills": []
     },
     {
-      "source": "Medium AI",
-      "title": "A White Christmas, or the Physics of Not Letting Go",
-      "link": "https://medium.com/@systemfriction/a-white-christmas-or-the-physics-of-not-letting-go-f5834a76e67c?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:32:18+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
+      "source": "Hacker News",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "link": "https://news.ycombinator.com/item?id=51060903",
+      "published": "2026-12-26T13:37:46+00:00",
+      "summary": "社群討論 AI 模型的幻覺現象以及模型承認「不知道」的機率。了解 AI 盲點有助於設計出更嚴謹的 Prompt 與驗證機制。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "Building a Private AI Homelab",
+      "link": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "published": "2026-12-25T19:46:29+00:00",
+      "summary": "作者分享了架設私人本地 AI 工作室（Homelab）的硬體與軟體配置經驗。這為想要自建私有化 AI 服務的開發者提供了實用參考。",
+      "category": "社群討論",
+      "importance": 3,
       "skills": []
     },
     {
-      "source": "Medium AI",
-      "title": "What an AI Film Owes the Human Story It Tells",
-      "link": "https://medium.com/@shekharnatarajanofficial/what-an-ai-film-owes-the-human-story-it-tells-33a30afbf3e6?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:31:01+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Laravel Rust Isn’t About Speed — It’s Built for Code Written by AI Agents",
-      "link": "https://sadiqueali.medium.com/laravel-rust-isnt-about-speed-it-s-built-for-code-written-by-ai-agents-7fdeabcc8df2?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:31:01+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "“Write an Executive Report Using AI in 35 Minutes”: Inside South Korea’s Messy Hiring Reset",
-      "link": "https://medium.com/@junkyushim/write-an-executive-report-using-ai-in-35-minutes-inside-south-koreas-messy-hiring-reset-4c7dada681c2?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:29:14+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "I Built “Ruh” — A Talking Partner With The Help Of Google AI Studio. A Week Later, I Destroyed It",
-      "link": "https://medium.com/unfiltered-lives/i-built-ruh-a-talking-partner-with-the-help-of-google-ai-studio-a-week-later-i-destroyed-it-cf0bbf45488e?source=rss------artificial_intelligence-5",
-      "published": "2026-12-26T02:25:35+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published": "2026-12-25T23:25:29+00:00",
-      "summary": "",
-      "category": "產業動態",
-      "importance": 0,
+      "source": "Hacker News",
+      "title": "AI Is an Anti-Tool",
+      "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "published": "2026-12-25T16:21:01+00:00",
+      "summary": "文章深入剖析把 AI 當作「反工具」的思維轉變，探討 AI 對傳統工作流程與人機互動的衝擊。這引發了社群對於 AI 產品定位的熱烈討論。",
+      "category": "社群討論",
+      "importance": 3,
       "skills": []
     },
     {
@@ -188,9 +141,93 @@
       "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
       "link": "https://www.ithome.com.tw/news/181673",
       "published": "2026-12-25T12:12:44+00:00",
-      "summary": "",
+      "summary": "微軟揭露駭客利用 AI 代理人自動發動網路攻擊，且 5 天的推論成本僅需 30 美元。這顯示出 AI 代理人的極高自主性與超低自動化攻擊成本。",
       "category": "產業動態",
-      "importance": 0,
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+      "link": "https://www.ithome.com.tw/news/181678",
+      "published": "2026-12-25T05:12:55+00:00",
+      "summary": "Google DeepMind 推出安全監督代理人架構，能大幅降低黑客攻擊 AI 代理人的成功率。這為開發安全可靠的 AI Agent 系統提供了重要研究成果。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "US bill would require identity checks to download certain AI models",
+      "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "published": "2026-12-26T23:38:35+00:00",
+      "summary": "美國擬立法要求使用者在下載特定高階 AI 模型前必須通過身分驗證。這可能對未來開源模型的獲取與在地化部署產生管制影響。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26T21:30:32+00:00",
+      "summary": "報導指出北韓駭客結合 AI 技術與社交工程，成功入侵多家加密貨幣交易所員工電腦。顯示 AI 攻擊技術已被實戰化，資安防範更顯重要。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": "研究指出 AI 醫療機器人在面對使用者的質疑與堅持時，容易放棄原本安全的專業建議。這凸顯了系統 Prompt 設定與 AI 邊界控制的重要性。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25T23:25:29+00:00",
+      "summary": "AI 研究員因擔心技術開發速度超越安全規範而出現離職潮。這將對未來的監管政策與超級智能競爭產生深遠影響。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+      "link": "https://www.ithome.com.tw/news/181672",
+      "published": "2026-12-25T12:12:01+00:00",
+      "summary": "荷蘭法院因隱私侵犯疑慮判決 Meta 必須立即停售旗下的智慧眼鏡。這反映出具備 AI 與攝像功能的穿戴式裝置正面臨嚴格的法律監管挑戰。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+      "link": "https://www.ithome.com.tw/news/181677",
+      "published": "2026-12-25T05:12:51+00:00",
+      "summary": "駭客利用 AI 串連多個漏洞攻擊列印管理軟體 PaperCut，官方呼籲管理員暫時封鎖外部存取。這凸顯了 AI 自動化技術被惡用在資安威脅中的實際案例。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "STANAIC™ Launches Global Call for Chairs: Host the Inaugural “March 27 Global AI New Epoch Day”…",
+      "link": "https://medium.com/@GuoMing_Xu/stanaic-launches-global-call-for-chairs-host-the-inaugural-march-27-global-ai-new-epoch-day-5980cecf69d6?source=rss------artificial_intelligence-5",
+      "published": "2026-12-27T01:59:37+00:00",
+      "summary": "國際人工智慧委員會（STANAIC）發起全球召集，計畫籌辦首屆 3 月 27 日全球 AI 新時代日。該訊息屬於一般宣傳活動，對實際應用幫助有限。",
+      "category": "產業動態",
+      "importance": 1,
       "skills": []
     },
     {
@@ -198,9 +235,9 @@
       "title": "Jensen Huang and the dark side of the founder myth",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "published": "2026-12-25T12:00:00+00:00",
-      "summary": "",
+      "summary": "文章討論了黃仁勳領導 Nvidia 的風格以及創辦人神話對科技業的影響。這屬於科技高層決策與產業經營相關的討論。",
       "category": "產業動態",
-      "importance": 0,
+      "importance": 1,
       "skills": []
     }
   ]
