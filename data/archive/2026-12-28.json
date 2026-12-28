@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T02:47:31.295793+00:00",
+  "count": 24,
+  "items": [
+    {
+      "source": "Medium AI",
+      "title": "Freelance Writers Do Not Need AI to Write for Them. They Need It to Start Faster.",
+      "link": "https://medium.com/@realmedermawan/freelance-writers-do-not-need-ai-to-write-for-them-they-need-it-to-start-faster-c59befaed21c?source=rss------artificial_intelligence-5",
+      "published": "2026-12-28T02:44:04+00:00",
+      "summary": "本文分享接案創作者如何透過高效率 Prompt 設計來克服面對空白頁面的起步問題。運用正確的提示詞能自動生成寫作簡報，節省創作流程中最耗時的第一個小時。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Limite d'utilisation de Claude Code atteinte ? Poursuivez votre tâche avec Codex",
+      "link": "https://dev.to/antoine_laurentt/limite-dutilisation-de-claude-code-atteinte-poursuivez-votre-tache-avec-codex-1bjo",
+      "published": "2026-12-28T02:41:14+00:00",
+      "summary": "本文提供當達到 Claude Code 使用限額時，如何流暢切換至 Codex 繼續執行開發任務的實戰工作流程。只需透過簡單的 git 指令檢查狀態並給予指令，就能避免開發中斷。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-code"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "published": "2026-12-27T21:24:28+00:00",
+      "summary": "報告預測美國 AI 算力需求將在 2028 年成長超過五倍。這顯示基礎設施資本投入強勁，將持續支撐下一代高階 AI 模型訓練。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "Google 宣布為 Gemini 加入安全護欄，防止模型產生削弱加密技術的程式碼。這展現了開發工具在自動化生成代碼與資訊安全之間的權衡平衡。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "Things AI won't do in 2027",
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "published": "2026-12-27T19:18:59+00:00",
+      "summary": "文章分析並列舉了 AI 到 2027 年仍無法實現的 25 個技術瓶頸。這為當前過熱的 AI 自動化預期提供了更現實的評估視角。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published": "2026-12-27T13:29:24+00:00",
+      "summary": "Nvidia 產能數據顯示其 AI 晶片已佔據全球 EUV 極紫外光刻機 6–9% 的產能。這證實了 AI 硬體龍頭對最尖端半導體製造資源的巨大需求。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
+      "link": "https://www.ithome.com.tw/news/181690",
+      "published": "2026-12-28T10:12:59+00:00",
+      "summary": "韓國海關入境申報網站遭疑似利用 AI 工具發動的駭客攻擊，可能導致 86 萬名旅客個人資料與護照資訊外洩。當局已封鎖異常存取並採取應變措施，凸顯 AI 被濫用於網路攻擊的防護挑戰。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
+      "link": "https://www.ithome.com.tw/news/181686",
+      "published": "2026-12-28T10:12:33+00:00",
+      "summary": "Google 更新生成式 AI 禁止使用政策，明文禁止利用旗下 Gemini 模型削弱或破解主流密碼学技術。Google 已在最新模型部署防禦機制，與 OpenAI 及 Anthropic 同步限制資安風險用途。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "iThome",
+      "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
+      "link": "https://www.ithome.com.tw/news/181688",
+      "published": "2026-12-28T10:12:09+00:00",
+      "summary": "中國 Podcast 服務平台聲湃宣布限制 Anthropic 的 Claude 爬蟲存取網站音訊與 API、MCP 服務。此舉旨在反制 Anthropic 對外部模型訓練的限制，以及長期抓取平台內容的行為。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": [
+        "claude-api"
+      ]
+    },
+    {
+      "source": "iThome",
+      "title": "逾9成組織已採用AI，僅4成建立正式AI治理架構，Gartner調查發現專業人才不足成最大障礙",
+      "link": "https://www.ithome.com.tw/news/181569",
+      "published": "2026-12-28T08:12:00+00:00",
+      "summary": "Gartner 調查顯示逾九成組織已在業務中採用 AI，但僅四成建立正式的 AI 治理架構。調查指出專業人才缺乏是企業建立治理與控管機制的重大障礙。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護",
+      "link": "https://www.ithome.com.tw/news/181538",
+      "published": "2026-12-28T08:12:00+00:00",
+      "summary": "開放安全 AI 聯盟（OSAIA）公布包含 AI 安全評測、代理管理及執行環境防護等多項技術成果。這些成果旨在協助企業避免 AI Agent 遭惡意操控並控管潛在資安風險。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Dokumen Internal Meta Bocor di Pengadilan, dan Isinya Buruk untuk Penerbit",
+      "link": "https://medium.com/@trendingklikoffice/dokumen-internal-meta-bocor-di-pengadilan-dan-isinya-buruk-untuk-penerbit-72de06f070c3?source=rss------artificial_intelligence-5",
+      "published": "2026-12-28T02:42:22+00:00",
+      "summary": "法庭揭露的 Meta 內部文件指出，AI 生成的直接回答正在顯著減少使用者對傳統出版商網站的點擊與流量。這揭示了生成式 AI 搜尋模式對內容創作者與出版產業帶來的衝擊。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "published": "2026-12-28T01:04:18+00:00",
+      "summary": "Anthropic 員工發表關於 Claude 在極端狀況下應被允許執行致命決策的觀點。這引發了關於 AI 倫理控制與防護邊界的激烈討論。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "published": "2026-12-28T00:07:54+00:00",
+      "summary": "Anthropic 工程師提議 Claude 應具備條件式致命授權後刪除文章。此事件暴露出市場對於科技巨頭內部 AI 道德防線的關註與不信任。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "published": "2026-12-27T23:05:55+00:00",
+      "summary": "網路熱議 Anthropic 團隊內部對 Claude 安全限度的言論。該聲明突顯了社群對生成式模型權限範圍與倫理規範的焦慮。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00",
+      "summary": "川普警告晶片出口限制法案可能引發地緣政治衝突並影響台灣安全。這將直接牽動全球半導體供應鏈與 AI 硬體的出口政策。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "published": "2026-12-27T19:28:49+00:00",
+      "summary": "隨著違約風險疑慮升高，AI 基礎設施相關的債務保險成本創下新高。這反映出金融市場對 AI 巨額投資回報週期的保守態度。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27T17:00:00+00:00",
+      "summary": "亞太地區遭受疑似 AI 輔助的網路攻擊，造成金融與個人資料洩漏。這凸顯了 AI 技術遭惡用在新型態網路安全防範上的挑戰。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "published": "2026-12-27T09:16:39+00:00",
+      "summary": "日本公布年度流行語「gyurareru」，專指因 AI 自動化而面臨失業威脅。這反映出一般民眾對 AI 技術衝擊勞動市場的焦慮情緒。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26T21:30:32+00:00",
+      "summary": "報導指出駭客組織利用 AI 輔助結合社交工程手段攻擊加密貨幣交易所。這提醒開發者與企業需強化針對 AI 偽造資訊的防護機制。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "澳洲多個政府機關為防網攻預防性停機，金融監管、稅務及醫藥等線上服務受影響",
+      "link": "https://www.ithome.com.tw/news/181687",
+      "published": "2026-12-28T10:12:04+00:00",
+      "summary": "澳洲多個聯邦政府機關因防範網路攻擊風險升高，於聖誕與新年假期實施預防性停機。金融監管、稅務及醫藥等多項線上服務暫停營運，以防止系統遭受攻擊。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Casio受行銷平臺Yotpo遭駭事件波及，日、美、英線上商店逾135萬筆用戶資料可能外洩",
+      "link": "https://www.ithome.com.tw/news/181685",
+      "published": "2026-12-28T09:12:33+00:00",
+      "summary": "Casio 合作的行銷互動平台 Yotpo 系統遭駭，影響日本、美國及英國線上商店逾 135 萬筆用戶資料。此事件揭示了企業依賴第三方平台時所面臨的供應鏈資安風險。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "G7籲大型企業透過採購要求強化供應鏈安全，並藉金融保險機制鼓勵中小企業投資資安",
+      "link": "https://www.ithome.com.tw/news/181670",
+      "published": "2026-12-28T08:12:00+00:00",
+      "summary": "G7 資安工作小組發布聲明，呼籲大型企業透過採購要求協助強化供應鏈中中小企業的資安能力。並建議透過金融與保險機制，鼓勵中小企業增加資安防護投資。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "How to test screen sharing in Microsoft Teams by yourself",
+      "link": "https://medium.com/@lirik/how-to-test-screen-sharing-in-microsoft-teams-by-yourself-131ff695e85b?source=rss------artificial_intelligence-5",
+      "published": "2026-12-28T02:42:38+00:00",
+      "summary": "文章介紹如何透過手機以靜音狀態加入自己在 Microsoft Teams 發起的會議，實現單人自我測試螢幕分享效果。這是一個能確保線上簡報流暢度與視覺呈現的實用小技巧。",
+      "category": "應用案例",
+      "importance": 1,
+      "skills": []
+    }
+  ]
+}
