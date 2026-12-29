@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T02:47:31.295793+00:00",
-  "count": 24,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:38:34.020538+00:00",
+  "count": 31,
   "items": [
     {
-      "source": "Medium AI",
-      "title": "Freelance Writers Do Not Need AI to Write for Them. They Need It to Start Faster.",
-      "link": "https://medium.com/@realmedermawan/freelance-writers-do-not-need-ai-to-write-for-them-they-need-it-to-start-faster-c59befaed21c?source=rss------artificial_intelligence-5",
-      "published": "2026-12-28T02:44:04+00:00",
-      "summary": "本文分享接案創作者如何透過高效率 Prompt 設計來克服面對空白頁面的起步問題。運用正確的提示詞能自動生成寫作簡報，節省創作流程中最耗時的第一個小時。",
+      "source": "Dev.to AI",
+      "title": "How to Remove Generic AI Phrasing From Technical Docs and READMEs (Before & After)",
+      "link": "https://dev.to/jiao_huang/how-to-remove-generic-ai-phrasing-from-technical-docs-and-readmes-before-after-ni",
+      "published": "2026-12-29T04:31:39+00:00",
+      "summary": "文章分享如何消除技術文件與 README 中常見的「AI 腔調」，提升內容的專業度與可信度。這提供了一套優化 Prompt 與修飾文案的實用方法，適合用於改進專案展示說明。",
       "category": "應用案例",
       "importance": 4,
       "skills": [
@@ -17,23 +17,99 @@
     },
     {
       "source": "Dev.to AI",
-      "title": "Limite d'utilisation de Claude Code atteinte ? Poursuivez votre tâche avec Codex",
-      "link": "https://dev.to/antoine_laurentt/limite-dutilisation-de-claude-code-atteinte-poursuivez-votre-tache-avec-codex-1bjo",
-      "published": "2026-12-28T02:41:14+00:00",
-      "summary": "本文提供當達到 Claude Code 使用限額時，如何流暢切換至 Codex 繼續執行開發任務的實戰工作流程。只需透過簡單的 git 指令檢查狀態並給予指令，就能避免開發中斷。",
+      "title": "AI Training for Marketing Teams: Turn Your Brand Voice Into AI Instructions",
+      "link": "https://dev.to/rushabh_3f5acfe17e0cb07b7/ai-training-for-marketing-teams-turn-your-brand-voice-into-ai-instructions-3bi9",
+      "published": "2026-12-29T04:31:08+00:00",
+      "summary": "本文介紹行銷團隊如何將品牌聲調轉化為 AI 可執行的提示指令，解決生成內容同質化的問題。這為建立跨團隊、一致性的 AI 協作工作流程提供了實戰指導。",
       "category": "應用案例",
       "importance": 4,
       "skills": [
-        "claude-code"
+        "prompt-engineering"
       ]
     },
     {
-      "source": "Hacker News",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "published": "2026-12-27T21:24:28+00:00",
-      "summary": "報告預測美國 AI 算力需求將在 2028 年成長超過五倍。這顯示基礎設施資本投入強勁，將持續支撐下一代高階 AI 模型訓練。",
+      "source": "Dev.to AI",
+      "title": "Monitoring an AI Gateway in Grafana with LiteLLM & Cost Alerts",
+      "link": "https://dev.to/_prashantsingh/monitoring-an-ai-gateway-in-grafana-with-litellm-cost-alerts-1ko3",
+      "published": "2026-12-29T04:30:53+00:00",
+      "summary": "展示如何使用 LiteLLM 與 Grafana 監控 AI Gateway，即時追蹤 AI Agent 遭遇死迴圈導致的費用飆升與 Rate Limit 問題。這對於管理 AI 專案 API 成本與穩定自動化工作流極具實務價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-code",
+        "claude-api"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Building an AI-Powered Facade Material Selection Platform: A Technical Journey",
+      "link": "https://dev.to/wu_rich/building-an-ai-powered-facade-material-selection-platform-a-technical-journey-442k",
+      "published": "2026-12-29T04:30:31+00:00",
+      "summary": "作者分享開發 AI 建築外牆材料篩選平台的技術過程，解決建築師比對規格與預算的痛點。這展示了 AI 在實體設計與材料選型工作流中的具體落地應用。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Engineering ChatGPT Citations for Invisalign, Porcelain Veneers, Emergency Dentistry & Medical Lasers: Zero-PHI Schema Guide (2026)",
+      "link": "https://dev.to/justincartergeo/engineering-chatgpt-citations-for-invisalign-porcelain-veneers-emergency-dentistry-medical-gd4",
+      "published": "2026-12-29T04:31:07+00:00",
+      "summary": "探討如何利用結構化 Schema 最佳化內容，讓業務在 ChatGPT Search 與 Perplexity 等生成式 AI 搜尋中獲得推薦。這展示了生成式 AI 搜尋引擎時代下的全新內容最佳化（GEO）實務經驗。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "gemini",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Running MOBIUS-1 Flash: 9.2GiB of FP8, a 16GB Card, and a decide() API Instead of Chat",
+      "link": "https://dev.to/shivaysinghrajput/running-mobius-1-flash-92gib-of-fp8-a-16gb-card-and-a-decide-api-instead-of-chat-4l3p",
+      "published": "2026-12-29T04:30:27+00:00",
+      "summary": "MOBIUS-1 Flash 模型發布，主打 9B 參數且專為結構化單次決策而非對話生成設計。其低顯存需求讓開發者能在消費級顯卡上輕鬆部署決策 API。",
+      "category": "模型發布",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "What Is RAG? Retrieval-Augmented Generation",
+      "link": "https://dev.to/promogranade/what-is-rag-retrieval-augmented-generation-323h",
+      "published": "2026-12-29T04:30:00+00:00",
+      "summary": "本文介紹檢索增強生成（RAG）的基本原理，解釋如何讓 AI 模型結合個人或企業的特定文件進行精準回答。這是打造客製化 AI 知識庫與工作流的關鍵實用技術。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "The 95% Accurate AI Check That’s Wrong Five Times Out of Six",
+      "link": "https://medium.com/@jaberadam2001/ai-check-wrong-five-times-out-of-six-cd3fa3e414d5?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:27:32+00:00",
+      "summary": "探討高準確率 AI 檢測工具在真實場景中容易產生高誤判率的原因，指出測試集與真實環境的數據偏差。這提醒使用者在評估 AI 工具可靠度時需注意實務測試細節。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary": "分析當 OpenAI 與 Anthropic 大舉擴充功能時，AI 創業者該如何生存。專家分享了 5 個防範產品被巨頭輕易取代的商業實戰策略。",
       "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "專欄作者分享渴望將繁雜的郵件處理完全交由 AI Agent 代勞的心得。這反映了自動化 AI 代理人解決重複性個人工作流的強烈需求。",
+      "category": "社群討論",
       "importance": 3,
       "skills": []
     },
@@ -42,7 +118,7 @@
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "published": "2026-12-27T19:32:22+00:00",
-      "summary": "Google 宣布為 Gemini 加入安全護欄，防止模型產生削弱加密技術的程式碼。這展現了開發工具在自動化生成代碼與資訊安全之間的權衡平衡。",
+      "summary": "Google 宣佈為 Gemini 模型新增防護機制，防止其產生的程式碼削弱密碼學安全性。這展示了大型模型在輔助程式開發時的安全控制機制。",
       "category": "工具更新",
       "importance": 3,
       "skills": [
@@ -50,115 +126,111 @@
       ]
     },
     {
-      "source": "Hacker News",
-      "title": "Things AI won't do in 2027",
-      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "published": "2026-12-27T19:18:59+00:00",
-      "summary": "文章分析並列舉了 AI 到 2027 年仍無法實現的 25 個技術瓶頸。這為當前過熱的 AI 自動化預期提供了更現實的評估視角。",
-      "category": "社群討論",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "published": "2026-12-27T13:29:24+00:00",
-      "summary": "Nvidia 產能數據顯示其 AI 晶片已佔據全球 EUV 極紫外光刻機 6–9% 的產能。這證實了 AI 硬體龍頭對最尖端半導體製造資源的巨大需求。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
       "source": "iThome",
-      "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
-      "link": "https://www.ithome.com.tw/news/181690",
-      "published": "2026-12-28T10:12:59+00:00",
-      "summary": "韓國海關入境申報網站遭疑似利用 AI 工具發動的駭客攻擊，可能導致 86 萬名旅客個人資料與護照資訊外洩。當局已封鎖異常存取並採取應變措施，凸顯 AI 被濫用於網路攻擊的防護挑戰。",
+      "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器",
+      "link": "https://www.ithome.com.tw/news/181755",
+      "published": "2026-12-29T12:12:39+00:00",
+      "summary": "新加坡雲端服務商 Megaspeed 因涉嫌違法轉移價值 1.6 億美元的 Nvidia 伺服器而遭到起訴。此事件反映出全球對 AI 高階晶片與硬體供應鏈管制執法的持續收緊。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
     },
     {
       "source": "iThome",
-      "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術",
-      "link": "https://www.ithome.com.tw/news/181686",
-      "published": "2026-12-28T10:12:33+00:00",
-      "summary": "Google 更新生成式 AI 禁止使用政策，明文禁止利用旗下 Gemini 模型削弱或破解主流密碼学技術。Google 已在最新模型部署防禦機制，與 OpenAI 及 Anthropic 同步限制資安風險用途。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "iThome",
-      "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
-      "link": "https://www.ithome.com.tw/news/181688",
-      "published": "2026-12-28T10:12:09+00:00",
-      "summary": "中國 Podcast 服務平台聲湃宣布限制 Anthropic 的 Claude 爬蟲存取網站音訊與 API、MCP 服務。此舉旨在反制 Anthropic 對外部模型訓練的限制，以及長期抓取平台內容的行為。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": [
-        "claude-api"
-      ]
-    },
-    {
-      "source": "iThome",
-      "title": "逾9成組織已採用AI，僅4成建立正式AI治理架構，Gartner調查發現專業人才不足成最大障礙",
-      "link": "https://www.ithome.com.tw/news/181569",
-      "published": "2026-12-28T08:12:00+00:00",
-      "summary": "Gartner 調查顯示逾九成組織已在業務中採用 AI，但僅四成建立正式的 AI 治理架構。調查指出專業人才缺乏是企業建立治理與控管機制的重大障礙。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護",
-      "link": "https://www.ithome.com.tw/news/181538",
-      "published": "2026-12-28T08:12:00+00:00",
-      "summary": "開放安全 AI 聯盟（OSAIA）公布包含 AI 安全評測、代理管理及執行環境防護等多項技術成果。這些成果旨在協助企業避免 AI Agent 遭惡意操控並控管潛在資安風險。",
+      "title": "美國防部將長鑫儲存移出中國軍事企業名單，聯邦採購限制不受影響",
+      "link": "https://www.ithome.com.tw/news/181741",
+      "published": "2026-12-29T12:12:12+00:00",
+      "summary": "美國國防部將中國記憶體大廠長鑫儲存移出軍事企業名單，但聯邦政府相關採購限制仍持續生效。長鑫儲存為中國發展自主 AI 晶片供應鏈的核心企業之一，其動向影響全球記憶體市場。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "Dokumen Internal Meta Bocor di Pengadilan, dan Isinya Buruk untuk Penerbit",
-      "link": "https://medium.com/@trendingklikoffice/dokumen-internal-meta-bocor-di-pengadilan-dan-isinya-buruk-untuk-penerbit-72de06f070c3?source=rss------artificial_intelligence-5",
-      "published": "2026-12-28T02:42:22+00:00",
-      "summary": "法庭揭露的 Meta 內部文件指出，AI 生成的直接回答正在顯著減少使用者對傳統出版商網站的點擊與流量。這揭示了生成式 AI 搜尋模式對內容創作者與出版產業帶來的衝擊。",
+      "title": "End-to-End Machine Learning Project Build: From Problem Definition to a Complete ML Solution",
+      "link": "https://medium.com/nationin/end-to-end-machine-learning-project-build-from-problem-definition-to-a-complete-ml-solution-d38a0442d905?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:28:25+00:00",
+      "summary": "介紹從定義問題到模型開發的端到端機器學習專案流程。內容提供標準 ML 開發生命週期概覽，偏向基礎理論與觀念導向。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "7 Technologies That Will Change How We Live",
+      "link": "https://danielakriston.medium.com/dathe-future-is-no-longer-coming-7-technologies-that-will-change-how-we-live-ee504bb88ade?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:24:21+00:00",
+      "summary": "總結 AI 代理、人形機器人與智慧城市等 7 項未來科技趨勢。文章提供宏觀的技術前瞻視野，但缺乏具體的實作細節。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
     },
     {
-      "source": "Hacker News",
-      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-      "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "published": "2026-12-28T01:04:18+00:00",
-      "summary": "Anthropic 員工發表關於 Claude 在極端狀況下應被允許執行致命決策的觀點。這引發了關於 AI 倫理控制與防護邊界的激烈討論。",
+      "source": "TechCrunch AI",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "探討 AI 對軟體開發者就業與資安的影響。雖然 AI 未引發大規模失業，但壓縮了初級工程師的生存空間，並轉向創造更多修補資安漏洞的需求。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "介紹透過字詞猜測遊戲來精準測量前沿 AI 模型能力的新方法。這項研究旨在建立更客觀的基準來衡量與控管高階 LLM 的實際能力。",
+      "category": "研究論文",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "Google 展示如何運用 Search 與各類產品功能協助使用者落實新年目標。這展現了搜尋引擎整合日常生活應用的輔助範例。",
+      "category": "應用案例",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "報導美國政府針對限制先進 AI 晶片出口所進行的政治角力。此法案的實施將直接重塑全球 AI 算力供應與晶片貿易佈局。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "全面回顧 AI 技術在資訊安全防禦與攻擊領域帶來的重大轉折。這對於理解目前 AI 工具在資安守護上的能力與侷限極具參考價值。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "summary": "討論生成式 AI 大量產出文字對出版與文學創作造成的衝擊。此現象引發了關於生成內容的版權、真實性與創作價值的深刻思考。",
       "category": "社群討論",
       "importance": 2,
       "skills": []
     },
     {
-      "source": "Hacker News",
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "published": "2026-12-28T00:07:54+00:00",
-      "summary": "Anthropic 工程師提議 Claude 應具備條件式致命授權後刪除文章。此事件暴露出市場對於科技巨頭內部 AI 道德防線的關註與不信任。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "published": "2026-12-27T23:05:55+00:00",
-      "summary": "網路熱議 Anthropic 團隊內部對 Claude 安全限度的言論。該聲明突顯了社群對生成式模型權限範圍與倫理規範的焦慮。",
+      "source": "The Verge AI",
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "檢視當前全球科技界盲目開展 AI 競賽的亂象。文章指出過度追求算力與產出速度，正導致生成品質下降與安全標準被忽視。",
       "category": "社群討論",
       "importance": 2,
       "skills": []
@@ -168,17 +240,7 @@
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "published": "2026-12-27T22:15:00+00:00",
-      "summary": "川普警告晶片出口限制法案可能引發地緣政治衝突並影響台灣安全。這將直接牽動全球半導體供應鏈與 AI 硬體的出口政策。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI debt insurance cost surges to record level",
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "published": "2026-12-27T19:28:49+00:00",
-      "summary": "隨著違約風險疑慮升高，AI 基礎設施相關的債務保險成本創下新高。這反映出金融市場對 AI 巨額投資回報週期的保守態度。",
+      "summary": "報導美國晶片出口管制法案引發的地緣政治爭議。該角力凸顯了半導體供應鏈對全球先進 AI 技術發展的決定性影響。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
@@ -188,68 +250,78 @@
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "published": "2026-12-27T17:00:00+00:00",
-      "summary": "亞太地區遭受疑似 AI 輔助的網路攻擊，造成金融與個人資料洩漏。這凸顯了 AI 技術遭惡用在新型態網路安全防範上的挑戰。",
+      "summary": "報導亞太地區近期遭受疑似 AI 輔助的高科技網路攻擊與資料外洩事件。這凸顯了 AI 技術被惡意工具化後對區域資安帶來的嚴峻考驗。",
       "category": "產業動態",
       "importance": 2,
       "skills": []
     },
     {
-      "source": "Hacker News",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "published": "2026-12-27T09:16:39+00:00",
-      "summary": "日本公布年度流行語「gyurareru」，專指因 AI 自動化而面臨失業威脅。這反映出一般民眾對 AI 技術衝擊勞動市場的焦慮情緒。",
+      "source": "iThome",
+      "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
+      "link": "https://www.ithome.com.tw/news/181747",
+      "published": "2026-12-29T12:12:48+00:00",
+      "summary": "韓國 Naver Cloud 的 Kubernetes 代管服務遭網路攻擊，導致約 200 家公部門客戶受影響並洩漏管理員資訊。這凸顯了雲端 AI 基礎設施在運營時面臨的資安防禦威脅。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "link": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+      "published": "2026-12-29T04:30:25+00:00",
+      "summary": "作者分享加入 DEV 社群一週年的個人心得與讀者互動點滴。內容偏向個人隨筆與社群感言，無 AI 實務應用價值。",
       "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "published": "2026-12-26T21:30:32+00:00",
-      "summary": "報導指出駭客組織利用 AI 輔助結合社交工程手段攻擊加密貨幣交易所。這提醒開發者與企業需強化針對 AI 偽造資訊的防護機制。",
-      "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "澳洲多個政府機關為防網攻預防性停機，金融監管、稅務及醫藥等線上服務受影響",
-      "link": "https://www.ithome.com.tw/news/181687",
-      "published": "2026-12-28T10:12:04+00:00",
-      "summary": "澳洲多個聯邦政府機關因防範網路攻擊風險升高，於聖誕與新年假期實施預防性停機。金融監管、稅務及醫藥等多項線上服務暫停營運，以防止系統遭受攻擊。",
-      "category": "產業動態",
-      "importance": 1,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "Casio受行銷平臺Yotpo遭駭事件波及，日、美、英線上商店逾135萬筆用戶資料可能外洩",
-      "link": "https://www.ithome.com.tw/news/181685",
-      "published": "2026-12-28T09:12:33+00:00",
-      "summary": "Casio 合作的行銷互動平台 Yotpo 系統遭駭，影響日本、美國及英國線上商店逾 135 萬筆用戶資料。此事件揭示了企業依賴第三方平台時所面臨的供應鏈資安風險。",
-      "category": "產業動態",
-      "importance": 1,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "G7籲大型企業透過採購要求強化供應鏈安全，並藉金融保險機制鼓勵中小企業投資資安",
-      "link": "https://www.ithome.com.tw/news/181670",
-      "published": "2026-12-28T08:12:00+00:00",
-      "summary": "G7 資安工作小組發布聲明，呼籲大型企業透過採購要求協助強化供應鏈中中小企業的資安能力。並建議透過金融與保險機制，鼓勵中小企業增加資安防護投資。",
-      "category": "產業動態",
       "importance": 1,
       "skills": []
     },
     {
       "source": "Medium AI",
-      "title": "How to test screen sharing in Microsoft Teams by yourself",
-      "link": "https://medium.com/@lirik/how-to-test-screen-sharing-in-microsoft-teams-by-yourself-131ff695e85b?source=rss------artificial_intelligence-5",
-      "published": "2026-12-28T02:42:38+00:00",
-      "summary": "文章介紹如何透過手機以靜音狀態加入自己在 Microsoft Teams 發起的會議，實現單人自我測試螢幕分享效果。這是一個能確保線上簡報流暢度與視覺呈現的實用小技巧。",
-      "category": "應用案例",
+      "title": "Dünyanın En Zeki İkinci Türü Olmaya Hazır mıyız?",
+      "link": "https://medium.com/@mehmetk2899/d%C3%BCnyan%C4%B1n-en-zeki-i%CC%87kinci-t%C3%BCr%C3%BC-olmaya-haz%C4%B1r-m%C4%B1y%C4%B1z-d6de35a6a27d?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:30:04+00:00",
+      "summary": "探討人類面對超越自身智慧的 AI 時所帶來的哲學與社會衝擊。內容屬於高層次的抽象反思，缺乏實務工具與技術細節。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "I Just Wanted Some Flags",
+      "link": "https://javascript.plainenglish.io/i-just-wanted-some-flags-525f5b9fdfe9?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:28:05+00:00",
+      "summary": "作者分享解決網站旗標顯示問題的心得與重構過程。主要為一般網頁前端開發經驗談，與 AI 實務應用無關。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Is the Race to Build Superintelligence More Dangerous Than Superintelligence Itself?",
+      "link": "https://medium.com/@shir75532/is-the-race-to-build-superintelligence-more-dangerous-than-superintelligence-itself-c2ee99e511af?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:28:02+00:00",
+      "summary": "分析開發超級人工智慧過程中的競賽風險與潛在威脅。文章專注於 AI 安全政策與倫理探討，無具體工具或應用流程。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "After 587 days of not writing, I am back on Medium",
+      "link": "https://dennis-desilvaph.medium.com/after-587-days-of-not-writing-i-am-back-on-medium-2edc22bb8b28?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:27:52+00:00",
+      "summary": "作者講述離職與重返寫作的心路歷程，提及職場生活與 AI 對創作熱情的影響。內容為個人隨筆，無技術應用價值。",
+      "category": "社群討論",
+      "importance": 1,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Learn Computer Skills and Create a Smarter Digital Future with This Advanced Basic Computer Course…",
+      "link": "https://medium.com/@tanmaychail19/learn-computer-skills-and-create-a-smarter-digital-future-with-this-advanced-basic-computer-course-134e0e13aa0b?source=rss------artificial_intelligence-5",
+      "published": "2026-12-29T04:25:10+00:00",
+      "summary": "推廣包含基礎與進階電腦技能的教學課程，強調提升數位時代的競爭力。內容偏向一般教育課程推廣，無 AI 實務價值。",
+      "category": "產業動態",
       "importance": 1,
       "skills": []
     }
