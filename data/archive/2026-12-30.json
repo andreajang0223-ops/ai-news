@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T03:25:38.704355+00:00",
+  "count": 42,
+  "items": [
+    {
+      "source": "Dev.to AI",
+      "title": "Building the pipeline behind a song as a gift: questionnaire to MP3 and a private gift page",
+      "link": "https://dev.to/jay_songletter/building-the-pipeline-behind-a-song-as-a-gift-questionnaire-to-mp3-and-a-private-gift-page-590f",
+      "published": "2026-12-30T03:21:08+00:00",
+      "summary": "作者分享 SongLetter 的後端管線設計，展示如何將問卷輸入自動轉換為客製化歌曲 MP3 與禮物頁面。這提供了將生成式 AI 音樂整合至實體產品服務的完整工程範例。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How I built the kuaishou salary lookup: cited sources, ranges, and a pipeline I had to redesign",
+      "link": "https://dev.to/jay_offerday/how-i-built-the-kuaishou-salary-lookup-cited-sources-ranges-and-a-pipeline-i-had-to-redesign-2p0c",
+      "published": "2026-12-30T03:20:46+00:00",
+      "summary": "開發者分享建構 OfferDay 薪資查詢與 AI 模擬面試系統的架構重構歷程與經驗。文章重點說明如何優化多來源資料處理管線，對產品開發具備實務參考價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Cline Credits End January 15: Move Cline to a Hard-Capped BYOK Key in 2 Minutes",
+      "link": "https://dev.to/aitokendepot/cline-credits-end-january-15-move-cline-to-a-hard-capped-byok-key-in-2-minutes-5b7h",
+      "published": "2026-12-30T03:20:07+00:00",
+      "summary": "開源 AI 編程工具 Cline 宣布將終止官方 Credits 服務，使用者需切換至自備 API Key（BYOK）模式。這對於使用 Agentic Coding 輔助開發的工作流程者需立即配合變更設定。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": [
+        "claude-code",
+        "claude-api"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "The file that survives the agent",
+      "link": "https://dev.to/vanigamiqcoder/the-file-that-survives-the-agent-2obm",
+      "published": "2026-12-30T03:20:05+00:00",
+      "summary": "文章探討工程自動化工具如何透過檔案驗證機制，確保 AI Agent 產出的 DRC 與 Gerber 設計圖檔能穩固保存於硬碟。這強調了 AI 工具整合專業軟體時的資料持久化實戰思維。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Understanding SSML for Better Voice AI Output",
+      "link": "https://dev.to/voice_developer/understanding-ssml-for-better-voice-ai-output-11lc",
+      "published": "2026-12-30T03:19:37+00:00",
+      "summary": "本文介紹如何運用 SSML（語音合成標記語言）微調 TTS 語音引擎的停頓、語調與節奏。這是提升 Voice AI 對話自然度與互動體驗的核心實務技巧。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "My AI English Teacher Forgot Who She Was After One Minute",
+      "link": "https://dev.to/victor1890/my-ai-english-teacher-forgot-who-she-was-after-one-minute-1g8f",
+      "published": "2026-12-30T03:19:33+00:00",
+      "summary": "開發者分享打造本機端實時語音 AI 英文老師時，克服上下文遺忘與語音對話延遲的解決方案。這提供了構建語音互動 Agent 與 prompt 管理的具體實作經驗。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Your Docs, Your Index: Self-Host RAGFlow for a RAG Knowledge Base With Citations",
+      "link": "https://dev.to/ylemoncoder/your-docs-your-index-self-host-ragflow-for-a-rag-knowledge-base-with-citations-3p0l",
+      "published": "2026-12-30T03:18:12+00:00",
+      "summary": "介紹開源 RAG 引擎 RAGFlow，讓團隊能夠建置整合內部文件的知識庫並提供精確引用出處。這能解決通用聊天機器人無法存取內部資料且容易幻覺的問題。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "Google 發表 12 月最新 AI 動態，推出了 Gemini Titanium、Nano Banana 3 與 Lyria 4 等多款生成模型。這些新模型進一步拓展了文本、多模態與生成創作在實際工具中的應用邊界。",
+      "category": "模型發布",
+      "importance": 4,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T13:00:00+00:00",
+      "summary": "Anthropic 為 Claude 推出了內建辦公套件功能，讓使用者能在聊天介面旁直接建立與協作共享文件。這代表生成式 AI 正在加速融入日常文書工作流程，但同時也帶來內容自動化過度的反思。",
+      "category": "工具更新",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+      "link": "https://www.ithome.com.tw/news/181793",
+      "published": "2026-12-30T11:12:40+00:00",
+      "summary": "Google 雲端測試環境遭駭客入侵，導致旗下 Gemini 4 部分模型的程式碼遭竊。這凸顯了大型 AI 模型研發過程中雲端環境的資安風險。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "iThome",
+      "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+      "link": "https://www.ithome.com.tw/news/181735",
+      "published": "2026-12-30T08:12:00+00:00",
+      "summary": "資安報告指出駭客已開始利用 AI Agent 加速網路入侵並企圖干擾資安防禦工具。這反映出 AI 代理普及後自動化資安威脅的迅速升級。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
+      "link": "https://www.ithome.com.tw/news/181671",
+      "published": "2026-12-30T08:12:00+00:00",
+      "summary": "加拿大 Cohere 與德國 Aleph Alpha 正式完成合併，將統一推動歐洲主權 AI 基礎設施。這標誌著企業級 AI 市場跨國整合與合規化推動的新階段。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "What is a microVM? How it differs from containers and full VMs",
+      "link": "https://dev.to/drew_60e8126e2de2f177050e/what-is-a-microvm-how-it-differs-from-containers-and-full-vms-2264",
+      "published": "2026-12-30T03:17:03+00:00",
+      "summary": "解析 microVM 技術如何提供快速啟動的硬體虛擬化環境，成為執行未受信任程式碼與 AI Agent 的關鍵安全基礎設施。這有助於了解現代 AI Agent 運行的底層部署架構。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Best AI Tools for Real Estate Agents in 2027: ChatGPT vs Claude vs Gemini, Tested on Real Follow-Up",
+      "link": "https://medium.com/@leadlyhq/best-ai-tools-for-real-estate-agents-in-2027-chatgpt-vs-claude-vs-gemini-tested-on-real-follow-up-8851bd99dc21?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:15:46+00:00",
+      "summary": "評測 ChatGPT、Claude 與 Gemini 在房地產客戶追訪等實際溝通情境下的表現，協助專業人員選擇合適的 AI 模型。透過實測比較各模型在特定行業對話中的優缺點與實用性。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "gemini",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "Your AI Agent Says “Done.” But Is the Task Actually Complete?",
+      "link": "https://medium.com/@nancy_35693/your-ai-agent-says-done-but-is-the-task-actually-complete-6890663a1b17?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:13:35+00:00",
+      "summary": "探討 AI Agent 執行任務時「工具呼叫成功」並不等於「實際成果合格」的認知落差與驗證問題。這對於設計與評估 Agent 工作流程非常重要。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Sound Is Moving From the Consultant’s Report Into the Geometry",
+      "link": "https://medium.com/@Architects_Blog/sound-is-moving-from-the-consultants-report-into-the-geometry-0710b6045191?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:13:28+00:00",
+      "summary": "介紹參數化建築與計算設計中，如何將聲學模擬直接整合進幾何模型設計中。這反映了計算設計與模擬技術在空間與產品設計中的創新應用方向。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Best ChatGPT Prompts for Understanding a Message in 2027",
+      "link": "https://sofiarivera8.medium.com/best-chatgpt-prompts-for-understanding-a-message-in-2027-5b8ca064a5ce?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:11:06+00:00",
+      "summary": "分享三套實用的提示詞範本，協助使用者快速提取訊息關鍵事實並核對內容細節。這有助於提升日常文字處理與資訊對齊效率。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "I Let AI Write the Bad First Draft, Then I Kept Two Lines",
+      "link": "https://medium.com/@842858/i-let-ai-write-the-bad-first-draft-then-i-kept-two-lines-2799e7abc2fd?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:10:35+00:00",
+      "summary": "分享如何利用 AI 快速生成草稿以突破寫作停滯，再透過人工精修保留精華的實戰工作流程。這展現了人機協作在內容創作中的實用策略。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00",
+      "summary": "小鵬汽車 CEO 預計人形機器人業務將在三到四年內產生超越電動車的利潤。這凸顯出車企正在加速轉型，將結合 AI 的硬體機器人視為下一個核心盈利引擎。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29T15:45:00+00:00",
+      "summary": "投資人與創業者預測到 2027 年 AI 算力使用成本將變便宜，但前沿模型的訓練成本將更昂貴。這意味著開發者的 API 應用成本將降低，有利於實用型 AI 產品的普及與整合。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published": "2026-12-29T15:00:00+00:00",
+      "summary": "Google 整理了 2026 年發布的 60 大重大產品與 AI 技術宣佈，包含硬體與軟體整合。這為關注 AI 生態發展的開發者提供了全景式的年度技術演進回顧。",
+      "category": "工具更新",
+      "importance": 3,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published": "2026-12-29T11:11:29+00:00",
+      "summary": "Anthropic 在開發者揭露其 Claude 桌面版應用會靜默搜集 153 項系統資訊後，緊急移除了該掃描模組。這事件強調了 AI 工具開發商在使用者隱私與端點權限控管上需保持的高度透明度。",
+      "category": "社群討論",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+      "link": "https://www.ithome.com.tw/news/181788",
+      "published": "2026-12-29T07:12:12+00:00",
+      "summary": "台灣 MyData 平臺遭駭客利用 AI 工具繞過驗證機制並透過 API 竊取近 46 萬戶個資，傳統資安測試先前均未能發現該弱點。這顯示 AI 在自動化尋找漏洞與繞過驗證的強大能力，凸顯了現代 API 安全防禦需同步升級的重要性。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "link": "https://arxiv.org/abs/2612.41563",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "提出結合提示詞工程與集成學習的 LLM 框架，實現自動化篩選醫學文獻。這能大幅降低研究人員處理海量文獻時的人工負擔與時間成本。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "link": "https://arxiv.org/abs/2612.41603",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "分享在行動與嵌入式 CPU 上實現無 GPU 端側語音與小型 LLM 推論的實戰指南。這能協助開發者在低規格硬體上打造高隱私、低延遲的 AI 行動應用。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": [
+        "flutter-ai"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "探討 AI 自動化程式生成對軟體開發產業的影響，指出其雖然提升效率，但也可能帶來更多資安漏洞。這提醒開發者在依賴 AI 工具時，仍需加強資安防禦與代碼審查。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary": "針對 OpenAI 與 Anthropic 等巨頭持續擴張產品線，分享 AI 新創公司在市場競爭中的定位與應對策略。這對於理解 AI 工具生態與競合關係提供了重要洞察。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00",
+      "summary": "美國總統川普拒絕親自簽署限制中國取得先進 AI 晶片的出口管制法案，但選擇放行讓其自動生效。這項發展顯示出美中科技競爭與 AI 供應鏈管制持續面臨複雜的政治與經濟拉鋸。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "作者分享對繁瑣的電子郵件管理感到疲乏，並期待利用 AI 代理人自動化處理日常收件匣。這展現了利用 AI 改善個人工作流程與優化日常生產力的實用潛力。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "When AGI Comes, Here’s How Developers Should Pivot",
+      "link": "https://medium.com/@jayeshm.2318/when-agi-comes-heres-how-developers-should-pivot-569c3d225e62?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:13:02+00:00",
+      "summary": "討論面對 AGI 與自動化浪潮時，開發者該如何調適技能與轉型至 AI 無法輕易取代的高價值工作領域。這提供了一套面對技術變革的個人職業規劃思考。",
+      "category": "社群討論",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Your Clients Are Asking About ChatGPT. Sell Them the Answer, Not a Retainer.",
+      "link": "https://medium.com/@citedaudits/your-clients-are-asking-about-chatgpt-sell-them-the-answer-not-a-retainer-ac2ea4693d27?source=rss------artificial_intelligence-5",
+      "published": "2026-12-30T03:10:08+00:00",
+      "summary": "探討接案者與顧問如何針對客戶對 AI 的需求包裝諮詢服務，並實現 AI 知識的商業變現。這反映了 AI 帶來的服務型商業模式變化。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T00:02:26+00:00",
+      "summary": "報導 Meta 內部對 AI 發展現況的真實評估與公開說法的落差，揭露大廠間的公關戰與內部隱憂。這有助於了解科技巨頭在 AI 戰略上的真實困境。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T22:44:41+00:00",
+      "summary": "Meta 的 AI 主管在私下場合表示 AI 終將超越人類能力，並預測人類將迎來不用工作的後 AI 社會。這反映出頂尖科技巨頭對通用人工智慧（AGI）發展速度的極端預期與策略導向。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00",
+      "summary": "Nvidia 盤點自 2023 年以來投資的百餘家 AI 新創公司，涵蓋前沿模型實驗室到機器人企業。這展現了晶片巨頭如何透過資本佈局加深對整個 AI 軟硬體生態系控制力。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T13:57:14+00:00",
+      "summary": "Sony 被爆出在未提前通知的情況下，使用玩家的 PlayStation 帳號資料訓練 AI 系統數月。這引發了關於生成式 AI 在消費級產品中搜集個人數據的隱私與授權爭議。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "published": "2026-12-29T13:00:00+00:00",
+      "summary": "美國國會民主黨規劃推動針對科技巨頭與 AI 資料中心能源消耗的監管法案。這顯示全球政府正將關注焦點從純技術發展轉向 AI 基礎建設的社會與環境監管。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+      "link": "https://www.ithome.com.tw/news/181785",
+      "published": "2026-12-29T07:12:27+00:00",
+      "summary": "美國懷俄明州遭遇多起網路攻擊並進入緊急狀態，當局證實攻擊者利用了 AI 輔助技術嘗試竊取加密金鑰。這標誌著 AI 輔助工具已被極端使用者用於資安攻防，大幅提高了安全防護的複雜度。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "討論利用 Perplexity 困惑度評測機制來精確量化尖端 AI 模型能力的實踐與限制。這有助於更合理地評估大語言模型的實際表現與發展瓶頸。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "介紹 Google 搜尋結合 AI 協助使用者落實新年目標的 6 個實用功能。這展示了 Google 如何將 AI 技術進一步整合進消費級搜尋體驗中。",
+      "category": "工具更新",
+      "importance": 2,
+      "skills": [
+        "gemini"
+      ]
+    },
+    {
+      "source": "Ars Technica AI",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00",
+      "summary": "回顧與分析 AI 在資訊安全領域的全面滲透，探討自動化防衛帶來的效益與隨之而來的技術炒作。這反映出 AI 技術在企業級防務與系統安全轉型中的關鍵角力。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "summary": "探討生成式 AI 寫作在出版業與創作者社群的氾濫，導致書籍撤回與評獎爭議。這顯示出 AI 生成內容普及後，對文字創作產業的真實性信任體系所帶來的衝擊。",
+      "category": "產業動態",
+      "importance": 2,
+      "skills": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-29T23:23:56+00:00",
+      "summary": "TechCrunch 盤點年度精選獨家新聞回顧，涵蓋資安、AI、電動車與創投等多個領域。該文章偏向新聞總結，缺乏具體的 AI 應用實務細節。",
+      "category": "產業動態",
+      "importance": 1,
+      "skills": []
+    }
+  ]
+}
