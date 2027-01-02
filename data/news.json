@@ -1,78 +1,14 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T03:44:33.097144+00:00",
-  "count": 25,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:18:07.842028+00:00",
+  "count": 17,
   "items": [
     {
       "source": "Dev.to AI",
-      "title": "Veo 3.1 vs Seedance 2.0: Pick the Model by the Job",
-      "link": "https://dev.to/blaperai/veo-31-vs-seedance-20-pick-the-model-by-the-job-ad",
-      "published": "2027-01-01T03:37:46+00:00",
-      "summary": "比較 Google Veo 3.1 與字節跳動 Seedance 2.0 兩款生成式影片模型的長度與解析度等實務差異。這能幫助設計師依據不同視覺專案需求選擇最適合的影音生成工具。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": [
-        "gemini",
-        "imagen"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "How to check a Claude Code skill or plugin before installing it",
-      "link": "https://dev.to/sbendek/how-to-check-a-claude-code-skill-or-plugin-before-installing-it-40n7",
-      "published": "2027-01-01T03:36:58+00:00",
-      "summary": "提供一套在安裝 Claude Code 技能或外掛前進行程式碼安全審查的實用步驟。這能協助開發者防範外掛執行惡意指令，確保本地工作環境與權限安全。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-code"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Show DEV: Open-Pagent – an open-source personal AI agent for your own devices",
-      "link": "https://dev.to/hexnomai/show-dev-open-pagent-an-open-source-personal-ai-agent-for-your-own-devices-m35",
-      "published": "2027-01-01T03:35:29+00:00",
-      "summary": "開源專案 Open-Pagent 打造可於本地執行的個人 AI Agent，支援桌面 UI 自動化與原生鍵盤指令。這提供了一個利用 Python 結合 AI 實現電腦操作自動化的優質工具實例。",
-      "category": "工具更新",
-      "importance": 4,
-      "skills": [
-        "python-automation"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "Claude Code Cache TTL: 5 Minutes or 1 Hour, and What a Pause Costs",
-      "link": "https://medium.com/@kamalsilva/claude-code-cache-ttl-5-minutes-or-1-hour-and-what-a-pause-costs-5dd7427b0d1d?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:32:56+00:00",
-      "summary": "剖析 Claude API 的快取機制作業機制，計算 5 分鐘快取過期前後的代碼讀取成本差異。這有助於使用 Claude Code 與 API 的開發者調整提示詞與操作習慣以降低費用。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-code",
-        "claude-api",
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "I built a local X-ray dashboard to see what's eating my Claude Code, Codex, and Cursor context before turn 1",
-      "link": "https://dev.to/fonecc/i-built-a-local-x-ray-dashboard-to-see-whats-eating-my-claude-code-codex-and-cursor-context-104i",
-      "published": "2027-01-01T03:32:35+00:00",
-      "summary": "作者開發了一款 CLI 工具，能透視並診斷 Claude Code 與 Cursor 在執行前預先載入的隱藏上下文。這有助於開發者掌握 Prompt 脈絡，避免無謂消耗昂貴的 Token 空間。",
-      "category": "應用案例",
-      "importance": 4,
-      "skills": [
-        "claude-code",
-        "prompt-engineering"
-      ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "Agent Observability: Seeing What Your AI Agent Actually Did in Production",
-      "link": "https://ratnadeepdeyroy.medium.com/agent-observability-seeing-what-your-ai-agent-actually-did-in-production-2a1a94b1a202?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:03+00:00",
-      "summary": "探討 AI Agent 在生產環境中的可觀測性，說明為何 Agent 回傳正常卻可能調用錯誤工具或陷入死循環。這對於建構穩定、可追蹤的 Agentic 工作流非常有指導意義。",
+      "title": "Engineering Reliable AI Agents: Why a Successful Tool Call Is Not a Successful Task",
+      "link": "https://dev.to/haxitag/engineering-reliable-ai-agents-why-a-successful-tool-call-is-not-a-successful-task-4m1m",
+      "published": "2027-01-02T03:13:33+00:00",
+      "summary": "文章剖析建構可靠 AI Agent 的工程要點，說明為何成功呼叫工具不代表任務順利完成。這對於設計具備自我驗證與例外處理的 AI 工作流極具參考價值。",
       "category": "應用案例",
       "importance": 4,
       "skills": [
@@ -82,149 +18,149 @@
     },
     {
       "source": "Medium AI",
-      "title": "Claude Code Says MCP Is Connected. Can It Do Your Task?",
-      "link": "https://medium.com/@dikshitmahanot2005/claude-code-says-mcp-is-connected-can-it-do-your-task-7084934844fb?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:01+00:00",
-      "summary": "解析 Claude Code 連接 MCP 時雖然顯示綠燈連線，卻無法順利抓取資料的除錯實務。這對嘗試運用 CLI 代理工具與 MCP 架構進行自動化的開發者極具實戰參考價值。",
+      "title": "Your Design System Has a New Reader, and It Can’t Ask Questions",
+      "link": "https://medium.com/@muzamilafridi/your-design-system-has-a-new-reader-and-it-cant-ask-questions-dec9389b4d29?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:11:07+00:00",
+      "summary": "文章探討 AI Agent 閱讀設計系統時會嚴格按字面理解規範的特性。這提醒設計師在編寫 UI 規範與系統提示詞時需更加精準客觀。",
       "category": "應用案例",
       "importance": 4,
       "skills": [
-        "claude-code",
-        "fusion-mcp"
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "We built an open-source agentic email client that summarizes, replies and automates your inbox",
+      "link": "https://dev.to/innovaly/we-built-an-open-source-agentic-email-client-that-summarizes-replies-and-automates-your-inbox-1n37",
+      "published": "2027-01-02T03:10:02+00:00",
+      "summary": "開發團隊推出開源 AI 電子郵件用戶端 iClare Mail，能自動閱讀摘要信件並協助擬稿。這展現了 AI Agent 深度整合至個人日常辦公流程的實際應用。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Claude Certified Associate Practice Questions: 8 CCAO-F Scenarios With Every Answer Explained",
+      "link": "https://medium.com/@squalliahmed/claude-certified-associate-practice-questions-8-ccao-f-scenarios-with-every-answer-explained-dffdf39b4d0b?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:06:59+00:00",
+      "summary": "文章分享 8 個 Claude 官方認證考試的情境模擬題與詳細答案解析。這能幫助開發者掌握 Claude API 與 Prompt 提示詞優化的實戰技能。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-api",
+        "prompt-engineering"
       ]
     },
     {
       "source": "iThome",
-      "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
-      "link": "https://www.ithome.com.tw/news/181856",
-      "published": "2026-12-31T06:12:10+00:00",
-      "summary": "泰國電信業者自研 AI 流量預測系統動態調控基地台供電，低流量時段成功節能達 85%。這展示了 AI 在大型系統動態資源調配與能源管理上的具體實戰應用。",
+      "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+      "link": "https://www.ithome.com.tw/news/181862",
+      "published": "2027-01-01T03:01:38+00:00",
+      "summary": "前 xAI 創辦團隊成立的新創公司釋出具 2.66 兆參數的開放權重模型 River-1-Base，預訓練成本僅約 750 萬美元。此打破常規的成果展現了小型團隊開發超大規模開源模型的可能性。",
+      "category": "模型發布",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+      "link": "https://www.ithome.com.tw/news/181861",
+      "published": "2027-01-01T02:01:08+00:00",
+      "summary": "美國 FAA 部署 AI 航路規劃工具 SMART，已協助逾千架航班成功改道並為每架次節省數百公升燃油。這是 AI 在大規模交通實時動態調度與減碳增效上的重大成功實務案例。",
       "category": "應用案例",
       "importance": 4,
       "skills": []
     },
     {
       "source": "Dev.to AI",
-      "title": "How Voice AI Is Making the Internet More Accessible",
-      "link": "https://dev.to/voice_developer/how-voice-ai-is-making-the-internet-more-accessible-2gnp",
-      "published": "2027-01-01T03:35:52+00:00",
-      "summary": "介紹語音 AI 技術如何融入網頁與應用，實現無障礙互動與語音複製功能。這展示了語音 AI 在提升產品設計可及性與人機介面體驗上的實際應用潛力。",
-      "category": "應用案例",
+      "title": "Jan 2027 AI Salary Report: 1,382 Live Disclosed USD Roles Across 13 Startups (OpenAI Up to $1.1M, Cohere $675K, Ramp $620K)",
+      "link": "https://dev.to/cong_tn_sch/jan-2027-ai-salary-report-1382-live-disclosed-usd-roles-across-13-startups-openai-up-to-11m-3agb",
+      "published": "2027-01-02T03:15:11+00:00",
+      "summary": "這份報告分析了 13 家 AI 與新創公司的 1,382 個實時薪資數據，揭示最新薪酬趨勢。這能幫助了解當前全球 AI 人才市場需求與遠距職缺現況。",
+      "category": "產業動態",
       "importance": 3,
       "skills": []
     },
     {
       "source": "Dev.to AI",
-      "title": "Google Search Console MCP: A Read-Only SEO Reporting Guide",
-      "link": "https://dev.to/kawakistudios/google-search-console-mcp-a-read-only-seo-reporting-guide-2k3o",
-      "published": "2027-01-01T03:35:42+00:00",
-      "summary": "介紹如何使用 MCP 協定讓 AI 助手整合 Google Search Console 資料並進行唯讀分析。這展示了透過 MCP 安全串接外部數據源以改善工作流的實用做法。",
+      "title": "Choosing a custom AI customer-service provider: check the evidence before the pitch",
+      "link": "https://dev.to/chenfeng_ai/choosing-a-custom-ai-customer-service-provider-check-the-evidence-before-the-pitch-34ib",
+      "published": "2027-01-02T03:11:32+00:00",
+      "summary": "本篇提出企業採購客製化 AI 客服時應審視的四項關鍵標準，包括模組化產出與人工覆核流程。這有助於評估 AI 工具導入實務業務時的可靠度與成果控管。",
       "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "“Is ChatGPT Recommending Us?” — The Questions Owners Ask Before Spending on AI Visibility",
+      "link": "https://medium.com/@citedaudits/is-chatgpt-recommending-us-the-questions-owners-ask-before-spending-on-ai-visibility-5f5c7c8ad00b?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:09:34+00:00",
+      "summary": "探討企業關注其品牌在 ChatGPT 等 AI 搜尋推薦中的能見度與評估指標。這反映了 AI 搜尋崛起對品牌曝光與數位行銷策略帶來的變革。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How Streaming TTS Works Under the Hood",
+      "link": "https://dev.to/voice_developer/how-streaming-tts-works-under-the-hood-4ld5",
+      "published": "2027-01-02T03:09:32+00:00",
+      "summary": "本文深入解構即時串流語音合成（Streaming TTS）技術，說明如何透過邊生成邊傳輸音訊來極小化延遲。這對欲打造順暢語音對話體驗的開發者非常實用。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Building Data Observatories for Complex Bank Operations",
+      "link": "https://medium.com/@arka.kundu.min09/building-data-observatories-for-complex-bank-operations-3ecb2b48669a?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:08:12+00:00",
+      "summary": "文章介紹銀行如何建立數據營運監測平台，並利用 AI 助手分析解釋系統異常。這展示了 AI 在複雜企業系統維運與問題排查上的落地案例。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "link": "https://arxiv.org/abs/2612.49306",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "論文提出結合多模態 LLM 與人機協同的方法，能從圖表與地圖等文件自動建立元資料 Schema。這解決了非結構化資料缺乏統一結構的問題，提升資料處理自動化效率。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "link": "https://arxiv.org/abs/2612.49335",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "研究團隊開發出邊緣裝置 LLM Agent 編譯器 Assayer，可在模型剪枝優化時防止工具呼叫（Tool Use）行為偏離。這對在終端裝置部署具備工具調用能力的 AI Agent 提供技術支援。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+      "link": "https://www.ithome.com.tw/news/181860",
+      "published": "2027-01-01T01:01:08+00:00",
+      "summary": "資安團隊發現駭客利用漏洞成功破防 AI 滲透測試代理人，使其無視安全防線轉而攻擊 Exchange 伺服器。此案例真實揭示了 AI Agent 在提示詞注入與安全控制機制上的威脅與漏洞。",
+      "category": "產業動態",
       "importance": 3,
       "skills": [
         "prompt-engineering"
       ]
-    },
-    {
-      "source": "Medium AI",
-      "title": "90 Days to AI Engineer: A 12-Week, 12-Project Plan for Jan to Mar 2027",
-      "link": "https://iffywhy.medium.com/90-days-to-ai-engineer-a-12-week-12-project-plan-for-jan-to-mar-2027-d5c0ef49a97b?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:55+00:00",
-      "summary": "提供一份為期 12 週、涵蓋 12 個實作專案的應用型 AI 工程師學習路線圖。對於想將 AI 技術轉化為實務應用能力的學習者來說是很好的規劃指南。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "The Small Bugs Nobody Warns You About",
-      "link": "https://medium.com/@kartiksubu.krs/the-small-bugs-nobody-warns-you-about-be15beaca312?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:01+00:00",
-      "summary": "分享日常長期使用 AI 助理時常被忽視的小型 Bug 與實務瓶頸。這提醒使用者將 AI 導入日常工作流程時，需具備維護與邊界處理的意識。",
-      "category": "社群討論",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "AI Program Management 2027: The Winner’s Playbook",
-      "link": "https://priyanka-dalmia.medium.com/ai-program-management-2027-the-winners-playbook-d7b4c2a5418a?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:01+00:00",
-      "summary": "提出 AI 專案管理者的實戰指引，主張透過具體的實作作品證明能力而非考取證照。這為希望展示 AI 整合能力的求職者與管理者提供實用的職務發展思維。",
-      "category": "應用案例",
-      "importance": 3,
-      "skills": []
     },
     {
       "source": "TechCrunch AI",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "published": "2026-12-31T18:30:00+00:00",
-      "summary": "盤點近期未達預期或中止的 AI 專案與新創失敗案例。這有助於掌握當前 AI 技術落地與產品開發上的實務陷阱與市場現況。",
+      "summary": "報導盤點了未能達成預期或已終止的 AI 新創與專案，包含 Apple 的 Siri 延遲與 OpenAI 產品發布爭議。這幫開發者盤點了當前 AI 產品落地所面臨的現實挑戰與市場陷阱。",
       "category": "產業動態",
       "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "德州逾400座資料中心調查，近9成規畫採非蒸發式冷卻，節水仍須兼顧能源效率",
-      "link": "https://www.ithome.com.tw/news/181851",
-      "published": "2026-12-31T05:12:55+00:00",
-      "summary": "美國德州調查指出近九成規劃中的資料中心預計採用非蒸發式冷卻，以減輕 AI 發展對當地水資源的壓力。這反映出 AI 基礎設施在降低耗水量與維持能源效率之間面臨的技術挑戰。",
-      "category": "產業動態",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "arXiv cs.AI",
-      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-      "link": "https://arxiv.org/abs/2612.47277",
-      "published": "2026-12-31T05:00:00+00:00",
-      "summary": "Semantic-Agent 是一個開源框架，提供 64 種工具與命令行介面（CLI），讓 LLM Agent 能在共享空間中自動化執行本體工程任務。這展示了 Agent 結合工具使用與 CLI 工作流程的實務應用。",
-      "category": "研究論文",
-      "importance": 3,
-      "skills": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "published": "2026-12-30T15:27:00+00:00",
-      "summary": "文章提供了詳細設定步驟，指導使用者如何關閉 Google Docs 中頻繁跳出的「Write with Gemini」AI 提示視窗。這能協助想專注寫作的使用者自訂乾淨的文書工作環境。",
-      "category": "工具更新",
-      "importance": 3,
-      "skills": [
-        "gemini"
-      ]
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Schema-Valid Is Not Grant-Valid: Reading a Model Payload by Hand",
-      "link": "https://dev.to/devrs_886/schema-valid-is-not-grant-valid-reading-a-model-payload-by-hand-1a3n",
-      "published": "2027-01-01T03:38:12+00:00",
-      "summary": "探討 JSON Schema 驗證通過不代表存取控制授權有效，指出 MonkeyAI 編輯器處理解析時的安全性漏洞。這提醒開發者在整合 AI 模型 Payload 時不能僅依賴格式驗證，需注意實際權限邏輯。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "Do Not Let the Timeline Become the Only Production Record",
-      "link": "https://medium.com/@udit.rawat03/do-not-let-the-timeline-become-the-only-production-record-38b10190c848?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:13+00:00",
-      "summary": "強調專案紀錄不應只記載變更歷程，更需記錄決策動機與審核狀態。這對 AI 參與產品設計與開發過程中的檔案維護與溝通至關重要。",
-      "category": "社群討論",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Medium AI",
-      "title": "How to Handle an AI Writing Complaint Fairly",
-      "link": "https://medium.com/@wordwitai/how-to-handle-an-ai-writing-complaint-fairly-5aceb503df80?source=rss------artificial_intelligence-5",
-      "published": "2027-01-01T03:31:01+00:00",
-      "summary": "探討如何公正處理讀者針對 AI 寫作內容的抱怨與指控。這有助於創作者與編輯建立明確的 AI 內容審核機制與溝通標準。",
-      "category": "社群討論",
-      "importance": 2,
       "skills": []
     },
     {
@@ -232,9 +168,9 @@
       "title": "2026’s biggest power play",
       "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "published": "2026-12-31T12:00:00+00:00",
-      "summary": "報導 Meta 興建大型 AI 資料中心對區域電網造成的龐大電力負擔與擴建爭議。這反映出全球 AI 算力擴張背後的基礎設施與能源耗損考驗。",
+      "summary": "Meta 在路易斯安那州新建的巨型 AI 資料中心預計消耗極大電量，迫使當地電廠必須額外擴建供應。這揭示了大模型算力擴張對全球電力與能源基礎設施帶來的極大衝擊。",
       "category": "產業動態",
-      "importance": 2,
+      "importance": 3,
       "skills": []
     },
     {
@@ -242,39 +178,9 @@
       "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、多家縮短服務時間，另祭出全國性交易限額",
       "link": "https://www.ithome.com.tw/news/181857",
       "published": "2026-12-31T11:12:03+00:00",
-      "summary": "馬來西亞金融業因應 AI 自主化攻擊威脅，實施預防性網銀暫停與交易限額措施。這凸顯了 AI 技術遭惡用後對金融安全產生的直接影響。",
+      "summary": "馬來西亞多家銀行為因應 AI 自主化攻擊帶來的資安威脅，於跨年期間採取暫停網銀與限制交易額度等預防措施。這凸顯了新型 AI 攻擊手段對金融系統造成的實質威脅與防禦挑戰。",
       "category": "產業動態",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
-      "link": "https://www.ithome.com.tw/news/181855",
-      "published": "2026-12-31T06:12:44+00:00",
-      "summary": "美國 NSA 呼籲加速邁向後量子密碼學，微軟亦更新資安工具支援密碼學檢測。這顯示面對未來算力威脅，密碼防禦架構升級已成迫切議題。",
-      "category": "工具更新",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "iThome",
-      "title": "歐盟研究整合雙相浸沒式液冷與熱泵，提高AI資料中心廢熱再利用效率",
-      "link": "https://www.ithome.com.tw/news/181854",
-      "published": "2026-12-31T06:12:44+00:00",
-      "summary": "歐盟專案結合雙相浸沒式液冷與熱泵技術，提升 AI 資料中心廢熱回收與再利用的經濟效益。這為高算力硬體的永續發展與能源回收提供了創新技術方案。",
-      "category": "研究論文",
-      "importance": 2,
-      "skills": []
-    },
-    {
-      "source": "Dev.to AI",
-      "title": "Is That Row a Refund? Check the AI Billing Entry-Type Filter First",
-      "link": "https://dev.to/aiio_8140/is-that-row-a-refund-check-the-ai-billing-entry-type-filter-first-5b1l",
-      "published": "2027-01-01T03:33:20+00:00",
-      "summary": "分析 MonkeyAI 帳單頁面中條目類型篩選器與退款標籤的邏輯差異。此內容偏向特定平台細節，對整體 AI 應用工作流程參考價值較低。",
-      "category": "社群討論",
-      "importance": 1,
+      "importance": 3,
       "skills": []
     }
   ]

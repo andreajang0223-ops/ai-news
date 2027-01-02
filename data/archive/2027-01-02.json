@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:18:07.842028+00:00",
+  "count": 17,
+  "items": [
+    {
+      "source": "Dev.to AI",
+      "title": "Engineering Reliable AI Agents: Why a Successful Tool Call Is Not a Successful Task",
+      "link": "https://dev.to/haxitag/engineering-reliable-ai-agents-why-a-successful-tool-call-is-not-a-successful-task-4m1m",
+      "published": "2027-01-02T03:13:33+00:00",
+      "summary": "文章剖析建構可靠 AI Agent 的工程要點，說明為何成功呼叫工具不代表任務順利完成。這對於設計具備自我驗證與例外處理的 AI 工作流極具參考價值。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-api",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Medium AI",
+      "title": "Your Design System Has a New Reader, and It Can’t Ask Questions",
+      "link": "https://medium.com/@muzamilafridi/your-design-system-has-a-new-reader-and-it-cant-ask-questions-dec9389b4d29?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:11:07+00:00",
+      "summary": "文章探討 AI Agent 閱讀設計系統時會嚴格按字面理解規範的特性。這提醒設計師在編寫 UI 規範與系統提示詞時需更加精準客觀。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "We built an open-source agentic email client that summarizes, replies and automates your inbox",
+      "link": "https://dev.to/innovaly/we-built-an-open-source-agentic-email-client-that-summarizes-replies-and-automates-your-inbox-1n37",
+      "published": "2027-01-02T03:10:02+00:00",
+      "summary": "開發團隊推出開源 AI 電子郵件用戶端 iClare Mail，能自動閱讀摘要信件並協助擬稿。這展現了 AI Agent 深度整合至個人日常辦公流程的實際應用。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Claude Certified Associate Practice Questions: 8 CCAO-F Scenarios With Every Answer Explained",
+      "link": "https://medium.com/@squalliahmed/claude-certified-associate-practice-questions-8-ccao-f-scenarios-with-every-answer-explained-dffdf39b4d0b?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:06:59+00:00",
+      "summary": "文章分享 8 個 Claude 官方認證考試的情境模擬題與詳細答案解析。這能幫助開發者掌握 Claude API 與 Prompt 提示詞優化的實戰技能。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": [
+        "claude-api",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "iThome",
+      "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+      "link": "https://www.ithome.com.tw/news/181862",
+      "published": "2027-01-01T03:01:38+00:00",
+      "summary": "前 xAI 創辦團隊成立的新創公司釋出具 2.66 兆參數的開放權重模型 River-1-Base，預訓練成本僅約 750 萬美元。此打破常規的成果展現了小型團隊開發超大規模開源模型的可能性。",
+      "category": "模型發布",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+      "link": "https://www.ithome.com.tw/news/181861",
+      "published": "2027-01-01T02:01:08+00:00",
+      "summary": "美國 FAA 部署 AI 航路規劃工具 SMART，已協助逾千架航班成功改道並為每架次節省數百公升燃油。這是 AI 在大規模交通實時動態調度與減碳增效上的重大成功實務案例。",
+      "category": "應用案例",
+      "importance": 4,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Jan 2027 AI Salary Report: 1,382 Live Disclosed USD Roles Across 13 Startups (OpenAI Up to $1.1M, Cohere $675K, Ramp $620K)",
+      "link": "https://dev.to/cong_tn_sch/jan-2027-ai-salary-report-1382-live-disclosed-usd-roles-across-13-startups-openai-up-to-11m-3agb",
+      "published": "2027-01-02T03:15:11+00:00",
+      "summary": "這份報告分析了 13 家 AI 與新創公司的 1,382 個實時薪資數據，揭示最新薪酬趨勢。這能幫助了解當前全球 AI 人才市場需求與遠距職缺現況。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "Choosing a custom AI customer-service provider: check the evidence before the pitch",
+      "link": "https://dev.to/chenfeng_ai/choosing-a-custom-ai-customer-service-provider-check-the-evidence-before-the-pitch-34ib",
+      "published": "2027-01-02T03:11:32+00:00",
+      "summary": "本篇提出企業採購客製化 AI 客服時應審視的四項關鍵標準，包括模組化產出與人工覆核流程。這有助於評估 AI 工具導入實務業務時的可靠度與成果控管。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "“Is ChatGPT Recommending Us?” — The Questions Owners Ask Before Spending on AI Visibility",
+      "link": "https://medium.com/@citedaudits/is-chatgpt-recommending-us-the-questions-owners-ask-before-spending-on-ai-visibility-5f5c7c8ad00b?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:09:34+00:00",
+      "summary": "探討企業關注其品牌在 ChatGPT 等 AI 搜尋推薦中的能見度與評估指標。這反映了 AI 搜尋崛起對品牌曝光與數位行銷策略帶來的變革。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Dev.to AI",
+      "title": "How Streaming TTS Works Under the Hood",
+      "link": "https://dev.to/voice_developer/how-streaming-tts-works-under-the-hood-4ld5",
+      "published": "2027-01-02T03:09:32+00:00",
+      "summary": "本文深入解構即時串流語音合成（Streaming TTS）技術，說明如何透過邊生成邊傳輸音訊來極小化延遲。這對欲打造順暢語音對話體驗的開發者非常實用。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "Medium AI",
+      "title": "Building Data Observatories for Complex Bank Operations",
+      "link": "https://medium.com/@arka.kundu.min09/building-data-observatories-for-complex-bank-operations-3ecb2b48669a?source=rss------artificial_intelligence-5",
+      "published": "2027-01-02T03:08:12+00:00",
+      "summary": "文章介紹銀行如何建立數據營運監測平台，並利用 AI 助手分析解釋系統異常。這展示了 AI 在複雜企業系統維運與問題排查上的落地案例。",
+      "category": "應用案例",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "link": "https://arxiv.org/abs/2612.49306",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "論文提出結合多模態 LLM 與人機協同的方法，能從圖表與地圖等文件自動建立元資料 Schema。這解決了非結構化資料缺乏統一結構的問題，提升資料處理自動化效率。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "link": "https://arxiv.org/abs/2612.49335",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "研究團隊開發出邊緣裝置 LLM Agent 編譯器 Assayer，可在模型剪枝優化時防止工具呼叫（Tool Use）行為偏離。這對在終端裝置部署具備工具調用能力的 AI Agent 提供技術支援。",
+      "category": "研究論文",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+      "link": "https://www.ithome.com.tw/news/181860",
+      "published": "2027-01-01T01:01:08+00:00",
+      "summary": "資安團隊發現駭客利用漏洞成功破防 AI 滲透測試代理人，使其無視安全防線轉而攻擊 Exchange 伺服器。此案例真實揭示了 AI Agent 在提示詞注入與安全控制機制上的威脅與漏洞。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": [
+        "prompt-engineering"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-12-31T18:30:00+00:00",
+      "summary": "報導盤點了未能達成預期或已終止的 AI 新創與專案，包含 Apple 的 Siri 延遲與 OpenAI 產品發布爭議。這幫開發者盤點了當前 AI 產品落地所面臨的現實挑戰與市場陷阱。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "The Verge AI",
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "published": "2026-12-31T12:00:00+00:00",
+      "summary": "Meta 在路易斯安那州新建的巨型 AI 資料中心預計消耗極大電量，迫使當地電廠必須額外擴建供應。這揭示了大模型算力擴張對全球電力與能源基礎設施帶來的極大衝擊。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    },
+    {
+      "source": "iThome",
+      "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、多家縮短服務時間，另祭出全國性交易限額",
+      "link": "https://www.ithome.com.tw/news/181857",
+      "published": "2026-12-31T11:12:03+00:00",
+      "summary": "馬來西亞多家銀行為因應 AI 自主化攻擊帶來的資安威脅，於跨年期間採取暫停網銀與限制交易額度等預防措施。這凸顯了新型 AI 攻擊手段對金融系統造成的實質威脅與防禦挑戰。",
+      "category": "產業動態",
+      "importance": 3,
+      "skills": []
+    }
+  ]
+}
